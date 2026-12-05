@@ -316,7 +316,7 @@ export const CATEGORIES: Category[] = [
       section2: {
         title: 'Rallien sydämessä',
         subtitle:
-          'Secto Rally Finland (30.7.–2.8.2026) tuo maailmanluokan moottoriurheilun ydinkeskustaan. Servicepark on kävelymatkan päässä satamasta.',
+          'Secto Rally Finland (29.7.–1.8.2027) tuo maailmanluokan moottoriurheilun ydinkeskustaan. Servicepark on kävelymatkan päässä satamasta.',
       },
       section3: {
         title: 'Lutakonaukio läpi vuoden',
@@ -327,11 +327,11 @@ export const CATEGORIES: Category[] = [
         title: 'Kulttuurikevät ja -kesä Lutakossa',
         desc: 'Tanssisali Lutakko, Paviljonki ja avoimet aukiot — tapahtumakortteli rakennettiin musiikille ja yhteisille hetkille.',
         bulletPoints: [
-          'Kansainväliset Suurmarkkinat 4.–7.6.2026 Lutakonaukiolla · yli 30 maan myyjät, kansainvälinen ruoka, käsityöt, lasten karnevaali · maksuton sisäänpääsy · eurooppamarkkinat.fi/jyvaskyla',
-          'OlutSatama 11.–13.6.2026 Lutakonaukiolla · "Suomen paras olut-tapahtuma", 200+ panimoa · olutsatama.fi',
-          'SuomiPop Festival 9.–11.7.2026 Jyväskylässä · liput suomipopfestivaali.fi/jyvaskyla/liput',
-          'Secto Rally Finland 30.7.–2.8.2026 Jyväskylässä · Servicepark Paviljongilla · sectorallyfinland.fi',
-          'Finlandia Marathon · Jyväskylän marathon-klassikko (osallistujat täyttävät Lutakon palvelut tapahtumaviikonloppuna) · finlandiamarathon.fi',
+          'Kansainväliset Suurmarkkinat 10.–13.6.2027 Lutakonaukiolla · yli 30 maan myyjät, kansainvälinen ruoka, käsityöt, lasten karnevaali · maksuton sisäänpääsy · eurooppamarkkinat.fi/jyvaskyla',
+          'OlutSatama kesäkuussa 2027 (päivät vahvistuvat) Lutakonaukiolla · "Suomen paras olut-tapahtuma", 200+ panimoa · olutsatama.fi',
+          'SuomiPop Festival 15.–17.7.2027 Jyväskylässä · liput suomipopfestivaali.fi/jyvaskyla/liput',
+          'Secto Rally Finland 29.7.–1.8.2027 Jyväskylässä · Servicepark Paviljongilla · sectorallyfinland.fi',
+          'Finlandia Marathon 17.–18.9.2027 · Jyväskylän marathon-klassikko (osallistujat täyttävät Lutakon palvelut tapahtumaviikonloppuna) · finlandiamarathon.fi',
           'Talvitapahtumat: jääbaari ja valoinstallaatiot rantapromenadilla',
         ],
       },
@@ -339,22 +339,22 @@ export const CATEGORIES: Category[] = [
         {
           icon: 'food',
           title: 'Kansainväliset Suurmarkkinat',
-          description: 'Yli 30 maan myyjät Lutakonaukiolle 4.–7.6.2026 — käsityöt, kansainvälinen ruoka, lasten karnevaali. Maksuton sisäänpääsy. eurooppamarkkinat.fi/jyvaskyla',
+          description: 'Yli 30 maan myyjät Lutakonaukiolle 10.–13.6.2027 — käsityöt, kansainvälinen ruoka, lasten karnevaali. Maksuton sisäänpääsy. eurooppamarkkinat.fi/jyvaskyla',
         },
         {
           icon: 'food',
           title: 'OlutSatama',
-          description: '"Suomen paras olut-tapahtuma" 11.–13.6.2026 Lutakonaukiolla — yli 200 panimoa, ruokapisteitä ja keikkoja. 49 000+ kävijää vuodesta 2016. olutsatama.fi',
+          description: '"Suomen paras olut-tapahtuma" Lutakonaukiolla kesäkuussa 2027 — yli 200 panimoa, ruokapisteitä ja keikkoja. 49 000+ kävijää vuodesta 2016. olutsatama.fi',
         },
         {
           icon: 'stage',
           title: 'SuomiPop Festival',
-          description: 'SuomiPop kerää 9.–11.7.2026 kymmeniä artisteja ja kymmenettuhannet kävijät — päälava rannalla, Pohjoismaiden komein järvinäkymä. suomipopfestivaali.fi/jyvaskyla',
+          description: 'SuomiPop kerää 15.–17.7.2027 kymmeniä artisteja ja kymmenettuhannet kävijät — päälava rannalla, Pohjoismaiden komein järvinäkymä. suomipopfestivaali.fi/jyvaskyla',
         },
         {
           icon: 'rally',
           title: 'Secto Rally Finland',
-          description: 'WRC-osakilpailu 30.7.–2.8.2026, Servicepark Paviljongilla — pääset lähelle koneita, joiden ääni täyttää koko kaupungin. sectorallyfinland.fi',
+          description: 'WRC-osakilpailu 29.7.–1.8.2027, Servicepark Paviljongilla — pääset lähelle koneita, joiden ääni täyttää koko kaupungin. sectorallyfinland.fi',
         },
       ],
       cta: { label: 'Tapahtumakalenteri', href: '/dashboard/#calendar' },
@@ -373,7 +373,7 @@ export const CATEGORIES: Category[] = [
       section2: {
         title: 'At the heart of the rally',
         subtitle:
-          'Secto Rally Finland (30 Jul – 2 Aug 2026) brings world-class motorsport into the city centre. The service park is a short walk from the marina.',
+          'Secto Rally Finland (29 Jul – 1 Aug 2027) brings world-class motorsport into the city centre. The service park is a short walk from the marina.',
       },
       section3: {
         title: 'Lutakonaukio year round',
@@ -384,11 +384,11 @@ export const CATEGORIES: Category[] = [
         title: 'Spring & summer culture in Lutakko',
         desc: 'Tanssisali Lutakko, Paviljonki and open squares — this district was built for music and gatherings.',
         bulletPoints: [
-          'International Grand Markets — 4–7 Jun 2026 on Lutakonaukio · vendors from 30+ countries, international food, crafts, children’s carnival · free entry · eurooppamarkkinat.fi/jyvaskyla',
-          'OlutSatama — 11–13 Jun 2026 on Lutakonaukio · "Finland’s best beer event", 200+ breweries · olutsatama.fi',
-          'SuomiPop Festival — 9–11 Jul 2026 in Jyväskylä · tickets at suomipopfestivaali.fi/jyvaskyla/liput',
-          'Secto Rally Finland — 30 Jul – 2 Aug 2026 in Jyväskylä · Service Park at Paviljonki · sectorallyfinland.fi',
-          'Finlandia Marathon · Jyväskylä’s marathon classic — participants fill Lutakko’s venues during race weekend · finlandiamarathon.fi',
+          'International Grand Markets — 10–13 Jun 2027 on Lutakonaukio · vendors from 30+ countries, international food, crafts, children’s carnival · free entry · eurooppamarkkinat.fi/jyvaskyla',
+          'OlutSatama — June 2027 (dates TBA) on Lutakonaukio · "Finland’s best beer event", 200+ breweries · olutsatama.fi',
+          'SuomiPop Festival — 15–17 Jul 2027 in Jyväskylä · tickets at suomipopfestivaali.fi/jyvaskyla/liput',
+          'Secto Rally Finland — 29 Jul – 1 Aug 2027 in Jyväskylä · Service Park at Paviljonki · sectorallyfinland.fi',
+          'Finlandia Marathon — 17–18 Sep 2027 · Jyväskylä’s marathon classic — participants fill Lutakko’s venues during race weekend · finlandiamarathon.fi',
           'Winter events: ice bar and light installations along the promenade',
         ],
       },
@@ -396,22 +396,22 @@ export const CATEGORIES: Category[] = [
         {
           icon: 'food',
           title: 'International Grand Markets',
-          description: 'Vendors from 30+ countries fill Lutakonaukio 4–7 Jun 2026 — crafts, international food, children’s carnival. Free entry. eurooppamarkkinat.fi/jyvaskyla',
+          description: 'Vendors from 30+ countries fill Lutakonaukio 10–13 Jun 2027 — crafts, international food, children’s carnival. Free entry. eurooppamarkkinat.fi/jyvaskyla',
         },
         {
           icon: 'food',
           title: 'OlutSatama',
-          description: '"Finland’s best beer event" 11–13 Jun 2026 on Lutakonaukio — 200+ breweries, food stalls and live gigs. 49,000+ visitors since 2016. olutsatama.fi',
+          description: '"Finland’s best beer event" on Lutakonaukio in June 2027 — 200+ breweries, food stalls and live gigs. 49,000+ visitors since 2016. olutsatama.fi',
         },
         {
           icon: 'stage',
           title: 'SuomiPop Festival',
-          description: 'SuomiPop gathers dozens of artists and tens of thousands of visitors 9–11 Jul 2026 — mainstage on the shore, the Nordics’ most cinematic lake backdrop. suomipopfestivaali.fi/jyvaskyla',
+          description: 'SuomiPop gathers dozens of artists and tens of thousands of visitors 15–17 Jul 2027 — mainstage on the shore, the Nordics’ most cinematic lake backdrop. suomipopfestivaali.fi/jyvaskyla',
         },
         {
           icon: 'rally',
           title: 'Secto Rally Finland',
-          description: 'WRC round 30 Jul – 2 Aug 2026, Service Park at Paviljonki — walk right up to the machines roaring through the city. sectorallyfinland.fi',
+          description: 'WRC round 29 Jul – 1 Aug 2027, Service Park at Paviljonki — walk right up to the machines roaring through the city. sectorallyfinland.fi',
         },
       ],
       cta: { label: 'Event calendar', href: '/dashboard/#calendar' },
@@ -676,7 +676,7 @@ export const CATEGORIES: Category[] = [
         bulletPoints: [
           'Tanssisali Lutakko · Jelmu ry:n legendaarinen rock-klubi vanhassa Lutakon teollisuusrakennuksessa · jelmu.net',
           'Reserved Gym · Yksityinen kuntosali Lutakonaukio 1:ssä, tuntivaraus (ei kuukausimaksua) · reservedgym.fi',
-          'Finlandia Marathon · Jyväskylän marathon-klassikko (osallistujat täyttävät Lutakon palvelut) · finlandiamarathon.fi',
+          'Finlandia Marathon 17.–18.9.2027 · Jyväskylän marathon-klassikko (osallistujat täyttävät Lutakon palvelut) · finlandiamarathon.fi',
           'Vierasvenesatama: 46 paikkaa, sähkö, vesi, polttoaine — Vuoden vierassatama 2017 -kunniamaininta',
           'Beach volley, ulkokuntosali, kuntoporras ja Gr8 Wake -vesiurheilukeskus (wakeboard, SUP, vesipuisto)',
           'Lasten leikki- ja vesileikkialueet Lutakonaukiolla',
@@ -745,7 +745,7 @@ export const CATEGORIES: Category[] = [
         bulletPoints: [
           'Tanssisali Lutakko · Jelmu’s legendary rock club in a heritage industrial building beside Lutakonaukio · jelmu.net',
           'Reserved Gym · private hourly-booked gym at Lutakonaukio 1 (no monthly fee) · reservedgym.fi',
-          'Finlandia Marathon · Jyväskylä’s marathon classic — participants fill Lutakko’s venues during race weekend · finlandiamarathon.fi',
+          'Finlandia Marathon — 17–18 Sep 2027 · Jyväskylä’s marathon classic — participants fill Lutakko’s venues during race weekend · finlandiamarathon.fi',
           'Guest marina: 46 berths with shore power, water, fuel and sauna access — 2017 Guest Harbour of the Year honourable mention',
           'Beach volleyball, outdoor gym, stairs run and Gr8 Wake water-sports centre (wakeboard, SUP, water park)',
           'Children’s play and water-play areas at Lutakonaukio',
@@ -851,7 +851,7 @@ export const CATEGORIES: Category[] = [
           'Innova 2 · Lutakonaukio 7 · LEED Platinum · vapaina 112/163/166 m² · kielotoimitilat.fi/property/lutakonaukio-7',
           'Innova 4 · Lutakonaukio 1 · LEED Gold · vapaina 51/69 m² · kielotoimitilat.fi/property/lutakonaukio-1',
           'Toimitilojen vuokrauskanava: Minna Hämäläinen +358 40 564 8042 · minna.hamalainen@kielotoimitilat.fi',
-          'Paviljongin toistuvat tapahtumat 2026: Cheerleading SM 13.–14.6., BUS-messut 16.–17.6., Secto Rally Finland Servicepark 30.7.–2.8., Jyväskylä Sinfonia',
+          'Paviljongin tapahtumia 2027: Secto Rally Finland Servicepark 29.7.–1.8., messut ja kongressit ympäri vuoden, Jyväskylä Sinfonia',
         ],
       },
       features: [
@@ -920,7 +920,7 @@ export const CATEGORIES: Category[] = [
           'Innova 2 · Lutakonaukio 7 · LEED Platinum · available 112/163/166 m² · kielotoimitilat.fi/property/lutakonaukio-7',
           'Innova 4 · Lutakonaukio 1 · LEED Gold · available 51/69 m² · kielotoimitilat.fi/property/lutakonaukio-1',
           'Office leasing channel: Minna Hämäläinen +358 40 564 8042 · minna.hamalainen@kielotoimitilat.fi',
-          'Paviljonki recurring events 2026: Cheerleading SM 13–14 Jun, BUS trade fair 16–17 Jun, Secto Rally Finland Service Park 30 Jul – 2 Aug, Jyväskylä Sinfonia',
+          'Paviljonki events 2027: Secto Rally Finland Service Park 29 Jul – 1 Aug, trade fairs and congresses year-round, Jyväskylä Sinfonia',
         ],
       },
       features: [

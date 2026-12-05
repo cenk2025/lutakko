@@ -165,10 +165,10 @@ export function eventLd(venue: VenueEntry, lang: 'fi' | 'en', dates: EventDates 
 /** Known event windows (kept here so the SEO layer doesn't depend on the
  *  bullet copy in data/content.ts). All times in Europe/Helsinki, ISO-8601. */
 export const EVENT_DATES: Record<string, EventDates> = {
-  olutsatama:          { startISO: '2026-06-11T17:00+03:00', endISO: '2026-06-13T02:00+03:00' },
-  suomipop:            { startISO: '2026-07-09T15:00+03:00', endISO: '2026-07-11T23:59+03:00' },
-  'secto-rally':       { startISO: '2026-07-30T08:00+03:00', endISO: '2026-08-02T20:00+03:00' },
-  'finlandia-marathon':{ }, // TBD — left intentionally empty
+  olutsatama:          { }, // 2027 dates not announced yet
+  suomipop:            { startISO: '2027-07-15', endISO: '2027-07-17' },
+  'secto-rally':       { startISO: '2027-07-29', endISO: '2027-08-01' },
+  'finlandia-marathon':{ startISO: '2027-09-17', endISO: '2027-09-18' },
 };
 
 /* ----------------------------- VenueAuto ------------------------------ */

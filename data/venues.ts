@@ -48,7 +48,7 @@ export const VENUES: VenueEntry[] = [
     phone: null,
     address: 'Lutakonaukio, Jyväskylä',
     facts: [
-      { fi: { label: 'Päivämäärät', value: '11.–13.6.2026' }, en: { label: 'Dates', value: '11–13 Jun 2026' } },
+      { fi: { label: 'Päivämäärät', value: 'Kesäkuu 2027 (päivät vahvistuvat)' }, en: { label: 'Dates', value: 'June 2027 (dates TBA)' } },
       { fi: { label: 'Sijainti', value: 'Lutakonaukio, Satamakatu 3' }, en: { label: 'Location', value: 'Lutakonaukio square, Satamakatu 3' } },
       { fi: { label: 'Panimot', value: '200+ panimoa, 49 000+ kävijää (2016–2025)' }, en: { label: 'Breweries', value: '200+ breweries, 49,000+ visitors since 2016' } },
       { fi: { label: 'Sisäänkäynti', value: 'Lutakonaukion puolelta, Sokos Hotel Paviljongin vieressä' }, en: { label: 'Entrance', value: 'Lutakonaukio side, next to Sokos Hotel Paviljonki' } },
@@ -56,16 +56,16 @@ export const VENUES: VenueEntry[] = [
     fi: {
       hero: {
         eyebrow: 'Tapahtuma · Kesäkuu',
-        title: 'OlutSatama 2026',
-        subtitle: '"Suomen paras olut-tapahtuma" 11.–13.6.2026 Lutakonaukiolla.',
+        title: 'OlutSatama 2027',
+        subtitle: '"Suomen paras olut-tapahtuma" Lutakonaukiolla — vuoden 2027 päivämäärät julkaistaan myöhemmin.',
       },
       about:
-        'OlutSatama on Jyväskylän kesän odotetuin olut- ja ruokatapahtuma. Yli 200 panimon kattaus kerääntyy Lutakonaukiolle, ja kolme festivaalipäivää sisältävät myös ruokapisteitä sekä lavaohjelmaa. Tapahtuma järjestetään 2026 jo kymmenettä kertaa.',
+        'OlutSatama on Jyväskylän kesän odotetuin olut- ja ruokatapahtuma. Yli 200 panimon kattaus kerääntyy Lutakonaukiolle, ja kolme festivaalipäivää sisältävät myös ruokapisteitä sekä lavaohjelmaa. Vuonna 2026 tapahtuma järjestettiin jo kymmenettä kertaa.',
       highlights: [
-        'Torstai 11.6. 17–23, perjantai 12.6. 15–02, lauantai 13.6. 14–02',
+        'Vuoden 2027 päivämäärät vahvistuvat myöhemmin — seuraa olutsatama.fi',
         '200+ panimoa, ruokapisteet, lavaohjelma',
         '49 000+ kävijää vuodesta 2016',
-        'Liput: coregoshop.fi/olutsatama-2026-1',
+        'Liput: olutsatama.fi',
         'Yhteistyökumppanit: Aito Elämys, Teerenpeli, Harvestian, Maukka, WorkPower',
       ],
       pitch:
@@ -74,16 +74,16 @@ export const VENUES: VenueEntry[] = [
     en: {
       hero: {
         eyebrow: 'Event · June',
-        title: 'OlutSatama 2026',
-        subtitle: '“Finland’s best beer event” 11–13 June 2026 on Lutakonaukio square.',
+        title: 'OlutSatama 2027',
+        subtitle: '“Finland’s best beer event” on Lutakonaukio square — 2027 dates to be announced.',
       },
       about:
-        'OlutSatama is Jyväskylä’s most anticipated summer beer-and-food festival. Over 200 breweries take over Lutakonaukio, and the three-day programme adds food vendors and live stage acts. 2026 is the tenth edition.',
+        'OlutSatama is Jyväskylä’s most anticipated summer beer-and-food festival. Over 200 breweries take over Lutakonaukio, and the three-day programme adds food vendors and live stage acts. The 2026 edition was its tenth.',
       highlights: [
-        'Thu 11 Jun 17:00–23:00, Fri 12 Jun 15:00–02:00, Sat 13 Jun 14:00–02:00',
+        '2027 dates to be announced — follow olutsatama.fi',
         '200+ breweries, food stalls, on-stage programme',
         '49,000+ visitors since 2016',
-        'Tickets: coregoshop.fi/olutsatama-2026-1',
+        'Tickets: olutsatama.fi',
         'Partners: Aito Elämys, Teerenpeli, Harvestian, Maukka, WorkPower',
       ],
       pitch:
@@ -103,20 +103,20 @@ export const VENUES: VenueEntry[] = [
     phone: null,
     address: 'Lutakko, Jyväskylä',
     facts: [
-      { fi: { label: 'Päivämäärät', value: '9.–11.7.2026' }, en: { label: 'Dates', value: '9–11 Jul 2026' } },
+      { fi: { label: 'Päivämäärät', value: '15.–17.7.2027' }, en: { label: 'Dates', value: '15–17 Jul 2027' } },
       { fi: { label: 'Liput', value: 'suomipopfestivaali.fi/jyvaskyla/liput' }, en: { label: 'Tickets', value: 'suomipopfestivaali.fi/jyvaskyla/liput' } },
       { fi: { label: 'Sijainti', value: 'Lutakon rantakortteli' }, en: { label: 'Location', value: 'Lutakko waterfront block' } },
     ],
     fi: {
       hero: {
         eyebrow: 'Tapahtuma · Heinäkuu',
-        title: 'SuomiPop Festival 2026',
+        title: 'SuomiPop Festival 2027',
         subtitle: 'Kolme päivää, kymmeniä artisteja, yksi rantanäkymä — Lutakko muuttuu Suomen suurimmaksi kesäsaliksi.',
       },
       about:
-        'SuomiPop Festival on yksi Suomen suurimmista kotimaisen popin festivaaleista. Heinäkuun toinen viikonloppu kokoaa Lutakon rantaan kymmenet artistit ja kymmenettuhannet kävijät — kaupungin keskusta kuuluu festivaalille kolmen päivän ajan.',
+        'SuomiPop Festival on yksi Suomen suurimmista kotimaisen popin festivaaleista. Heinäkuun puolivälin viikonloppu kokoaa Lutakon rantaan kymmenet artistit ja kymmenettuhannet kävijät — kaupungin keskusta kuuluu festivaalille kolmen päivän ajan.',
       highlights: [
-        '9.–11.7.2026 Jyväskylässä',
+        '15.–17.7.2027 Jyväskylässä',
         'Liput: suomipopfestivaali.fi/jyvaskyla/liput',
         'Päälava rannalla — Pohjoismaiden komein järvinäkymä esiintyjien takana',
         'Aukion ympärillä street food + pop-up-baareja',
@@ -128,13 +128,13 @@ export const VENUES: VenueEntry[] = [
     en: {
       hero: {
         eyebrow: 'Event · July',
-        title: 'SuomiPop Festival 2026',
+        title: 'SuomiPop Festival 2027',
         subtitle: 'Three days, dozens of artists, one lakefront view — Lutakko becomes Finland’s biggest open-air living room.',
       },
       about:
-        'SuomiPop is one of Finland’s biggest Finnish-pop festivals. The second weekend of July gathers dozens of artists and tens of thousands of visitors to Lutakko — the city centre belongs to the festival for three days.',
+        'SuomiPop is one of Finland’s biggest Finnish-pop festivals. A mid-July weekend gathers dozens of artists and tens of thousands of visitors to Lutakko — the city centre belongs to the festival for three days.',
       highlights: [
-        '9–11 Jul 2026 in Jyväskylä',
+        '15–17 Jul 2027 in Jyväskylä',
         'Tickets: suomipopfestivaali.fi/jyvaskyla/liput',
         'Lakefront mainstage with the Nordics’ most cinematic backdrop',
         'Street food + pop-up bars around the square',
@@ -157,20 +157,20 @@ export const VENUES: VenueEntry[] = [
     phone: null,
     address: 'Servicepark · Paviljonki, Lutakonaukio 1, Jyväskylä',
     facts: [
-      { fi: { label: 'Päivämäärät', value: '30.7.–2.8.2026' }, en: { label: 'Dates', value: '30 Jul – 2 Aug 2026' } },
+      { fi: { label: 'Päivämäärät', value: '29.7.–1.8.2027' }, en: { label: 'Dates', value: '29 Jul – 1 Aug 2027' } },
       { fi: { label: 'Servicepark', value: 'Paviljonki, Lutakonaukio' }, en: { label: 'Service Park', value: 'Paviljonki, Lutakonaukio' } },
       { fi: { label: 'Sarja', value: 'WRC — FIA World Rally Championship' }, en: { label: 'Series', value: 'WRC — FIA World Rally Championship' } },
     ],
     fi: {
       hero: {
         eyebrow: 'Tapahtuma · Elo',
-        title: 'Secto Rally Finland 2026',
+        title: 'Secto Rally Finland 2027',
         subtitle: 'Maailmanmestaruus-rallin yksi legendaarisin osakilpailu — Servicepark muutaman askeleen päässä satamasta.',
       },
       about:
-        'Secto Rally Finland on Suomen suurin yleisötapahtuma ja yksi WRC-sarjan klassisimmista osakilpailuista. Vuonna 2026 ralli järjestetään 30.7.–2.8., ja Servicepark sijoittuu jälleen Paviljongille, kävelymatkan päähän Lutakon satamasta.',
+        'Secto Rally Finland on Suomen suurin yleisötapahtuma ja yksi WRC-sarjan klassisimmista osakilpailuista. Vuonna 2027 ralli järjestetään 29.7.–1.8., ja Servicepark sijoittuu jälleen Paviljongille, kävelymatkan päähän Lutakon satamasta.',
       highlights: [
-        '30.7.–2.8.2026 Jyväskylässä',
+        '29.7.–1.8.2027 Jyväskylässä',
         'Servicepark Paviljongin pihalla — WRC-tallit lähellä',
         'WRC-sarjan klassikko — kymmeniä tuhansia kansainvälisiä kävijöitä',
         'Lutakon ravintolat, sauna ja sataman terassit ovat ralliyleisön ydinkortteli',
@@ -182,13 +182,13 @@ export const VENUES: VenueEntry[] = [
     en: {
       hero: {
         eyebrow: 'Event · Aug',
-        title: 'Secto Rally Finland 2026',
+        title: 'Secto Rally Finland 2027',
         subtitle: 'One of the most legendary rounds of the World Rally Championship — Service Park steps from the harbour.',
       },
       about:
-        'Secto Rally Finland is Finland’s biggest public sporting event and one of the most iconic rounds of the WRC season. In 2026 it runs 30 July – 2 August, with the Service Park again at Paviljonki, a short walk from Lutakon Satama.',
+        'Secto Rally Finland is Finland’s biggest public sporting event and one of the most iconic rounds of the WRC season. In 2027 it runs 29 July – 1 August, with the Service Park again at Paviljonki, a short walk from Lutakon Satama.',
       highlights: [
-        '30 Jul – 2 Aug 2026 in Jyväskylä',
+        '29 Jul – 1 Aug 2027 in Jyväskylä',
         'Service Park at Paviljonki — WRC garages within walking distance',
         'WRC classic — tens of thousands of international visitors',
         'Lutakko restaurants, saunas and harbour terraces are the rally crowd’s home block',
@@ -725,7 +725,7 @@ VENUES.push(
     phone: '+358 20 749 8700',
     address: 'Lutakonaukio, 40100 Jyväskylä',
     facts: [
-      { fi: { label: 'Päivämäärät', value: '4.–7.6.2026' }, en: { label: 'Dates', value: '4–7 Jun 2026' } },
+      { fi: { label: 'Päivämäärät', value: '10.–13.6.2027' }, en: { label: 'Dates', value: '10–13 Jun 2027' } },
       { fi: { label: 'Aukiolot', value: 'To–La 10–20 · Su 10–18' }, en: { label: 'Hours', value: 'Thu–Sat 10:00–20:00 · Sun 10:00–18:00' } },
       { fi: { label: 'Sijainti', value: 'Lutakonaukio, Jyväskylä' }, en: { label: 'Location', value: 'Lutakonaukio square, Jyväskylä' } },
       { fi: { label: 'Maita', value: 'Yli 30 maan myyjät + suomalaiset alueet' }, en: { label: 'Countries', value: 'Vendors from 30+ countries + Finnish regions' } },
@@ -736,12 +736,12 @@ VENUES.push(
       hero: {
         eyebrow: 'Tapahtuma · Kesäkuu',
         title: 'Kansainväliset Suurmarkkinat',
-        subtitle: '4.–7.6.2026 Lutakonaukiolla — yli 30 maan myyjät, käsityöt, kansainvälinen ruoka ja lapsille karnevaaliattraktioita.',
+        subtitle: '10.–13.6.2027 Lutakonaukiolla — yli 30 maan myyjät, käsityöt, kansainvälinen ruoka ja lapsille karnevaaliattraktioita.',
       },
       about:
-        'Jyväskylän Kansainväliset Suurmarkkinat tuovat Lutakonaukiolle yli 30 maan myyjät kesäkuun ensimmäisenä viikonloppuna. Tarjolla erikoistuotteita, kansainvälisiä ruokapisteitä, käsitöitä, tekstiilejä ja lasten karnevaalia — konsepti perustuu siihen, että tuottajat itse esittelevät ja myyvät tuotteitaan.',
+        'Jyväskylän Kansainväliset Suurmarkkinat tuovat Lutakonaukiolle yli 30 maan myyjät kesäkuun toisena viikonloppuna. Tarjolla erikoistuotteita, kansainvälisiä ruokapisteitä, käsitöitä, tekstiilejä ja lasten karnevaalia — konsepti perustuu siihen, että tuottajat itse esittelevät ja myyvät tuotteitaan.',
       highlights: [
-        'To 4.6. 10–20 · Pe 5.6. 10–20 · La 6.6. 10–20 · Su 7.6. 10–18',
+        'To 10.6. 10–20 · Pe 11.6. 10–20 · La 12.6. 10–20 · Su 13.6. 10–18',
         'Yli 30 maan myyjät + suomalaiset alueet',
         'Kansainväliset ruokapisteet, käsityöt, tekstiilit, erikoistuotteet',
         'Lasten karnevaaliattraktioita',
@@ -756,10 +756,10 @@ VENUES.push(
       hero: {
         eyebrow: 'Event · June',
         title: 'International Grand Markets',
-        subtitle: '4–7 June 2026 on Lutakonaukio — vendors from 30+ countries, crafts, international food and a children’s carnival.',
+        subtitle: '10–13 June 2027 on Lutakonaukio — vendors from 30+ countries, crafts, international food and a children’s carnival.',
       },
       about:
-        'Jyväskylä International Grand Markets bring vendors from over 30 countries to Lutakonaukio for the first weekend of June. The market features specialty goods, international food stations, crafts, textiles and a children’s carnival — built on the idea that producers themselves present and sell their products.',
+        'Jyväskylä International Grand Markets bring vendors from over 30 countries to Lutakonaukio for the second weekend of June. The market features specialty goods, international food stations, crafts, textiles and a children’s carnival — built on the idea that producers themselves present and sell their products.',
       highlights: [
         'Thu–Sat 10:00–20:00 · Sun 10:00–18:00',
         'Vendors from 30+ countries + Finnish regions',
@@ -1026,7 +1026,7 @@ VENUES.push(
       { fi: { label: 'Slogan', value: '"Suomen monipuolisin tapahtumatalo"' }, en: { label: 'Tagline', value: '"Finland’s most versatile event house"' } },
       { fi: { label: 'Käyttötarkoitukset', value: 'Messut, kongressit, seminaarit, yritystapahtumat, konsertit, gaalat' }, en: { label: 'Use cases', value: 'Trade fairs, congresses, seminars, corporate events, concerts, galas' } },
       { fi: { label: 'Palvelut', value: 'Omat ravintolat, AV-tekniikka, parkkihalli, Paviljonki Productions -tapahtumatuotanto' }, en: { label: 'Services', value: 'In-house restaurants, AV technology, parking, Paviljonki Productions in-house event management' } },
-      { fi: { label: 'Tunnetut tapahtumat 2026', value: 'Cheerleadingin SM 13.–14.6. · BUS 2026 -messut 16.–17.6. · Secto Rally Finland Servicepark 30.7.–2.8. · Jyväskylä Sinfonia -konsertit' }, en: { label: 'Notable events 2026', value: 'Cheerleading SM 13–14 Jun · BUS 2026 trade fair 16–17 Jun · Secto Rally Finland Service Park 30 Jul – 2 Aug · Jyväskylä Sinfonia concerts' } },
+      { fi: { label: 'Tunnettuja tapahtumia 2027', value: 'Secto Rally Finland Servicepark 29.7.–1.8. · messut ja kongressit ympäri vuoden · Jyväskylä Sinfonia -konsertit' }, en: { label: 'Notable events 2027', value: 'Secto Rally Finland Service Park 29 Jul – 1 Aug · trade fairs and congresses year-round · Jyväskylä Sinfonia concerts' } },
       { fi: { label: 'Y-tunnus', value: '0626505-0' }, en: { label: 'Business ID', value: '0626505-0' } },
     ],
     fi: {
@@ -1042,7 +1042,7 @@ VENUES.push(
         '"Suomen monipuolisin tapahtumatalo" — messut, kongressit, konsertit, gaalat',
         'Operaattori: Jyväskylän Messut Oy (Y 0626505-0)',
         'Omat ravintolat, AV-tekniikka, parkkihalli, Paviljonki Productions -tapahtumatuotanto',
-        'Tunnettuja tapahtumia 2026: Cheerleading SM 13.–14.6., BUS 2026 16.–17.6., Secto Rally Finland Servicepark 30.7.–2.8., Jyväskylä Sinfonia',
+        'Tunnettuja tapahtumia 2027: Secto Rally Finland Servicepark 29.7.–1.8., messut ja kongressit ympäri vuoden, Jyväskylä Sinfonia',
         'Yhteys: +358 14 339 8100 · paviljonki@paviljonki.fi · paviljonki.fi',
       ],
       pitch:
@@ -1061,7 +1061,7 @@ VENUES.push(
         '"Finland’s most versatile event house" — trade fairs, congresses, concerts, galas',
         'Operator: Jyväskylän Messut Oy (Business ID 0626505-0)',
         'In-house restaurants, AV technology, parking, Paviljonki Productions event production',
-        'Notable events 2026: Cheerleading SM 13–14 Jun · BUS 2026 trade fair 16–17 Jun · Secto Rally Finland Service Park 30 Jul – 2 Aug · Jyväskylä Sinfonia',
+        'Notable events 2027: Secto Rally Finland Service Park 29 Jul – 1 Aug · trade fairs and congresses year-round · Jyväskylä Sinfonia',
         'Contact: +358 14 339 8100 · paviljonki@paviljonki.fi · paviljonki.fi',
       ],
       pitch:
