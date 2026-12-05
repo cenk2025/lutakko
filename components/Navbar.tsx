@@ -15,6 +15,7 @@ import {
   type NavMenuGroup,
 } from '@/data/content';
 import AuthModal from './AuthModal';
+import BrandLogo from '@/components/BrandLogo';
 
 interface Props {
   activeCategory: Category;
@@ -102,7 +103,7 @@ export default function Navbar({ activeCategory, onNavigate }: Props) {
               className="group flex items-center gap-3"
               aria-label="Lutakon Satama — Home"
             >
-              <BrandMark color={activeCategory.themeColor} />
+              <BrandLogo size={40} />
               <div className="flex flex-col items-start leading-tight">
                 <span className="font-display text-base font-extrabold tracking-tight text-white sm:text-lg">
                   Lutakko.info
@@ -439,31 +440,6 @@ function MobileGroup({
 }
 
 /* ---------- Brand mark ---------- */
-function BrandMark({ color }: { color: string }) {
-  return (
-    <span
-      className="relative grid h-10 w-10 place-items-center rounded-xl border"
-      style={{
-        borderColor: 'rgba(255,255,255,0.18)',
-        background: `radial-gradient(circle at 30% 30%, ${color}26, transparent 65%)`,
-      }}
-    >
-      <svg
-        viewBox="0 0 32 32"
-        className="h-6 w-6"
-        fill="none"
-        stroke={color}
-        strokeWidth="2"
-        strokeLinecap="round"
-      >
-        <path d="M3 21c3-2 5-2 8 0s5 2 8 0 5-2 8 0" />
-        <path d="M16 6v16" />
-        <circle cx="16" cy="6" r="2" fill={color} stroke="none" />
-        <path d="M11 16h10" />
-      </svg>
-    </span>
-  );
-}
 
 function Arrow() {
   return (

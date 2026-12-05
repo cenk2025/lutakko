@@ -4,6 +4,7 @@ import { FormEvent, useState } from 'react';
 import { motion } from 'framer-motion';
 import { useLang } from '@/context/LanguageContext';
 import { CATEGORIES, FOOTER_LINKS, NAV_LINKS, SITE_META } from '@/data/content';
+import BrandLogo from '@/components/BrandLogo';
 
 export default function Footer() {
   const { lang } = useLang();
@@ -49,16 +50,7 @@ export default function Footer() {
           {/* Brand block */}
           <div>
             <div className="flex items-center gap-3">
-              <span
-                aria-hidden
-                className="grid h-12 w-12 place-items-center rounded-2xl border border-white/15 bg-white/5"
-              >
-                <svg viewBox="0 0 32 32" className="h-7 w-7" fill="none" stroke="#a3e635" strokeWidth="2" strokeLinecap="round">
-                  <path d="M3 21c3-2 5-2 8 0s5 2 8 0 5-2 8 0" />
-                  <path d="M16 6v16" />
-                  <circle cx="16" cy="6" r="2" fill="#a3e635" stroke="none" />
-                </svg>
-              </span>
+              <BrandLogo size={48} />
               <div>
                 <h3 className="font-display text-xl font-extrabold text-white">{meta.name}</h3>
                 <p className="text-[0.7rem] uppercase tracking-[0.32em] text-white/60">
