@@ -120,3 +120,22 @@ export function adStatus(ad: Ad, now = Date.now()): AdStatus {
   if (ad.ends_at && Date.parse(ad.ends_at) <= now) return 'expired';
   return 'live';
 }
+
+/* ------------------------------------------------------------------ */
+/*  URL safety — mirrors the ads_*_scheme CHECK constraints in         */
+/*  supabase/migrations/2026-12-05_security_hardening.sql              */
+/* ------------------------------------------------------------------ */
+
+/** CTA links: only https:// and mailto:. Anything else → null (not rendered). */
+export function safeAdHref(href: string | null | undefined): string | null {
+  if (!href) return null;
+  const v = href.trim();
+  return /^(https:\/\/|mailto:)/i.test(v) ? v : null;
+}
+
+/** Ad images: https:// or a site-relative path (/images/...). */
+export function safeAdImage(src: string | null | undefined): string | null {
+  if (!src) return null;
+  const v = src.trim();
+  return /^(https:\/\/|\/[^/])/i.test(v) ? v : null;
+}

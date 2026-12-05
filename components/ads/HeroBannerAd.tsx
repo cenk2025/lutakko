@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { useLang } from '@/context/LanguageContext';
-import { getLiveAds, type Ad } from '@/lib/ads';
+import { getLiveAds, safeAdHref, safeAdImage, type Ad } from '@/lib/ads';
 import SmartImage from '@/components/SmartImage';
 
 /**
@@ -61,9 +61,9 @@ export default function HeroBannerAd() {
             {ad.body && (
               <p className="mt-3 max-w-xl text-base font-light text-white/80 sm:text-lg">{ad.body}</p>
             )}
-            {ad.cta_label && ad.cta_href && (
+            {ad.cta_label && safeAdHref(ad.cta_href) && (
               <a
-                href={ad.cta_href}
+                href={safeAdHref(ad.cta_href) ?? undefined}
                 rel="sponsored noopener"
                 className="mt-6 inline-flex items-center gap-2 rounded-full bg-gradient-to-br from-cyan-400 to-lime-400 px-6 py-3 text-xs font-semibold uppercase tracking-[0.28em] text-black transition-transform hover:scale-[1.02]"
               >
@@ -75,9 +75,9 @@ export default function HeroBannerAd() {
               </a>
             )}
           </div>
-          {ad.image_url ? (
+          {safeAdImage(ad.image_url) ? (
             <SmartImage
-              src={ad.image_url}
+              src={safeAdImage(ad.image_url)!}
               alt={ad.title}
               fallbackRgb={[34, 211, 238]}
               className="aspect-[4/3] w-full rounded-2xl border border-white/10"

@@ -52,8 +52,15 @@ supabase secrets set \
 ## 3) Deploy the function
 
 ```bash
-supabase functions deploy send-booking-reminders
+supabase functions deploy send-booking-reminders --no-verify-jwt
 ```
+
+> **`--no-verify-jwt` is required.** By default the Supabase gateway expects a
+> valid Supabase JWT in `Authorization: Bearer …` and rejects anything else
+> with 401 *before* the function runs. pg_cron sends `Bearer <CRON_SECRET>`,
+> which is not a JWT, so without this flag no reminder is ever sent. The
+> function checks `CRON_SECRET` itself (and refuses every request if it is
+> unset), so it stays protected.
 
 CLI uploads the code + sets up the public HTTPS endpoint. The URL pattern is:
 
@@ -123,6 +130,6 @@ select status, return_message, start_time
 
 ## 7) Iteration / rollback
 
-- Edit `index.ts` locally, re-run `supabase functions deploy send-booking-reminders`. Existing scheduled jobs keep working.
+- Edit `index.ts` locally, re-run `supabase functions deploy send-booking-reminders --no-verify-jwt`. Existing scheduled jobs keep working.
 - To pause: `select cron.unschedule('send-booking-reminders');` in the SQL editor. Re-run the migration to re-enable.
 - To remove permanently: same `unschedule` call + `supabase functions delete send-booking-reminders`.

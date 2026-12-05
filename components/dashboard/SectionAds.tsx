@@ -18,6 +18,8 @@ import {
   deleteAd,
   listAllAds,
   updateAd,
+  safeAdHref,
+  safeAdImage,
 } from '@/lib/ads';
 
 const PLACEMENTS: AdPlacement[] = [
@@ -294,6 +296,18 @@ function AdEditor({
     setErr(null);
     if (!form.title.trim()) {
       setErr(lang === 'fi' ? 'Otsikko vaaditaan.' : 'Title is required.');
+      return;
+    }
+    if (form.cta_href && !safeAdHref(form.cta_href)) {
+      setErr(lang === 'fi'
+        ? 'CTA-linkin täytyy alkaa https:// tai mailto:'
+        : 'CTA link must start with https:// or mailto:');
+      return;
+    }
+    if (form.image_url && !safeAdImage(form.image_url)) {
+      setErr(lang === 'fi'
+        ? 'Kuvan osoitteen täytyy alkaa https:// tai /'
+        : 'Image URL must start with https:// or /');
       return;
     }
     setBusy(true);
