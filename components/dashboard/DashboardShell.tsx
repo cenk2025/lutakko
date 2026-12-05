@@ -5,6 +5,7 @@ import { motion } from 'framer-motion';
 import { useAuth } from '@/context/AuthContext';
 import { useLang } from '@/context/LanguageContext';
 import { DASHBOARD_COPY, type DashboardTab } from '@/data/dashboard';
+import BrandLogo from '@/components/BrandLogo';
 
 interface Props {
   activeTab: DashboardTab;
@@ -52,13 +53,7 @@ export default function DashboardShell({ activeTab, onTabChange, children }: Pro
             className="inline-flex items-center gap-3"
             aria-label="Lutakon Satama — Home"
           >
-            <span className="grid h-10 w-10 place-items-center rounded-xl border border-white/15 bg-white/5">
-              <svg viewBox="0 0 32 32" className="h-6 w-6" fill="none" stroke="#a3e635" strokeWidth="2" strokeLinecap="round">
-                <path d="M3 21c3-2 5-2 8 0s5 2 8 0 5-2 8 0" />
-                <path d="M16 6v16" />
-                <circle cx="16" cy="6" r="2" fill="#a3e635" stroke="none" />
-              </svg>
-            </span>
+            <BrandLogo size={40} />
             <div className="leading-tight">
               <p className="font-display text-base font-extrabold text-white sm:text-lg">
                 Lutakko.info

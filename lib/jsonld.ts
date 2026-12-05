@@ -25,7 +25,7 @@ export function organizationLd() {
     legalName: 'Voon IQ',
     url: 'https://voon.fi',
     email: 'info@lutakko.info',
-    logo: `${SITE_URL}/favicon.svg`,
+    logo: `${SITE_URL}/icon-512.png`,
     description:
       'Voon IQ is a Finnish destination-marketing studio behind Lutakko.info, the official visitor and partner platform for Lutakon Satama in Jyväskylä.',
     foundingLocation: 'Jyväskylä, Finland',
