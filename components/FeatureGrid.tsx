@@ -17,7 +17,7 @@ export default function FeatureGrid({ category }: Props) {
   return (
     <section
       id={category.id}
-      className="relative isolate overflow-hidden py-24 sm:py-32"
+      className="relative isolate overflow-hidden pt-20 pb-24 sm:pt-24 sm:pb-32"
       style={{
         background:
           'linear-gradient(180deg, rgba(5,7,13,1) 0%, rgba(10,15,28,1) 50%, rgba(5,7,13,1) 100%)',
