@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { useLang } from '@/context/LanguageContext';
-import { getLiveAds, type Ad } from '@/lib/ads';
+import { getLiveAds, safeAdHref, safeAdImage, type Ad } from '@/lib/ads';
 import SmartImage from '@/components/SmartImage';
 
 interface Props {
@@ -59,9 +59,9 @@ export default function SponsoredCard({ category, themeRgb = [34, 211, 238] }: P
         )}
       </div>
 
-      {ad.image_url && (
+      {safeAdImage(ad.image_url) && (
         <SmartImage
-          src={ad.image_url}
+          src={safeAdImage(ad.image_url)!}
           alt={ad.title}
           fallbackRgb={themeRgb}
           className="relative mt-5 aspect-[16/9] w-full overflow-hidden rounded-2xl border border-white/10"
@@ -75,9 +75,9 @@ export default function SponsoredCard({ category, themeRgb = [34, 211, 238] }: P
       {ad.body && (
         <p className="relative mt-2 text-base font-light leading-relaxed text-white/80">{ad.body}</p>
       )}
-      {ad.cta_label && ad.cta_href && (
+      {ad.cta_label && safeAdHref(ad.cta_href) && (
         <a
-          href={ad.cta_href}
+          href={safeAdHref(ad.cta_href) ?? undefined}
           rel="sponsored noopener"
           className="relative mt-6 inline-flex items-center gap-2 text-[0.7rem] font-semibold uppercase tracking-[0.32em] text-amber-300 hover:text-amber-200"
         >

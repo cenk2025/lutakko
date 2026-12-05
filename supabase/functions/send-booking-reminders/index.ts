@@ -63,11 +63,14 @@ interface ProfileRow {
 
 Deno.serve(async (req) => {
   /* ---- auth: only pg_cron / manual curl with CRON_SECRET may run ---- */
-  if (CRON_SECRET) {
-    const auth = req.headers.get('Authorization') ?? '';
-    if (auth !== `Bearer ${CRON_SECRET}`) {
-      return new Response('Unauthorized', { status: 401 });
-    }
+  // Fail closed: if the secret was never configured, refuse every request
+  // rather than letting anyone on the internet trigger e-mail sends.
+  if (!CRON_SECRET) {
+    return new Response('CRON_SECRET not configured', { status: 500 });
+  }
+  const auth = req.headers.get('Authorization') ?? '';
+  if (auth !== `Bearer ${CRON_SECRET}`) {
+    return new Response('Unauthorized', { status: 401 });
   }
 
   const supabase = createClient(SUPABASE_URL, SUPABASE_SERVICE_ROLE, {
@@ -134,7 +137,9 @@ Deno.serve(async (req) => {
     }
 
     const lang   = profile?.preferred_lang ?? 'fi';
-    const titled = b.title?.trim() || labelForItem(b.kind, b.item_key, lang);
+    // Strip line breaks: the title goes into the Subject header.
+    const titled = (b.title?.trim() || labelForItem(b.kind, b.item_key, lang))
+      .replace(/[\r\n]+/g, ' ');
     const startsLocal = formatHelsinki(b.starts_at, lang);
     const endsLocal   = formatHelsinki(b.ends_at, lang, true);
 
@@ -242,8 +247,8 @@ function buildHtml(opts: {
 }): string {
   const { name, title, startsLocal, endsLocal, partySize, notes, lang } = opts;
   const greeting = lang === 'fi'
-    ? (name ? `Hei ${name},` : 'Hei,')
-    : (name ? `Hi ${name},` : 'Hi,');
+    ? (name ? `Hei ${escapeHtml(name)},` : 'Hei,')
+    : (name ? `Hi ${escapeHtml(name)},` : 'Hi,');
   const intro = lang === 'fi'
     ? 'Tämä on muistutus tulevasta varauksestasi Lutakko.info-palvelussa.'
     : 'This is a reminder of your upcoming Lutakko.info booking.';
@@ -311,5 +316,6 @@ function escapeHtml(s: string): string {
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;');
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
 }
