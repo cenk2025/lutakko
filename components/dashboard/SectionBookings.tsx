@@ -5,7 +5,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { useLang } from '@/context/LanguageContext';
 import { useAuth } from '@/context/AuthContext';
 import { DASHBOARD_COPY, resolveItemLabel } from '@/data/dashboard';
-import { cancelBooking, listBookings, type Booking } from '@/lib/bookings';
+import { cancelBooking, deleteBooking, listBookings, type Booking } from '@/lib/bookings';
 
 type Filter = 'all' | 'upcoming' | 'past' | 'cancelled' | 'activity' | 'sauna';
 
@@ -65,6 +65,19 @@ export default function SectionBookings({ refreshKey = 0 }: Props) {
     try {
       await cancelBooking(id);
       await reload();
+    } catch (err) {
+      setError(err instanceof Error ? err.message : String(err));
+    } finally {
+      setBusyId(null);
+    }
+  };
+
+  const onDelete = async (id: string) => {
+    if (!window.confirm(t.bookings.deleteConfirm)) return;
+    setBusyId(id);
+    try {
+      await deleteBooking(id);
+      setItems((prev) => prev.filter((b) => b.id !== id));
     } catch (err) {
       setError(err instanceof Error ? err.message : String(err));
     } finally {
@@ -145,6 +158,7 @@ export default function SectionBookings({ refreshKey = 0 }: Props) {
               booking={b}
               busy={busyId === b.id}
               onCancel={() => onCancel(b.id)}
+              onDelete={() => onDelete(b.id)}
             />
           ))}
         </AnimatePresence>
@@ -157,10 +171,12 @@ function BookingRow({
   booking,
   busy,
   onCancel,
+  onDelete,
 }: {
   booking: Booking;
   busy: boolean;
   onCancel: () => void;
+  onDelete: () => void;
 }) {
   const { lang } = useLang();
   const t = DASHBOARD_COPY[lang];
@@ -231,7 +247,8 @@ function BookingRow({
             : t.common.confirmed}
       </span>
 
-      {!isCancelled && !isPast && (
+      {/* Upcoming → cancel first; cancelled or past → can be deleted. */}
+      {!isCancelled && !isPast ? (
         <button
           type="button"
           onClick={onCancel}
@@ -239,6 +256,18 @@ function BookingRow({
           className="rounded-full border border-white/15 bg-white/[0.04] px-3 py-1.5 text-xs font-semibold text-white/85 hover:border-rose-300/50 hover:text-rose-200 disabled:opacity-60"
         >
           {busy ? t.common.cancelling : t.common.cancel}
+        </button>
+      ) : (
+        <button
+          type="button"
+          onClick={onDelete}
+          disabled={busy}
+          className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/[0.04] px-3 py-1.5 text-xs font-semibold text-white/75 hover:border-rose-300/50 hover:text-rose-200 disabled:opacity-60"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+            <path d="M4 7h16M10 11v6M14 11v6M6 7l1 12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2l1-12M9 7V4h6v3" />
+          </svg>
+          {busy ? t.bookings.deleting : t.bookings.delete}
         </button>
       )}
     </motion.li>
