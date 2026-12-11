@@ -5,7 +5,13 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { useLang } from '@/context/LanguageContext';
 import { useAuth } from '@/context/AuthContext';
 import { DASHBOARD_COPY, resolveItemLabel } from '@/data/dashboard';
-import { cancelBooking, deleteBooking, listBookings, type Booking } from '@/lib/bookings';
+import {
+  BookingNotChangedError,
+  cancelBooking,
+  deleteBooking,
+  listBookings,
+  type Booking,
+} from '@/lib/bookings';
 
 type Filter = 'all' | 'upcoming' | 'past' | 'cancelled' | 'activity' | 'sauna';
 
@@ -66,7 +72,8 @@ export default function SectionBookings({ refreshKey = 0 }: Props) {
       await cancelBooking(id);
       await reload();
     } catch (err) {
-      setError(err instanceof Error ? err.message : String(err));
+      console.error('[bookings]', err);
+      setError(bookingWriteError(err, lang));
     } finally {
       setBusyId(null);
     }
@@ -79,7 +86,8 @@ export default function SectionBookings({ refreshKey = 0 }: Props) {
       await deleteBooking(id);
       setItems((prev) => prev.filter((b) => b.id !== id));
     } catch (err) {
-      setError(err instanceof Error ? err.message : String(err));
+      console.error('[bookings]', err);
+      setError(bookingWriteError(err, lang));
     } finally {
       setBusyId(null);
     }
@@ -289,4 +297,14 @@ function ActG() {
       <path d="M3 12h18M12 3v18" />
     </svg>
   );
+}
+
+function bookingWriteError(err: unknown, lang: 'fi' | 'en'): string {
+  const msg = err instanceof Error ? err.message : String(err);
+  if (err instanceof BookingNotChangedError || msg === 'not-signed-in' || /jwt/i.test(msg)) {
+    return lang === 'fi'
+      ? 'Varausta ei voitu muuttaa – istuntosi on ehkä vanhentunut. Kirjaudu ulos ja takaisin sisään, ja yritä uudelleen.'
+      : 'The booking could not be changed – your session may have expired. Sign out and back in, then try again.';
+  }
+  return msg;
 }
