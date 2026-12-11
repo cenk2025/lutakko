@@ -66,17 +66,46 @@ export async function createBooking(input: NewBooking): Promise<Booking> {
   return data as Booking;
 }
 
+/**
+ * PostgREST answers an UPDATE/DELETE that RLS filters out with 200 + zero
+ * rows, not an error. Ask for the affected ids back and fail loudly when
+ * nothing changed (e.g. an expired session sent the request as anon).
+ */
+export class BookingNotChangedError extends Error {
+  constructor() {
+    super('booking-not-changed');
+    this.name = 'BookingNotChangedError';
+  }
+}
+
+async function ensureSession(): Promise<void> {
+  if (!supabase) throw new Error('supabase-not-configured');
+  const { data } = await supabase.auth.getSession();
+  if (!data.session) throw new Error('not-signed-in');
+  // Refresh a token that is about to expire before writing.
+  const expiresAt = (data.session.expires_at ?? 0) * 1000;
+  if (expiresAt - Date.now() < 60_000) {
+    const { error } = await supabase.auth.refreshSession();
+    if (error) throw new Error('not-signed-in');
+  }
+}
+
 export async function cancelBooking(id: string): Promise<void> {
   if (!supabase) throw new Error('supabase-not-configured');
-  const { error } = await supabase
+  await ensureSession();
+  const { data, error } = await supabase
     .from('bookings')
     .update({ status: 'cancelled', cancelled_at: new Date().toISOString() })
-    .eq('id', id);
+    .eq('id', id)
+    .select('id');
   if (error) throw error;
+  if (!data || data.length === 0) throw new BookingNotChangedError();
 }
 
 export async function deleteBooking(id: string): Promise<void> {
   if (!supabase) throw new Error('supabase-not-configured');
-  const { error } = await supabase.from('bookings').delete().eq('id', id);
+  await ensureSession();
+  const { data, error } = await supabase.from('bookings').delete().eq('id', id).select('id');
   if (error) throw error;
+  if (!data || data.length === 0) throw new BookingNotChangedError();
 }
