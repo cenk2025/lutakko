@@ -5,6 +5,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { useLang } from '@/context/LanguageContext';
 import { useAuth } from '@/context/AuthContext';
 import { AUTH_COPY, type Lang } from '@/data/content';
+import Turnstile, { captchaEnabled, type TurnstileHandle } from '@/components/Turnstile';
 
 type Tab = 'signIn' | 'signUp' | 'magic';
 
@@ -29,6 +30,8 @@ export default function AuthModal({ open, onClose, initialTab = 'signIn' }: Prop
   const [notice, setNotice] = useState<string | null>(null);
 
   const emailRef = useRef<HTMLInputElement>(null);
+  const captchaRef = useRef<TurnstileHandle>(null);
+  const [captchaToken, setCaptchaToken] = useState<string | null>(null);
 
   // Reset state every time the modal opens
   useEffect(() => {
@@ -91,22 +94,34 @@ export default function AuthModal({ open, onClose, initialTab = 'signIn' }: Prop
       return;
     }
 
+    if (captchaEnabled && !captchaToken) {
+      setError(
+        lang === 'fi'
+          ? 'Vahvista ensin, että olet ihminen (tarkistus lomakkeen alla).'
+          : 'Please complete the human check below the form first.',
+      );
+      return;
+    }
+    const token = captchaToken ?? undefined;
+
     setBusy(true);
     try {
       if (tab === 'signIn') {
-        const { error: err } = await signIn(email, password);
+        const { error: err } = await signIn(email, password, token);
         if (err) setError(humanise(err, lang, t.notConfigured));
       } else if (tab === 'signUp') {
-        const { error: err, needsEmailConfirm } = await signUp(email, password);
+        const { error: err, needsEmailConfirm } = await signUp(email, password, token);
         if (err) setError(humanise(err, lang, t.notConfigured));
         else if (needsEmailConfirm) setNotice(t.needConfirm);
       } else {
-        const { error: err } = await signInWithMagicLink(email);
+        const { error: err } = await signInWithMagicLink(email, token);
         if (err) setError(humanise(err, lang, t.notConfigured));
         else setNotice(t.needMagic);
       }
     } finally {
       setBusy(false);
+      // Turnstile tokens are single-use.
+      captchaRef.current?.reset();
     }
   };
 
@@ -278,6 +293,8 @@ export default function AuthModal({ open, onClose, initialTab = 'signIn' }: Prop
                     </motion.p>
                   )}
                 </AnimatePresence>
+
+                <Turnstile ref={captchaRef} onToken={setCaptchaToken} lang={lang} />
 
                 <button
                   type="submit"
