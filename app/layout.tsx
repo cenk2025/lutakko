@@ -3,7 +3,7 @@ import { Plus_Jakarta_Sans } from 'next/font/google';
 import { LanguageProvider } from '@/context/LanguageContext';
 import { AuthProvider } from '@/context/AuthContext';
 import JsonLd from '@/components/seo/JsonLd';
-import { organizationLd, websiteLd } from '@/lib/jsonld';
+import { lutakkoPlaceLd, organizationLd, websiteLd } from '@/lib/jsonld';
 import './globals.css';
 
 const display = Plus_Jakarta_Sans({
@@ -18,17 +18,19 @@ export const SITE_URL = 'https://lutakko.info';
 const PRIMARY_DESCRIPTION_FI =
   'Lutakko.info on Lutakon Sataman virallinen kävijä- ja kumppanisivusto. Päijänteen pohjoisin matkustajasatama Jyväskylän sydämessä — 46 vierasvenepaikkaa, ravintolalaivoja, Saunaravintola Sataman Viilu, Tanssisali Lutakko, SuomiPop, Secto Rally Finland, OlutSatama ja 13 km Rantaraitti.';
 
-const PRIMARY_DESCRIPTION_EN =
-  'Lutakko.info is the official visitor and partner site for Lutakon Satama — Päijänne’s northernmost passenger harbour at the heart of Jyväskylä. 46 guest berths, restaurant ships, Saunaravintola Sataman Viilu, Tanssisali Lutakko, SuomiPop, Secto Rally Finland, OlutSatama and the 13 km Rantaraitti promenade.';
+
+// ~155 chars: what Google shows in results. The long texts stay for OG/Twitter.
+const SHORT_DESCRIPTION_FI =
+  'Lutakko ja Lutakon satama Jyväskylässä: SuomiPop, Secto Rally, OlutSatama, ravintolalaivat, saunat ja 46 vierasvenepaikkaa – kaikki yhdellä sivulla.';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   applicationName: 'Lutakko.info',
   title: {
-    default: 'Lutakko.info — Lutakon Satama, Jyväskylä',
+    default: 'Lutakko – Lutakon Satama, Jyväskylä | Lutakko.info',
     template: '%s · Lutakko.info',
   },
-  description: PRIMARY_DESCRIPTION_FI + ' · ' + PRIMARY_DESCRIPTION_EN,
+  description: SHORT_DESCRIPTION_FI,
   keywords: [
     'Lutakko.info',
     'Lutakko',
@@ -72,22 +74,24 @@ export const metadata: Metadata = {
   authors: [{ name: 'Voon IQ', url: 'https://voon.fi' }],
   creator: 'Voon IQ',
   publisher: 'Voon IQ',
+  // FI and EN share one URL (client-side toggle), so no hreflang pairs.
   alternates: {
     canonical: '/',
-    languages: {
-      fi: '/',
-      en: '/',
-      'x-default': '/',
-    },
+  },
+  verification: {
+    google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || undefined,
+    other: process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION
+      ? { 'msvalidate.01': process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION }
+      : undefined,
   },
   openGraph: {
-    title: 'Lutakko.info — Lutakon Satama, Jyväskylä',
-    description: PRIMARY_DESCRIPTION_EN,
+    title: 'Lutakko – Lutakon Satama, Jyväskylä',
+    description: PRIMARY_DESCRIPTION_FI,
     url: SITE_URL,
     siteName: 'Lutakko.info',
     images: [
       {
-        url: '/og-default.svg',
+        url: '/og-default.jpg',
         width: 1200,
         height: 630,
         alt: 'Lutakko.info — Lutakon Satama, Jyväskylä',
@@ -99,9 +103,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Lutakko.info — Lutakon Satama, Jyväskylä',
-    description: PRIMARY_DESCRIPTION_EN,
-    images: ['/og-default.svg'],
+    title: 'Lutakko – Lutakon Satama, Jyväskylä',
+    description: PRIMARY_DESCRIPTION_FI,
+    images: ['/og-default.jpg'],
   },
   robots: {
     index: true,
@@ -141,7 +145,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="fi" className={display.variable}>
       <body className="min-h-screen bg-ink text-white antialiased">
         {/* Global structured data — applies to every route */}
-        <JsonLd data={[organizationLd(), websiteLd()]} />
+        <JsonLd data={[organizationLd(), websiteLd(), lutakkoPlaceLd()]} />
         <LanguageProvider>
           <AuthProvider>{children}</AuthProvider>
         </LanguageProvider>
