@@ -12,6 +12,7 @@ import {
   type ActivityItem,
   type SaunaItem,
   type BookingKind,
+  BOOKINGS_ENABLED,
 } from '@/data/dashboard';
 import { createBooking } from '@/lib/bookings';
 
@@ -97,6 +98,8 @@ export default function BookingForm({ kind, item, onSuccess }: Props) {
       setBusy(false);
     }
   };
+
+  if (!BOOKINGS_ENABLED) return <BookingsComingSoon lang={lang} />;
 
   return (
     <form onSubmit={submit} className="mt-4 grid gap-4 sm:grid-cols-2">
@@ -249,4 +252,26 @@ function humaniseBookingError(err: unknown, lang: 'fi' | 'en'): string {
     return DASHBOARD_COPY[lang].common.notConfigured;
   }
   return msg;
+}
+
+function BookingsComingSoon({ lang }: { lang: 'fi' | 'en' }) {
+  return (
+    <div
+      role="status"
+      className="mt-5 rounded-2xl border border-amber-300/30 bg-amber-300/10 p-5"
+    >
+      <p className="flex items-center gap-2 text-sm font-semibold text-amber-200">
+        <svg viewBox="0 0 24 24" aria-hidden className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+          <circle cx="12" cy="12" r="9" />
+          <path d="M12 7v5l3 2" />
+        </svg>
+        {lang === 'fi' ? 'Varaukset eivät ole vielä käytössä' : 'Bookings are not active yet'}
+      </p>
+      <p className="mt-2 text-sm leading-relaxed text-white/75">
+        {lang === 'fi'
+          ? 'Sovimme parhaillaan yhteistyöstä palveluntarjoajien kanssa, ja varaukset avautuvat Lutakko.infossa pian. Siihen asti varaa suoraan palveluntarjoajalta.'
+          : 'We are finalising partnerships with the venues, and bookings will open on Lutakko.info soon. Until then, please book directly with the venue.'}
+      </p>
+    </div>
+  );
 }
