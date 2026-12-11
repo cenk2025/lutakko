@@ -244,6 +244,9 @@ export const DASHBOARD_COPY = {
       filterPast: 'Menneet',
       filterCancelled: 'Peruutetut',
       cancelConfirm: 'Haluatko varmasti peruuttaa tämän varauksen?',
+      delete: 'Poista',
+      deleting: 'Poistetaan…',
+      deleteConfirm: 'Poistetaanko tämä varaus pysyvästi? Tätä ei voi perua.',
     },
     profile: {
       title: 'Profiili',
@@ -400,6 +403,9 @@ export const DASHBOARD_COPY = {
       filterPast: 'Past',
       filterCancelled: 'Cancelled',
       cancelConfirm: 'Are you sure you want to cancel this booking?',
+      delete: 'Delete',
+      deleting: 'Deleting…',
+      deleteConfirm: 'Delete this booking permanently? This cannot be undone.',
     },
     profile: {
       title: 'Profile',
