@@ -1,6 +1,13 @@
 import type { Lang } from './content';
 
 export type BookingKind = 'activity' | 'sauna' | 'event';
+
+/**
+ * Activity / sauna bookings stay switched off until agreements with the
+ * venues are in place: the forms show a "not active yet" notice instead.
+ * Personal calendar events (SectionCalendar) are unaffected.
+ */
+export const BOOKINGS_ENABLED = false;
 export type BookingStatus = 'pending' | 'confirmed' | 'cancelled';
 
 export type DashboardTab = 'overview' | 'activities' | 'sauna' | 'calendar' | 'bookings' | 'profile' | 'ads';
