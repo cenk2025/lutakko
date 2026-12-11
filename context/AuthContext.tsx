@@ -25,9 +25,9 @@ interface AuthContextValue {
   configured: boolean;
   /** True only after the profile row has loaded AND is_admin = true. */
   isAdmin: boolean;
-  signIn: (email: string, password: string) => Promise<AuthResult>;
-  signUp: (email: string, password: string) => Promise<AuthResult>;
-  signInWithMagicLink: (email: string) => Promise<AuthResult>;
+  signIn: (email: string, password: string, captchaToken?: string) => Promise<AuthResult>;
+  signUp: (email: string, password: string, captchaToken?: string) => Promise<AuthResult>;
+  signInWithMagicLink: (email: string, captchaToken?: string) => Promise<AuthResult>;
   signOut: () => Promise<void>;
 }
 
@@ -90,18 +90,22 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     };
   }, []);
 
-  const signIn = useCallback(async (email: string, password: string): Promise<AuthResult> => {
+  const signIn = useCallback(async (email: string, password: string, captchaToken?: string): Promise<AuthResult> => {
     if (!supabase) return { error: 'auth-not-configured' };
-    const { error } = await supabase.auth.signInWithPassword({ email, password });
+    const { error } = await supabase.auth.signInWithPassword({
+      email,
+      password,
+      options: { captchaToken },
+    });
     return { error: error?.message ?? null };
   }, []);
 
-  const signUp = useCallback(async (email: string, password: string): Promise<AuthResult> => {
+  const signUp = useCallback(async (email: string, password: string, captchaToken?: string): Promise<AuthResult> => {
     if (!supabase) return { error: 'auth-not-configured' };
     const { data, error } = await supabase.auth.signUp({
       email,
       password,
-      options: { emailRedirectTo: callbackUrl() },
+      options: { emailRedirectTo: callbackUrl(), captchaToken },
     });
     return {
       error: error?.message ?? null,
@@ -110,11 +114,11 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     };
   }, []);
 
-  const signInWithMagicLink = useCallback(async (email: string): Promise<AuthResult> => {
+  const signInWithMagicLink = useCallback(async (email: string, captchaToken?: string): Promise<AuthResult> => {
     if (!supabase) return { error: 'auth-not-configured' };
     const { error } = await supabase.auth.signInWithOtp({
       email,
-      options: { emailRedirectTo: callbackUrl() },
+      options: { emailRedirectTo: callbackUrl(), captchaToken },
     });
     return { error: error?.message ?? null, needsEmailConfirm: !error };
   }, []);
