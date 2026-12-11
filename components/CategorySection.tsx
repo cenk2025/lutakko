@@ -58,7 +58,6 @@ const CategorySection = forwardRef<HTMLDivElement, Props>(function CategorySecti
               alt={category.assets.hero.alt[lang]}
               fallbackRgb={category.themeRgb}
               className="aspect-[4/5] w-full rounded-[28px] border border-white/10 shadow-[0_40px_120px_-40px_rgba(0,0,0,0.8)] sm:aspect-[5/4] lg:aspect-[4/5]"
-              loading="eager"
             />
             <div
               aria-hidden

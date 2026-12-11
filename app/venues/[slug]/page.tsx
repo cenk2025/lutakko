@@ -18,7 +18,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   const fi = venue.fi.hero;
   const en = venue.en.hero;
   const path = `/venues/${venue.slug}/`;
-  const ogImage = venue.image ? `${SITE_URL}${venue.image}` : `${SITE_URL}/og-default.svg`;
+  const ogImage = venue.image ? `${SITE_URL}${venue.image}` : `${SITE_URL}/og-default.jpg`;
 
   const title = fi.title === en.title ? fi.title : `${fi.title} · ${en.title}`;
 
@@ -27,11 +27,6 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
     description: `${fi.subtitle} — ${en.subtitle}`,
     alternates: {
       canonical: path,
-      languages: {
-        fi: path,
-        en: path,
-        'x-default': path,
-      },
     },
     openGraph: {
       title: `${fi.title} — Lutakko.info`,

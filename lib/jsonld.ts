@@ -8,6 +8,7 @@
  */
 
 import type { VenueEntry } from '@/data/venues';
+import { FAQ } from '@/data/faq';
 
 export const SITE_URL = 'https://lutakko.info';
 
@@ -34,6 +35,57 @@ export function organizationLd() {
   };
 }
 
+/* ------------------------- Lutakko (the place) ------------------------- */
+
+/**
+ * The district + harbour as a schema.org Place, tied to Wikipedia/Wikidata so
+ * search engines and AI assistants connect "Lutakko" queries to this site.
+ * Coordinates: Wikidata Q5492764 (Lutakko) / Q15304526 (Jyväskylän satama).
+ */
+export function lutakkoPlaceLd() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': ['Place', 'TouristDestination'],
+    '@id': `${SITE_URL}/#lutakko`,
+    name: 'Lutakko',
+    alternateName: ['Lutakon Satama', 'Lutakon satama', 'Jyväskylän satama', 'Lutakko Jyväskylä'],
+    description:
+      'Lutakko on Jyväskylän keskustan kaupunginosa Jyväsjärven rannalla. Sen sydän on Lutakon satama – Päijänteen pohjoisin matkustajasatama – festivaaleineen, ravintoloineen, saunoineen ja vierasvenesatamineen.',
+    url: SITE_URL,
+    image: `${SITE_URL}/og-default.jpg`,
+    address: {
+      '@type': 'PostalAddress',
+      addressLocality: 'Jyväskylä',
+      postalCode: '40100',
+      addressRegion: 'Keski-Suomi',
+      addressCountry: 'FI',
+    },
+    geo: { '@type': 'GeoCoordinates', latitude: 62.2392, longitude: 25.7606 },
+    containedInPlace: { '@type': 'City', name: 'Jyväskylä', sameAs: 'https://www.wikidata.org/wiki/Q134620' },
+    sameAs: [
+      'https://fi.wikipedia.org/wiki/Lutakko',
+      'https://www.wikidata.org/wiki/Q5492764',
+    ],
+    touristType: ['Festivaalikävijät', 'Perheet', 'Veneilijät', 'Ruokamatkailijat'],
+  };
+}
+
+/* --------------------------------- FAQ --------------------------------- */
+
+export function faqLd(lang: 'fi' | 'en' = 'fi') {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    '@id': `${SITE_URL}/#faq`,
+    inLanguage: lang,
+    mainEntity: FAQ[lang].map((item) => ({
+      '@type': 'Question',
+      name: item.q,
+      acceptedAnswer: { '@type': 'Answer', text: item.a },
+    })),
+  };
+}
+
 /* ------------------------------- Website ------------------------------- */
 
 export function websiteLd() {
@@ -48,14 +100,7 @@ export function websiteLd() {
       'Lutakko.info is the official visitor and partner site for Lutakon Satama — Päijänne’s northernmost passenger harbour at the heart of Jyväskylä, Finland. Bilingual (FI/EN).',
     inLanguage: ['fi', 'en'],
     publisher: { '@id': ORG_ID },
-    potentialAction: {
-      '@type': 'SearchAction',
-      target: {
-        '@type': 'EntryPoint',
-        urlTemplate: `${SITE_URL}/?q={search_term_string}`,
-      },
-      'query-input': 'required name=search_term_string',
-    },
+    about: { '@id': `${SITE_URL}/#lutakko` },
   };
 }
 

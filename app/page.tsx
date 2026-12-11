@@ -8,6 +8,7 @@ import HeroScrolly from '@/components/HeroScrolly';
 import CategorySection from '@/components/CategorySection';
 import CategoryDeck from '@/components/CategoryDeck';
 import HeroBannerAd from '@/components/ads/HeroBannerAd';
+import FaqSection from '@/components/FaqSection';
 import { CATEGORIES } from '@/data/content';
 
 export default function HomePage() {
@@ -110,16 +111,14 @@ export default function HomePage() {
       {/* === HERO: canvas scrollytelling with 96 frames + animated text === */}
       <HeroScrolly onAllLoaded={() => setHeroLoaded(true)} />
 
-      {/* Below-the-fold mounts only after every hero frame is buffered. */}
-      <AnimatePresence>
-        {heroLoaded && (
-          <motion.div
-            key="below-the-fold"
-            initial={{ opacity: 0, y: 24 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0 }}
-            transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
-          >
+      {/* Below-the-fold is always in the HTML (crawlers / AI assistants read it
+          without JS) but stays invisible until every hero frame is buffered. */}
+      <motion.div
+        initial={false}
+        animate={heroLoaded ? { opacity: 1, y: 0 } : { opacity: 0, y: 24 }}
+        transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
+        className={heroLoaded ? undefined : 'pointer-events-none'}
+      >
             <HeroBannerAd />
             {CATEGORIES.map((c, i) => (
               <CategorySection
@@ -131,11 +130,10 @@ export default function HomePage() {
                 }}
               />
             ))}
+            <FaqSection />
             <Footer />
             <CategoryDeck activeCategory={activeCategory} onJump={jumpTo} />
-          </motion.div>
-        )}
-      </AnimatePresence>
+      </motion.div>
     </main>
   );
 }

@@ -4,7 +4,7 @@ import { useState } from 'react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { useLang } from '@/context/LanguageContext';
-import { getVenue } from '@/data/venues';
+import { VENUES, getVenue } from '@/data/venues';
 import SmartImage from '@/components/SmartImage';
 import HeroBannerAd from '@/components/ads/HeroBannerAd';
 
@@ -209,9 +209,44 @@ export default function VenuePageClient({ slug }: Props) {
         </motion.aside>
       </section>
 
+      {/* Internal links to the rest of Lutakko (helps visitors + crawlers) */}
+      <RelatedVenues slug={venue.slug} category={venue.category} />
+
       {/* Claim / partnership CTA */}
       <ClaimSection slug={venue.slug} pitch={t.pitch} themeRgb={venue.themeRgb} />
     </main>
+  );
+}
+
+/* ----- Related venues ----- */
+function RelatedVenues({ slug, category }: { slug: string; category: string }) {
+  const { lang } = useLang();
+  const others = VENUES.filter((v) => v.slug !== slug);
+  // Same category first, then the rest — capped so the block stays compact.
+  const related = [
+    ...others.filter((v) => v.category === category),
+    ...others.filter((v) => v.category !== category),
+  ].slice(0, 8);
+
+  return (
+    <section className="mx-auto mt-20 max-w-6xl px-6 sm:px-10 lg:px-14" aria-labelledby="related-heading">
+      <h2 id="related-heading" className="font-display text-2xl font-extrabold text-white sm:text-3xl">
+        {lang === 'fi' ? 'Lutakossa myös' : 'Also in Lutakko'}
+      </h2>
+      <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        {related.map((v) => (
+          <li key={v.slug}>
+            <Link
+              href={`/venues/${v.slug}/`}
+              className="block h-full rounded-2xl border border-white/10 bg-white/[0.04] p-4 transition-colors hover:border-white/25 hover:bg-white/[0.07]"
+            >
+              <span className="text-[0.62rem] uppercase tracking-[0.3em] text-white/50">{v[lang].hero.eyebrow}</span>
+              <span className="mt-2 block text-sm font-medium text-white sm:text-base">{v[lang].hero.title}</span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </section>
   );
 }
 
