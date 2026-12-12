@@ -178,23 +178,33 @@ export function localBusinessLd(
 
 /* ------------------------------- Event -------------------------------- */
 
-interface EventDates {
+interface EventMeta {
   startISO?: string;
   endISO?: string;
+  /** Who actually runs the event (not Voon IQ – we only list it). */
+  organizer?: { name: string; url: string };
+  /** Who appears at the event. Google recommends `performer` for Event rich results. */
+  performer?: { type: 'PerformingGroup' | 'Organization' | 'Person'; name: string };
 }
 
-export function eventLd(venue: VenueEntry, lang: 'fi' | 'en', dates: EventDates = {}) {
+/** Fallback when a venue has no own photo: Google wants an `image` on every Event. */
+const DEFAULT_IMAGE = `${SITE_URL}/og-default.jpg`;
+
+export function eventLd(venue: VenueEntry, lang: 'fi' | 'en', meta: EventMeta = {}) {
   const t = venue[lang];
+  const pageUrl = `${SITE_URL}/venues/${venue.slug}/`;
+  const officialUrl = venue.url ?? pageUrl;
   return {
     '@context': 'https://schema.org',
     '@type': 'Event',
-    '@id': `${SITE_URL}/venues/${venue.slug}/#event`,
+    '@id': `${pageUrl}#event`,
     name: t.hero.title,
     description: t.about,
-    url: venue.url ?? `${SITE_URL}/venues/${venue.slug}/`,
-    image: venue.image ? `${SITE_URL}${venue.image}` : undefined,
-    startDate: dates.startISO,
-    endDate: dates.endISO,
+    url: pageUrl,
+    sameAs: venue.url ? [venue.url] : undefined,
+    image: [venue.image ? `${SITE_URL}${venue.image}` : DEFAULT_IMAGE],
+    startDate: meta.startISO,
+    endDate: meta.endISO,
     eventStatus: 'https://schema.org/EventScheduled',
     eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
     location: {
@@ -202,18 +212,44 @@ export function eventLd(venue: VenueEntry, lang: 'fi' | 'en', dates: EventDates 
       name: 'Lutakon Satama, Jyväskylä',
       address: placeAddress(venue.address ?? 'Lutakko, Jyväskylä'),
     },
-    organizer: { '@id': ORG_ID },
+    // Tickets are sold on the organiser's own site; we point there.
+    offers: {
+      '@type': 'Offer',
+      url: officialUrl,
+      priceCurrency: 'EUR',
+      availability: 'https://schema.org/InStock',
+    },
+    performer: meta.performer
+      ? { '@type': meta.performer.type, name: meta.performer.name }
+      : { '@type': 'PerformingGroup', name: t.hero.title },
+    organizer: meta.organizer
+      ? { '@type': 'Organization', name: meta.organizer.name, url: meta.organizer.url }
+      : { '@type': 'Organization', name: t.hero.title, url: officialUrl },
     isAccessibleForFree: false,
   };
 }
 
 /** Known event windows (kept here so the SEO layer doesn't depend on the
- *  bullet copy in data/content.ts). All times in Europe/Helsinki, ISO-8601. */
-export const EVENT_DATES: Record<string, EventDates> = {
+ *  bullet copy in data/content.ts). All times in Europe/Helsinki, ISO-8601.
+ *  An event without a startDate is not emitted as schema.org/Event (Google
+ *  treats a missing startDate as a critical error). */
+export const EVENT_DATES: Record<string, EventMeta> = {
   olutsatama:          { }, // 2027 dates not announced yet
-  suomipop:            { startISO: '2027-07-15', endISO: '2027-07-17' },
-  'secto-rally':       { startISO: '2027-07-29', endISO: '2027-08-01' },
-  'finlandia-marathon':{ startISO: '2027-09-17', endISO: '2027-09-18' },
+  suomipop: {
+    startISO: '2027-07-15', endISO: '2027-07-17',
+    organizer: { name: 'SuomiPop Festivaali', url: 'https://suomipopfestivaali.fi/jyvaskyla/' },
+    performer: { type: 'PerformingGroup', name: 'SuomiPop Festivaali 2027 -artistit' },
+  },
+  'secto-rally': {
+    startISO: '2027-07-29', endISO: '2027-08-01',
+    organizer: { name: 'Secto Rally Finland', url: 'https://sectorallyfinland.fi/' },
+    performer: { type: 'Organization', name: 'FIA World Rally Championship' },
+  },
+  'finlandia-marathon': {
+    startISO: '2027-09-17', endISO: '2027-09-18',
+    organizer: { name: 'Finlandia-maraton', url: 'https://finlandiamarathon.fi/' },
+    performer: { type: 'PerformingGroup', name: 'Finlandia-maratonin juoksijat' },
+  },
 };
 
 /* ----------------------------- VenueAuto ------------------------------ */
@@ -237,7 +273,10 @@ const VENUE_TYPE_MAP: Record<string, Parameters<typeof localBusinessLd>[2]> = {
  *  venue or event, based on its `kind` and `slug`. */
 export function venueLd(venue: VenueEntry, lang: 'fi' | 'en' = 'fi') {
   if (venue.kind === 'event') {
-    return eventLd(venue, lang, EVENT_DATES[venue.slug] ?? {});
+    const meta = EVENT_DATES[venue.slug] ?? {};
+    if (meta.startISO) return eventLd(venue, lang, meta);
+    // Dates not announced: describe it as an attraction instead of a dateless Event.
+    return localBusinessLd(venue, lang, 'TouristAttraction');
   }
   const type = VENUE_TYPE_MAP[venue.slug] ?? 'LocalBusiness';
   return localBusinessLd(venue, lang, type);
