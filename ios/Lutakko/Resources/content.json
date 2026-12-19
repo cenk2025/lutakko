@@ -1,0 +1,2293 @@
+{
+    "schemaVersion": 1,
+    "groups": [
+        {
+            "id": "events",
+            "title": {
+                "fi": "Tapahtumat",
+                "en": "Events"
+            }
+        },
+        {
+            "id": "food-sauna",
+            "title": {
+                "fi": "Ruoka & Sauna",
+                "en": "Dine & Sauna"
+            }
+        },
+        {
+            "id": "culture-sports",
+            "title": {
+                "fi": "Kulttuuri & liikunta",
+                "en": "Culture & sports"
+            }
+        },
+        {
+            "id": "business-majoitus",
+            "title": {
+                "fi": "Business & Majoitus",
+                "en": "Business & Accommodation"
+            }
+        }
+    ],
+    "venues": [
+        {
+            "slug": "olutsatama",
+            "group": "events",
+            "title": {
+                "fi": "OlutSatama 2027",
+                "en": "OlutSatama 2027"
+            },
+            "eyebrow": {
+                "fi": "Tapahtuma · Kesäkuu",
+                "en": "Event · June"
+            },
+            "subtitle": {
+                "fi": "\"Suomen paras olut-tapahtuma\" Lutakonaukiolla — vuoden 2027 päivämäärät julkaistaan myöhemmin.",
+                "en": "“Finland’s best beer event” on Lutakonaukio square — 2027 dates to be announced."
+            },
+            "about": {
+                "fi": "OlutSatama on Jyväskylän kesän odotetuin olut- ja ruokatapahtuma. Yli 200 panimon kattaus kerääntyy Lutakonaukiolle, ja kolme festivaalipäivää sisältävät myös ruokapisteitä sekä lavaohjelmaa. Vuonna 2026 tapahtuma järjestettiin jo kymmenettä kertaa.",
+                "en": "OlutSatama is Jyväskylä’s most anticipated summer beer-and-food festival. Over 200 breweries take over Lutakonaukio, and the three-day programme adds food vendors and live stage acts. The 2026 edition was its tenth."
+            },
+            "highlights": {
+                "fi": [
+                    "Vuoden 2027 päivämäärät vahvistuvat myöhemmin — seuraa olutsatama.fi",
+                    "200+ panimoa, ruokapisteet, lavaohjelma",
+                    "49 000+ kävijää vuodesta 2016",
+                    "Yhteistyökumppanit: Aito Elämys, Teerenpeli, Harvestian, Maukka, WorkPower"
+                ],
+                "en": [
+                    "2027 dates to be announced — follow olutsatama.fi",
+                    "200+ breweries, food stalls, on-stage programme",
+                    "49,000+ visitors since 2016",
+                    "Partners: Aito Elämys, Teerenpeli, Harvestian, Maukka, WorkPower"
+                ]
+            },
+            "image": "/images/featured/festivals-culture/hero.jpg",
+            "url": "https://www.olutsatama.fi/",
+            "email": null,
+            "phone": null,
+            "address": "Lutakonaukio, Jyväskylä",
+            "latitude": null,
+            "longitude": null,
+            "startDate": null,
+            "endDate": null,
+            "facts": [
+                {
+                    "label": {
+                        "fi": "Päivämäärät",
+                        "en": "Dates"
+                    },
+                    "value": {
+                        "fi": "Kesäkuu 2027 (päivät vahvistuvat)",
+                        "en": "June 2027 (dates TBA)"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Sijainti",
+                        "en": "Location"
+                    },
+                    "value": {
+                        "fi": "Lutakonaukio, Satamakatu 3",
+                        "en": "Lutakonaukio square, Satamakatu 3"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Panimot",
+                        "en": "Breweries"
+                    },
+                    "value": {
+                        "fi": "200+ panimoa, 49 000+ kävijää (2016–2025)",
+                        "en": "200+ breweries, 49,000+ visitors since 2016"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Sisäänkäynti",
+                        "en": "Entrance"
+                    },
+                    "value": {
+                        "fi": "Lutakonaukion puolelta, Sokos Hotel Paviljongin vieressä",
+                        "en": "Lutakonaukio side, next to Sokos Hotel Paviljonki"
+                    }
+                }
+            ],
+            "lineup": [],
+            "faq": [],
+            "showsStay": false,
+            "commerce": {
+                "ticketInfo": null,
+                "ticketFaq": []
+            }
+        },
+        {
+            "slug": "suomipop",
+            "group": "events",
+            "title": {
+                "fi": "Suomipop Festivaali Jyväskylä 2027",
+                "en": "Suomipop Festival Jyväskylä 2027"
+            },
+            "eyebrow": {
+                "fi": "Tapahtuma · Heinäkuu",
+                "en": "Event · July"
+            },
+            "subtitle": {
+                "fi": "Kolme päivää, kymmeniä artisteja, yksi rantanäkymä — Lutakko muuttuu Suomen suurimmaksi kesäsaliksi.",
+                "en": "Three days, dozens of artists, one lakefront view — Lutakko becomes Finland’s biggest open-air living room."
+            },
+            "about": {
+                "fi": "Suomipop Festivaali on yksi Suomen suurimmista kotimaisen popin festivaaleista. Heinäkuun puolivälin viikonloppu kokoaa Lutakon rantaan kymmenet artistit ja kymmenettuhannet kävijät — kaupungin keskusta kuuluu festivaalille kolmen päivän ajan.",
+                "en": "SuomiPop is one of Finland’s biggest Finnish-pop festivals. A mid-July weekend gathers dozens of artists and tens of thousands of visitors to Lutakko — the city centre belongs to the festival for three days."
+            },
+            "highlights": {
+                "fi": [
+                    "15.–17.7.2027 Jyväskylässä",
+                    "Päälava rannalla — Pohjoismaiden komein järvinäkymä esiintyjien takana",
+                    "Aukion ympärillä street food + pop-up-baareja",
+                    "Hotellit: Solo Sokos Hotel Paviljonki Lutakossa, Original Sokos Hotel Alexandra keskustassa"
+                ],
+                "en": [
+                    "15–17 Jul 2027 in Jyväskylä",
+                    "Lakefront mainstage with the Nordics’ most cinematic backdrop",
+                    "Street food + pop-up bars around the square",
+                    "Hotels: Solo Sokos Hotel Paviljonki in Lutakko, Original Sokos Hotel Alexandra in the city centre"
+                ]
+            },
+            "image": "/images/featured/festivals-culture/gallery-1.jpg",
+            "url": "https://suomipopfestivaali.fi/jyvaskyla/",
+            "email": null,
+            "phone": null,
+            "address": "Lutakonaukio 1, 40100 Jyväskylä",
+            "latitude": null,
+            "longitude": null,
+            "startDate": "2027-07-15",
+            "endDate": "2027-07-17",
+            "facts": [
+                {
+                    "label": {
+                        "fi": "Päivämäärät",
+                        "en": "Dates"
+                    },
+                    "value": {
+                        "fi": "15.–17.7.2027",
+                        "en": "15–17 Jul 2027"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Sijainti",
+                        "en": "Location"
+                    },
+                    "value": {
+                        "fi": "Lutakonaukio, Jyväskylä",
+                        "en": "Lutakonaukio square, Jyväskylä"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Ikäraja",
+                        "en": "Age limit"
+                    },
+                    "value": {
+                        "fi": "K-18",
+                        "en": "18+"
+                    }
+                }
+            ],
+            "lineup": [
+                "Zen Café",
+                "Tehosekoitin",
+                "Ahti",
+                "Arttu Wiskari",
+                "Elastinen",
+                "Erika Vikman",
+                "Minttu",
+                "Nelli Matula",
+                "Uniklubi",
+                "Vesterinen Yhtyeineen"
+            ],
+            "faq": [
+                {
+                    "q": {
+                        "fi": "Milloin ja missä Suomipop Festivaali Jyväskylä 2027 järjestetään?",
+                        "en": "When and where is Suomipop Festival Jyväskylä 2027?"
+                    },
+                    "a": {
+                        "fi": "Suomipop Festivaali järjestetään 15.–17.7.2027 Lutakonaukiolla Jyväskylässä. Lähin osoite on Lutakonaukio 1, 40100 Jyväskylä, noin 600 metriä keskustasta.",
+                        "en": "Suomipop Festival takes place 15–17 July 2027 on Lutakonaukio square in Jyväskylä. The nearest address is Lutakonaukio 1, 40100 Jyväskylä, about 600 metres from the city centre."
+                    }
+                },
+                {
+                    "q": {
+                        "fi": "Ketkä esiintyvät Suomipopissa 2027?",
+                        "en": "Who is playing at Suomipop 2027?"
+                    },
+                    "a": {
+                        "fi": "Tähän mennessä on julkistettu Zen Café, Tehosekoitin, Ahti, Arttu Wiskari, Elastinen, Erika Vikman, Minttu, Nelli Matula, Uniklubi ja Vesterinen Yhtyeineen. Lisää artisteja julkistetaan alkuvuodesta 2027.",
+                        "en": "Announced so far: Zen Café, Tehosekoitin, Ahti, Arttu Wiskari, Elastinen, Erika Vikman, Minttu, Nelli Matula, Uniklubi and Vesterinen Yhtyeineen. More artists will be announced in early 2027."
+                    }
+                },
+                {
+                    "q": {
+                        "fi": "Mikä on Suomipopin ikäraja?",
+                        "en": "What is the age limit?"
+                    },
+                    "a": {
+                        "fi": "Tapahtuman ikäraja on 18 vuotta. Alle 18-vuotiaat eivät pääse alueelle edes huoltajan kanssa, joten ota mukaan voimassa oleva henkilöllisyystodistus.",
+                        "en": "The age limit is 18. Under-18s are not admitted even with a guardian, so bring a valid photo ID."
+                    }
+                },
+                {
+                    "q": {
+                        "fi": "Missä Suomipopin aikana voi pysäköidä?",
+                        "en": "Where can I park during Suomipop?"
+                    },
+                    "a": {
+                        "fi": "Festivaalilla ei ole omaa pysäköintialuetta. Lähimmät parkkihallit ovat P-Paviljonki 1 ja P-Paviljonki 2. Uno Savolankadun kadunvarsipaikat sekä Fortunakujan ja Satamapuiston P-alueet eivät ole käytössä tapahtuman aikana.",
+                        "en": "The festival has no parking area of its own. The nearest car parks are P-Paviljonki 1 and P-Paviljonki 2. Street parking on Uno Savolankatu and the Fortunakuja and Satamapuisto parking areas are closed during the event."
+                    }
+                },
+                {
+                    "q": {
+                        "fi": "Miten festivaalille pääsee junalla tai bussilla?",
+                        "en": "How do I get there by train or bus?"
+                    },
+                    "a": {
+                        "fi": "Lutakonaukio on Jyväskylän matkakeskuksen tuntumassa, ja perille pääsee kävellen Paviljonki-opasteita seuraamalla. Lähimmät paikallisbussit pysähtyvät Schaumannin puistotiellä noin 200 metrin päässä sekä Satamakadulla.",
+                        "en": "Lutakonaukio is right by the Jyväskylä travel centre; walk and follow the Paviljonki signs. The nearest local buses stop on Schaumannin puistotie, about 200 metres away, and on Satamakatu."
+                    }
+                },
+                {
+                    "q": {
+                        "fi": "Missä Suomipopin aikana voi yöpyä?",
+                        "en": "Where can I stay during Suomipop?"
+                    },
+                    "a": {
+                        "fi": "Lähin hotelli on Solo Sokos Hotel Paviljonki Lutakonaukiolla. Keskustassa ovat muun muassa Original Sokos Hotel Alexandra, Scandic Jyväskylä City, Scandic Jyväskylä Station, Hotel Verso, Hotelli Yöpuu ja GreenStar. Asuntoja ja huoneita löytyy myös Airbnb:stä.",
+                        "en": "The nearest hotel is Solo Sokos Hotel Paviljonki on Lutakonaukio. City-centre options include Original Sokos Hotel Alexandra, Scandic Jyväskylä City, Scandic Jyväskylä Station, Hotel Verso, Hotelli Yöpuu and GreenStar. Homes and rooms are also available on Airbnb."
+                    }
+                },
+                {
+                    "q": {
+                        "fi": "Paljonko majoitus Jyväskylässä maksaa heinäkuussa?",
+                        "en": "How much does accommodation in Jyväskylä cost in July?"
+                    },
+                    "a": {
+                        "fi": "Heinäkuussa 2026 hotellihuone maksoi Jyväskylässä keskimäärin noin 139 euroa yöltä (Tilastokeskus) ja Airbnb-kohde noin 142 euroa yöltä (AirROI). Festivaaliviikonloppuna hinnat voivat olla selvästi korkeampia.",
+                        "en": "In July 2026 a hotel room in Jyväskylä cost about €139 per night on average (Statistics Finland) and an Airbnb about €142 per night (AirROI). Prices can be clearly higher on the festival weekend."
+                    }
+                },
+                {
+                    "q": {
+                        "fi": "Missä festivaalin lähellä voi syödä?",
+                        "en": "Where can I eat nearby?"
+                    },
+                    "a": {
+                        "fi": "Lutakossa ovat muun muassa Saunaravintola Sataman Viilu, Konttiravintola Morton ja Trattoria Aukio. Tarkista aukioloajat ravintolasta.",
+                        "en": "Lutakko has the sauna restaurant Sataman Viilu, container restaurant Morton and Trattoria Aukio. Check opening hours with the restaurant."
+                    }
+                }
+            ],
+            "showsStay": true,
+            "commerce": {
+                "ticketInfo": "suomipopfestivaali.fi/jyvaskyla/liput",
+                "ticketFaq": [
+                    {
+                        "q": {
+                            "fi": "Mistä Suomipopin liput ostetaan?",
+                            "en": "Where can I buy Suomipop tickets?"
+                        },
+                        "a": {
+                            "fi": "Viralliset lipunmyyjät ovat Tiketti ja Lippu.fi. Myynnissä on 1, 2 ja 3 päivän lippuja, ja VIP-liput tulevat myyntiin myöhemmin. Lutakko.info ei myy lippuja.",
+                            "en": "The official sellers are Tiketti and Lippu.fi. 1, 2 and 3-day tickets are on sale, and VIP tickets will follow later. Lutakko.info does not sell tickets."
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "slug": "secto-rally",
+            "group": "events",
+            "title": {
+                "fi": "Secto Rally Finland 2027",
+                "en": "Secto Rally Finland 2027"
+            },
+            "eyebrow": {
+                "fi": "Tapahtuma · Heinä–elokuu",
+                "en": "Event · Jul–Aug"
+            },
+            "subtitle": {
+                "fi": "Suomen MM-ralli on yksi WRC-sarjan legendaarisimmista osakilpailuista — huoltoparkki on muutaman askeleen päässä satamasta.",
+                "en": "One of the most legendary rounds of the World Rally Championship — Service Park steps from the harbour."
+            },
+            "about": {
+                "fi": "Secto Rally Finland eli Suomen MM-ralli on Suomen suurin yleisötapahtuma ja yksi WRC-sarjan klassisimmista osakilpailuista. Vuonna 2027 ralli järjestetään 29.7.–1.8., ja kilpailukeskus ja huoltoparkki ovat jälleen Paviljongilla, kävelymatkan päähän Lutakon satamasta.",
+                "en": "Secto Rally Finland is Finland’s biggest public sporting event and one of the most iconic rounds of the WRC season. In 2027 it runs 29 July – 1 August, with the Service Park again at Paviljonki, a short walk from Lutakon Satama."
+            },
+            "highlights": {
+                "fi": [
+                    "29.7.–1.8.2027 Jyväskylässä",
+                    "Kilpailukeskus ja huoltoparkki Paviljongilla, kävelymatkan päässä satamasta",
+                    "WRC-sarjan klassikko — kymmeniä tuhansia kansainvälisiä kävijöitä",
+                    "Lutakon ravintolat, sauna ja sataman terassit ovat ralliyleisön ydinkortteli"
+                ],
+                "en": [
+                    "29 Jul – 1 Aug 2027 in Jyväskylä",
+                    "Service Park at Paviljonki — WRC garages within walking distance",
+                    "WRC classic — tens of thousands of international visitors",
+                    "Lutakko restaurants, saunas and harbour terraces are the rally crowd’s home block"
+                ]
+            },
+            "image": "/images/featured/festivals-culture/secto-rally.jpg",
+            "url": "https://sectorallyfinland.fi/",
+            "email": null,
+            "phone": null,
+            "address": "Lutakonaukio 12, 40100 Jyväskylä",
+            "latitude": null,
+            "longitude": null,
+            "startDate": "2027-07-29",
+            "endDate": "2027-08-01",
+            "facts": [
+                {
+                    "label": {
+                        "fi": "Päivämäärät",
+                        "en": "Dates"
+                    },
+                    "value": {
+                        "fi": "29.7.–1.8.2027",
+                        "en": "29 Jul – 1 Aug 2027"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Kilpailukeskus ja huoltoparkki",
+                        "en": "Rally HQ and service park"
+                    },
+                    "value": {
+                        "fi": "Paviljonki, Jyväskylä",
+                        "en": "Paviljonki, Jyväskylä"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Sarja",
+                        "en": "Series"
+                    },
+                    "value": {
+                        "fi": "WRC — FIA World Rally Championship",
+                        "en": "WRC — FIA World Rally Championship"
+                    }
+                }
+            ],
+            "lineup": [],
+            "faq": [
+                {
+                    "q": {
+                        "fi": "Milloin Secto Rally Finland 2027 ajetaan?",
+                        "en": "When is Secto Rally Finland 2027?"
+                    },
+                    "a": {
+                        "fi": "Suomen MM-ralli ajetaan Jyväskylässä ja sen lähialueilla 29.7.–1.8.2027. Se on rallin MM-sarjan kauden kymmenes osakilpailu.",
+                        "en": "Finland’s round of the World Rally Championship runs 29 July – 1 August 2027 in and around Jyväskylä. It is the tenth round of the season."
+                    }
+                },
+                {
+                    "q": {
+                        "fi": "Missä rallin huoltoparkki ja kilpailukeskus ovat?",
+                        "en": "Where are the service park and rally HQ?"
+                    },
+                    "a": {
+                        "fi": "Kilpailukeskus ja huoltoparkki ovat Jyväskylän Paviljongilla Lutakossa, lyhyen kävelymatkan päässä satamasta ja keskustasta. Virallinen lippupiste on osoitteessa Piippukatu 2.",
+                        "en": "The rally HQ and service park are at Jyväskylä Paviljonki in Lutakko, a short walk from the harbour and the city centre. The official ticket office is at Piippukatu 2."
+                    }
+                },
+                {
+                    "q": {
+                        "fi": "Pääsevätkö lapset ralliin ilmaiseksi?",
+                        "en": "Do children get in free?"
+                    },
+                    "a": {
+                        "fi": "Alle 12-vuotiaat pääsevät vanhempien seurassa maksutta kaikille erikoiskokeille sekä Paviljongin kilpailukeskuksen ja huoltoparkin tapahtumiin.",
+                        "en": "Under-12s accompanied by their parents get free entry to all special stages and to the rally HQ and service park events at Paviljonki."
+                    }
+                },
+                {
+                    "q": {
+                        "fi": "Miten erikoiskokeille pääsee Jyväskylästä?",
+                        "en": "How do I get to the stages from Jyväskylä?"
+                    },
+                    "a": {
+                        "fi": "Järjestäjä tarjoaa päivittäisiä maksullisia yleisökuljetuksia suosituimmille erikoiskokeille. Kohteet, lähtöpaikat ja aikataulut julkaistaan helmikuussa 2027 reitinjulkistuksen yhteydessä.",
+                        "en": "The organiser runs daily paid spectator buses to the most popular stages. Destinations, departure points and timetables will be published with the route reveal in February 2027."
+                    }
+                },
+                {
+                    "q": {
+                        "fi": "Missä rallin aikana voi yöpyä?",
+                        "en": "Where can I stay during the rally?"
+                    },
+                    "a": {
+                        "fi": "Huoltoparkkia lähin hotelli on Solo Sokos Hotel Paviljonki. Keskustassa ovat muun muassa Original Sokos Hotel Alexandra, Scandic Jyväskylä City, Scandic Jyväskylä Station, Hotel Verso, Hotelli Yöpuu ja GreenStar. Järjestäjän kumppani Elämysmatkat myy myös matkapaketteja, joihin kuuluu majoitus.",
+                        "en": "The hotel nearest the service park is Solo Sokos Hotel Paviljonki. City-centre options include Original Sokos Hotel Alexandra, Scandic Jyväskylä City, Scandic Jyväskylä Station, Hotel Verso, Hotelli Yöpuu and GreenStar. The organiser’s partner Elämysmatkat also sells packages that include accommodation."
+                    }
+                },
+                {
+                    "q": {
+                        "fi": "Paljonko majoitus Jyväskylässä maksaa heinäkuussa?",
+                        "en": "How much does accommodation in Jyväskylä cost in July?"
+                    },
+                    "a": {
+                        "fi": "Heinäkuussa 2026 hotellihuone maksoi Jyväskylässä keskimäärin noin 139 euroa yöltä (Tilastokeskus) ja Airbnb-kohde noin 142 euroa yöltä (AirROI). Ralliviikonloppuna hinnat voivat olla selvästi korkeampia.",
+                        "en": "In July 2026 a hotel room in Jyväskylä cost about €139 per night on average (Statistics Finland) and an Airbnb about €142 per night (AirROI). Prices can be clearly higher on the rally weekend."
+                    }
+                },
+                {
+                    "q": {
+                        "fi": "Missä huoltoparkin lähellä voi syödä?",
+                        "en": "Where can I eat near the service park?"
+                    },
+                    "a": {
+                        "fi": "Lutakossa ovat muun muassa Saunaravintola Sataman Viilu, Konttiravintola Morton ja Trattoria Aukio. Tarkista aukioloajat ravintolasta.",
+                        "en": "Lutakko has the sauna restaurant Sataman Viilu, container restaurant Morton and Trattoria Aukio. Check opening hours with the restaurant."
+                    }
+                }
+            ],
+            "showsStay": true,
+            "commerce": {
+                "ticketInfo": "sectorallyfinland.coregoshop.com",
+                "ticketFaq": [
+                    {
+                        "q": {
+                            "fi": "Paljonko liput Secto Rally Finlandiin maksavat?",
+                            "en": "How much are tickets for Secto Rally Finland?"
+                        },
+                        "a": {
+                            "fi": "Vuoden 2027 rallipassi maksoi joulukuussa 2026 ennakkohintaan 110 euroa, Bikers’ Pass 120 euroa ja 12–17-vuotiaiden Rookie Pass 75 euroa. Ennakkohinnat ovat voimassa helmikuun reitinjulkistukseen asti. Passit myy virallinen lippukauppa, Lutakko.info ei myy lippuja.",
+                            "en": "In December 2026 the early-bird price of a 2027 Rally Pass was €110, the Bikers’ Pass €120 and the Rookie Pass for ages 12–17 €75. Early-bird prices run until the route reveal in February. Passes are sold by the official ticket shop; Lutakko.info does not sell tickets."
+                        }
+                    },
+                    {
+                        "q": {
+                            "fi": "Milloin erikoiskokeiden liput tulevat myyntiin?",
+                            "en": "When do special stage tickets go on sale?"
+                        },
+                        "a": {
+                            "fi": "Yksittäisten erikoiskokeiden liput tulevat myyntiin helmikuussa 2027 reitinjulkistuksen jälkeen. Sähköiset liput tulevat myyntiin viralliseen sovellukseen kevään 2027 aikana.",
+                            "en": "Tickets for individual stages go on sale in February 2027 after the route reveal. Digital tickets will be available in the official app during spring 2027."
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "slug": "viilu",
+            "group": "food-sauna",
+            "title": {
+                "fi": "Saunaravintola Sataman Viilu",
+                "en": "Saunaravintola Sataman Viilu"
+            },
+            "eyebrow": {
+                "fi": "Ravintola · Sauna",
+                "en": "Restaurant · Sauna"
+            },
+            "subtitle": {
+                "fi": "Veden ylle kelluva puuarkkitehtuuri — sauna on osa illallista.",
+                "en": "A timber pavilion hovering above the lake — sauna is part of dinner."
+            },
+            "about": {
+                "fi": "Sataman Viilu on Lutakon satamassa toimiva saunaravintola, jonka puinen paviljonki kohoaa veden ylle Alvar Aalto -museon naapurissa. Saunaravintolassa yhdistyvät pohjoismainen makumaailma, 270° järvinäköala ja jatkuvat löylyt.",
+                "en": "Sataman Viilu is the harbour’s sauna restaurant, a wooden pavilion that hovers over the lake right next to the Alvar Aalto Museum. The venue combines Nordic flavours, a 270° lake view and continuous löyly."
+            },
+            "highlights": {
+                "fi": [
+                    "Saaristolaisen makuinen menu, illallinen järven äärellä",
+                    "Yksityiset löylyt ja sauna-ravintolapaketit",
+                    "Suunniteltu osaksi Lutakon arkkitehtuuripolkua"
+                ],
+                "en": [
+                    "Archipelago-inspired menu, dinner by the lake",
+                    "Private löyly and sauna-dinner packages",
+                    "Part of Lutakko’s architecture trail"
+                ]
+            },
+            "image": "/images/featured/food-sauna/hero.jpg",
+            "url": "https://satamanviilu.fi/",
+            "email": null,
+            "phone": null,
+            "address": "Lutakon satama, Jyväskylä",
+            "latitude": 62.2353072,
+            "longitude": 25.7595582,
+            "startDate": null,
+            "endDate": null,
+            "facts": [
+                {
+                    "label": {
+                        "fi": "Tyyppi",
+                        "en": "Type"
+                    },
+                    "value": {
+                        "fi": "Saunaravintola",
+                        "en": "Sauna restaurant"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Sijainti",
+                        "en": "Location"
+                    },
+                    "value": {
+                        "fi": "Lutakon satama, Alvar Aalto -museon naapurissa",
+                        "en": "Lutakon Satama, next to the Alvar Aalto Museum"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Erikoisuus",
+                        "en": "Highlight"
+                    },
+                    "value": {
+                        "fi": "Puuarkkitehtuuri, 270° järvinäköala",
+                        "en": "Timber pavilion, 270° lake view"
+                    }
+                }
+            ],
+            "lineup": [],
+            "faq": [],
+            "showsStay": false,
+            "commerce": {
+                "ticketInfo": null,
+                "ticketFaq": []
+            }
+        },
+        {
+            "slug": "tanssisali-lutakko",
+            "group": "culture-sports",
+            "title": {
+                "fi": "Tanssisali Lutakko",
+                "en": "Tanssisali Lutakko"
+            },
+            "eyebrow": {
+                "fi": "Klubi · Konsertit",
+                "en": "Club · Gigs"
+            },
+            "subtitle": {
+                "fi": "Suomen rakastetuin underground-konserttipaikka 1900-luvun alun teollisuusrakennuksessa.",
+                "en": "Finland’s most beloved underground gig venue, set in an early-1900s industrial building."
+            },
+            "about": {
+                "fi": "Tanssisali Lutakko on Jelmu ry:n ylläpitämä legendaarinen rock-klubi Lutakonaukion laidalla. Vanhassa teollisuusrakennuksessa toimiva klubi on isännöinyt vuosikymmenten ajan kotimaisia ja kansainvälisiä rock-, punk-, metalli- ja indiekonsertteja.",
+                "en": "Tanssisali Lutakko, run by Jelmu ry, is the legendary rock club right beside Lutakonaukio. Housed in a heritage industrial building, it has hosted Finnish and international rock, punk, metal and indie acts for decades."
+            },
+            "highlights": {
+                "fi": [
+                    "Kuukausittain useita keikkoja — ohjelmistossa indiestä metallin perusteisiin",
+                    "Vanhassa teollisuusrakennuksessa Lutakonaukion vieressä",
+                    "Jelmu ry:n vapaaehtoiset pitävät kulttuurin elossa",
+                    "Ohjelma: jelmu.net"
+                ],
+                "en": [
+                    "Multiple gigs every month — indie to metal cornerstones",
+                    "Inside a turn-of-the-century industrial building beside Lutakonaukio",
+                    "Run by Jelmu ry volunteers keeping culture alive",
+                    "Programme: jelmu.net"
+                ]
+            },
+            "image": "/images/featured/festivals-culture/tanssisali-lutakko.jpg",
+            "url": "https://www.jelmu.net/",
+            "email": null,
+            "phone": null,
+            "address": "Schaumanin puistotie 3, Lutakko, Jyväskylä",
+            "latitude": 62.239272,
+            "longitude": 25.7546243,
+            "startDate": null,
+            "endDate": null,
+            "facts": [
+                {
+                    "label": {
+                        "fi": "Operaattori",
+                        "en": "Operator"
+                    },
+                    "value": {
+                        "fi": "Jyväskylän Elävän Musiikin Yhdistys (Jelmu ry)",
+                        "en": "Jyväskylän Elävän Musiikin Yhdistys (Jelmu ry)"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Tyyppi",
+                        "en": "Type"
+                    },
+                    "value": {
+                        "fi": "Rock-klubi vanhassa teollisuusrakennuksessa",
+                        "en": "Rock club in a heritage industrial building"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Ohjelmisto",
+                        "en": "Programme"
+                    },
+                    "value": {
+                        "fi": "Rock, punk, metalli, indie ympäri vuoden",
+                        "en": "Rock, punk, metal, indie all year"
+                    }
+                }
+            ],
+            "lineup": [],
+            "faq": [],
+            "showsStay": false,
+            "commerce": {
+                "ticketInfo": null,
+                "ticketFaq": []
+            }
+        },
+        {
+            "slug": "gaia",
+            "group": "food-sauna",
+            "title": {
+                "fi": "Ravintolalaiva Gaia",
+                "en": "Restaurant ship Gaia"
+            },
+            "eyebrow": {
+                "fi": "Ravintolalaiva",
+                "en": "Restaurant ship"
+            },
+            "subtitle": {
+                "fi": "Historiallinen sisävesilaiva, jossa illallinen liikkuu ulapalle ja takaisin satamaan.",
+                "en": "A historic inland steamer where dinner sails onto the open lake and back to the marina."
+            },
+            "about": {
+                "fi": "Ravintolalaiva Gaia on Lutakon satamassa kiinnittynyt historiallinen sisävesilaiva, joka tarjoaa à la carte -illallisia järvellä. Illalliskävely yhdistyy Päijänteen panoraamaan ja kelluvaan kannenpäälliseen terassiin.",
+                "en": "Gaia is a historic inland steamer moored in Lutakon Satama, serving à la carte dinners on the lake. The cruise dinner pairs Päijänne panoramas with a floating top-deck terrace."
+            },
+            "highlights": {
+                "fi": [
+                    "À la carte illalliset järven ulapalla",
+                    "Kelluva terassikansi",
+                    "Historiallinen sisävesilaivan rakennelma",
+                    "Soveltuu yksityistilaisuuksiin ja häihin"
+                ],
+                "en": [
+                    "À la carte dinners on the open lake",
+                    "Floating top-deck terrace",
+                    "Historic inland steamer hull",
+                    "Available for private events and weddings"
+                ]
+            },
+            "image": "/images/featured/food-sauna/gallery-2.jpg",
+            "url": null,
+            "email": null,
+            "phone": null,
+            "address": "Lutakon satama, Jyväskylä",
+            "latitude": 62.2364096,
+            "longitude": 25.7568283,
+            "startDate": null,
+            "endDate": null,
+            "facts": [
+                {
+                    "label": {
+                        "fi": "Tyyppi",
+                        "en": "Type"
+                    },
+                    "value": {
+                        "fi": "Historiallinen ravintolalaiva",
+                        "en": "Historic restaurant ship"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Sijainti",
+                        "en": "Location"
+                    },
+                    "value": {
+                        "fi": "Lutakon vierasvenesatama",
+                        "en": "Lutakko guest marina"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Erikoisuus",
+                        "en": "Highlight"
+                    },
+                    "value": {
+                        "fi": "Sisävesilaiva, à la carte ulapalla",
+                        "en": "Inland steamer, à la carte on the open lake"
+                    }
+                }
+            ],
+            "lineup": [],
+            "faq": [],
+            "showsStay": false,
+            "commerce": {
+                "ticketInfo": null,
+                "ticketFaq": []
+            }
+        },
+        {
+            "slug": "musta-magia",
+            "group": "food-sauna",
+            "title": {
+                "fi": "M/S Musta Magia",
+                "en": "M/S Musta Magia"
+            },
+            "eyebrow": {
+                "fi": "Ravintolalaiva",
+                "en": "Restaurant ship"
+            },
+            "subtitle": {
+                "fi": "\"Tervetuloa nauttimaan laivan antimista!\" Limanda-ravintolalaiva 200 hengelle.",
+                "en": "“Welcome to enjoy the ship’s offerings!” The Limanda restaurant ship for 200."
+            },
+            "about": {
+                "fi": "M/S Musta Magia on Lutakon satamassa toimiva 200-paikkainen ravintolalaiva, jossa toimii Limanda-ravintola. Karaokeillat perjantaisin ja lauantaisin sekä sunnuntain livemusiikki tekevät laivasta yhden Lutakon vilkkaimmista iltapaikoista. Toukokuun aukioloajat: ma–to 14–22, pe 14–01, la 12–01, su 12–22.",
+                "en": "M/S Musta Magia is a 200-seat restaurant ship at Lutakon Satama hosting the Limanda restaurant. Karaoke on Friday & Saturday nights plus Sunday live music make it one of Lutakko’s busiest evening venues. May hours: Mon–Thu 14:00–22:00, Fri 14:00–01:00, Sat 12:00–01:00, Sun 12:00–22:00."
+            },
+            "highlights": {
+                "fi": [
+                    "200-paikkainen ravintolalaiva",
+                    "Karaoke pe–la (Mikon Karaoke 21:00–00:30)",
+                    "Livemusiikki sunnuntaisin 19:00–21:00",
+                    "Tilattavissa yksityistilaisuuksiin (häät, syntymäpäivät, yritystilaisuudet)",
+                    "mustamagia.fi · 040 189 0801"
+                ],
+                "en": [
+                    "200-seat restaurant ship",
+                    "Karaoke Fri & Sat (Mikon Karaoke 21:00–00:30)",
+                    "Live music Sundays 19:00–21:00",
+                    "Available for private events (weddings, birthdays, corporate)",
+                    "mustamagia.fi · 040 189 0801"
+                ]
+            },
+            "image": "/images/featured/marina-recreation/hero.jpg",
+            "url": "https://mustamagia.fi/",
+            "email": "info@mustamagia.fi",
+            "phone": "040 189 0801",
+            "address": "Lutakon satama, Jyväskylä",
+            "latitude": 62.2369609,
+            "longitude": 25.7540964,
+            "startDate": null,
+            "endDate": null,
+            "facts": [
+                {
+                    "label": {
+                        "fi": "Tyyppi",
+                        "en": "Type"
+                    },
+                    "value": {
+                        "fi": "Ravintolalaiva (Limanda)",
+                        "en": "Restaurant ship (Limanda)"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Kapasiteetti",
+                        "en": "Capacity"
+                    },
+                    "value": {
+                        "fi": "200 hengen ravintolalaiva + terassikansi",
+                        "en": "200-seat ship + terrace deck"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Iltaohjelma",
+                        "en": "Evenings"
+                    },
+                    "value": {
+                        "fi": "Karaoke pe–la (Mikon Karaoke), livemusiikki sunnuntaisin",
+                        "en": "Karaoke Fri–Sat (Mikon Karaoke), live music Sundays"
+                    }
+                }
+            ],
+            "lineup": [],
+            "faq": [],
+            "showsStay": false,
+            "commerce": {
+                "ticketInfo": null,
+                "ticketFaq": []
+            }
+        },
+        {
+            "slug": "morton",
+            "group": "food-sauna",
+            "title": {
+                "fi": "Konttiravintola Morton",
+                "en": "Konttiravintola Morton"
+            },
+            "eyebrow": {
+                "fi": "Ravintola · Konttiravintola",
+                "en": "Restaurant · Container"
+            },
+            "subtitle": {
+                "fi": "\"Se alkuperäinen Konttiravintola\" Lutakon satamassa, Satamakatu 2:ssa.",
+                "en": "“The original container restaurant” at Lutakon Satama, Satamakatu 2."
+            },
+            "about": {
+                "fi": "Konttiravintola Morton on Lutakon sataman vilkkaimpia kesäravintoloita. Konttiarkkitehtuuri, kahvila ja avoin terassi tekevät paikasta sataman keskeisen kohtaamispaikan kesäaikaan. Wolt-toimitukset tuovat ravintolan myös koteihin.",
+                "en": "Konttiravintola Morton is one of Lutakon Satama’s busiest summer restaurants. The container architecture, café and open terrace make it a central meeting point at the harbour. Wolt brings the menu to your home."
+            },
+            "highlights": {
+                "fi": [
+                    "Konttiarkkitehtuurinen ravintola + kahvila",
+                    "Avoinna kesäkaudella",
+                    "Wolt-toimitukset",
+                    "Soveltuu ryhmävarauksiin",
+                    "morton.fi · 0400 416 372"
+                ],
+                "en": [
+                    "Container-architecture restaurant + café",
+                    "Open through the summer season",
+                    "Wolt delivery",
+                    "Group bookings available",
+                    "morton.fi · 0400 416 372"
+                ]
+            },
+            "image": "/images/featured/marina-recreation/gallery-3.jpg",
+            "url": "https://morton.fi/konttiravintola/jyvaskyla/",
+            "email": null,
+            "phone": "0400 416 372",
+            "address": "Satamakatu 2, 40100 Jyväskylä",
+            "latitude": 62.2379444,
+            "longitude": 25.7509943,
+            "startDate": null,
+            "endDate": null,
+            "facts": [
+                {
+                    "label": {
+                        "fi": "Tyyppi",
+                        "en": "Type"
+                    },
+                    "value": {
+                        "fi": "Konttiravintola + kahvila",
+                        "en": "Container restaurant + café"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Tagline",
+                        "en": "Tagline"
+                    },
+                    "value": {
+                        "fi": "\"Se alkuperäinen Konttiravintola\"",
+                        "en": "“The original container restaurant”"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Kausi",
+                        "en": "Season"
+                    },
+                    "value": {
+                        "fi": "Avoinna kesäkaudella",
+                        "en": "Open through the summer season"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Toimitukset",
+                        "en": "Delivery"
+                    },
+                    "value": {
+                        "fi": "Wolt",
+                        "en": "Wolt"
+                    }
+                }
+            ],
+            "lineup": [],
+            "faq": [],
+            "showsStay": false,
+            "commerce": {
+                "ticketInfo": null,
+                "ticketFaq": []
+            }
+        },
+        {
+            "slug": "sataman-kahvila",
+            "group": "food-sauna",
+            "title": {
+                "fi": "Jyväskylän Sataman Kahvila",
+                "en": "Jyväskylä Harbour Café (Sataman Kahvila)"
+            },
+            "eyebrow": {
+                "fi": "Kahvila · 1919",
+                "en": "Café · 1919"
+            },
+            "subtitle": {
+                "fi": "\"Tervetuloa viihtymään.\" MatkaRhean kahvila vieraslaiturin vieressä Sataman Viilun naapurissa.",
+                "en": "“Welcome to enjoy yourself.” MatkaRhea’s café right by the guest dock, next to Sataman Viilu."
+            },
+            "about": {
+                "fi": "Vuonna 1919 rakennetussa keltaisessa puurakennuksessa toimiva kahvila on yksi sataman vanhimmista rakennuksista. MatkaRhean ylläpitämä kahvila tarjoaa tuoreita leivonnaisia, jäätelöä ja ranta-anniskelua joka päivä huhtikuun alusta.",
+                "en": "Set in a 1919 yellow timber building — one of the oldest at the harbour — Sataman Kahvila is run by MatkaRhea and serves fresh pastries, ice cream and licensed drinks daily from April onwards."
+            },
+            "highlights": {
+                "fi": [
+                    "Vuoden 1919 puurakennus vieraslaiturin vieressä",
+                    "Tuoreet leivonnaiset, jäätelö, A-oikeudet",
+                    "Avoinna joka päivä klo 10–20 huhtikuusta alkaen",
+                    "Vieraspaikat 17 € / vrk (max 4 h ilman lupaa)",
+                    "msrhea.fi/jyvaskylan-sataman-kahvila"
+                ],
+                "en": [
+                    "1919 timber building right by the guest dock",
+                    "Fresh pastries, ice cream, full A-licence",
+                    "Open daily 10:00–20:00 from April",
+                    "Guest mooring €17 / day (max 4 h without permission)",
+                    "msrhea.fi/jyvaskylan-sataman-kahvila"
+                ]
+            },
+            "image": "/images/featured/food-sauna/sataman-kahvila.jpg",
+            "url": "https://msrhea.fi/jyvaskylan-sataman-kahvila/",
+            "email": "myynti@msrhea.fi",
+            "phone": "0400 706 691",
+            "address": "Lutakon vieraslaituri, Jyväskylä",
+            "latitude": null,
+            "longitude": null,
+            "startDate": null,
+            "endDate": null,
+            "facts": [
+                {
+                    "label": {
+                        "fi": "Tyyppi",
+                        "en": "Type"
+                    },
+                    "value": {
+                        "fi": "Kahvila vuonna 1919 rakennetussa puurakennuksessa",
+                        "en": "Café in a timber building from 1919"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Operaattori",
+                        "en": "Operator"
+                    },
+                    "value": {
+                        "fi": "MatkaRhea",
+                        "en": "MatkaRhea"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Aukiolo",
+                        "en": "Hours"
+                    },
+                    "value": {
+                        "fi": "Joka päivä 10–20, alkaen huhtikuusta",
+                        "en": "Daily 10:00–20:00 from April"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Vieraspaikat",
+                        "en": "Guest mooring"
+                    },
+                    "value": {
+                        "fi": "17 € / vrk; max 4 h ilman lupaa",
+                        "en": "€17 / day; max 4 h without permission"
+                    }
+                }
+            ],
+            "lineup": [],
+            "faq": [],
+            "showsStay": false,
+            "commerce": {
+                "ticketInfo": null,
+                "ticketFaq": []
+            }
+        },
+        {
+            "slug": "trattoria-aukio",
+            "group": "food-sauna",
+            "title": {
+                "fi": "Trattoria Aukio",
+                "en": "Trattoria Aukio"
+            },
+            "eyebrow": {
+                "fi": "Italialainen ravintola",
+                "en": "Italian restaurant"
+            },
+            "subtitle": {
+                "fi": "\"La Tavola Italiana\" — Solo Sokos Hotel Paviljongin italialainen ravintola Lutakonaukio 10:ssä.",
+                "en": "\"La Tavola Italiana\" — the Italian restaurant inside Solo Sokos Hotel Paviljonki at Lutakonaukio 10."
+            },
+            "about": {
+                "fi": "Trattoria Aukio on Solo Sokos Hotel Paviljongin yhteydessä toimiva italialainen ravintola. Konsepti perustuu siihen, että italialainen ruoka, viini ja yhdessäolo kuuluvat yhteen — \"La Tavola Italiana\". Menulla pastat, risottot, bruschetat ja perinteisessä puu-uunissa paistetut, rapeapohjaiset pizzat. Italialaiset viinit lasittain tai pulloittain.",
+                "en": "Trattoria Aukio operates inside Solo Sokos Hotel Paviljonki. The concept is built on the idea that Italian food, wine and togetherness belong together — \"La Tavola Italiana.\" The menu features pasta, risotto, bruschetta and crispy wood-oven pizzas baked the traditional Italian way. Italian wines by the glass or bottle."
+            },
+            "highlights": {
+                "fi": [
+                    "Italialainen keittiö Solo Sokos Hotel Paviljongin yhteydessä",
+                    "Puu-uunissa paistetut pizzat — \"herkullisen rapeiksi\"",
+                    "Pastat, risottot ja bruschetat tuoreilla raaka-aineilla",
+                    "Italialaiset viinit lasittain tai pulloittain",
+                    "Osoite: Lutakonaukio 10, 40100 Jyväskylä (Solo Sokos Hotel Paviljonki)"
+                ],
+                "en": [
+                    "Italian kitchen inside Solo Sokos Hotel Paviljonki",
+                    "Wood-oven pizzas baked \"deliciously crisp\"",
+                    "Pasta, risotto and bruschetta with fresh seasonal ingredients",
+                    "Italian wines by the glass or bottle",
+                    "Address: Lutakonaukio 10, 40100 Jyväskylä (Solo Sokos Hotel Paviljonki)"
+                ]
+            },
+            "image": "/images/featured/food-sauna/trattoria-aukio.jpg",
+            "url": "https://www.sokoshotels.fi/hotellit/jyvaskyla/solo-sokos-hotel-paviljonki/ravintolat",
+            "email": null,
+            "phone": null,
+            "address": "Solo Sokos Hotel Paviljonki, Lutakonaukio 10, 40100 Jyväskylä",
+            "latitude": 62.2393999,
+            "longitude": 25.7570621,
+            "startDate": null,
+            "endDate": null,
+            "facts": [
+                {
+                    "label": {
+                        "fi": "Tyyppi",
+                        "en": "Type"
+                    },
+                    "value": {
+                        "fi": "Italialainen ravintola Solo Sokos Hotel Paviljongin yhteydessä",
+                        "en": "Italian restaurant inside Solo Sokos Hotel Paviljonki"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Slogan",
+                        "en": "Tagline"
+                    },
+                    "value": {
+                        "fi": "\"Italialainen keittiö tulvillaan herkullisia makuja — La Tavola Italiana\"",
+                        "en": "\"Italian kitchen filled with delicious flavours — La Tavola Italiana\""
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Erikoisuus",
+                        "en": "Highlights"
+                    },
+                    "value": {
+                        "fi": "Puu-uunissa paistetut pizzat, pasta, risotto, bruschetta, italialaiset viinit",
+                        "en": "Wood-oven pizzas, pasta, risotto, bruschetta, Italian wines"
+                    }
+                }
+            ],
+            "lineup": [],
+            "faq": [],
+            "showsStay": false,
+            "commerce": {
+                "ticketInfo": null,
+                "ticketFaq": []
+            }
+        },
+        {
+            "slug": "hiisi",
+            "group": "food-sauna",
+            "title": {
+                "fi": "HIISI Taproom & Bottleshop",
+                "en": "HIISI Taproom & Bottleshop"
+            },
+            "eyebrow": {
+                "fi": "Ravintola · Baari · Panimo",
+                "en": "Restaurant · Bar · Brewery"
+            },
+            "subtitle": {
+                "fi": "Lutakonaukio 3 — pienpanimon ravintola, baari ja pullopuoti yhdessä.",
+                "en": "Lutakonaukio 3 — microbrewery restaurant, bar and bottle shop in one."
+            },
+            "about": {
+                "fi": "HIISI Taproom & Bottleshop yhdistää pienpanimon, ravintolan ja baarin Lutakonaukion laidalla. Arkisin 15 € lounas, iltaisin à la carte: burgereita, snacksejä ja pääruokia. Gluteeniton ja vegaani-vaihtoehdot. Bottleshop tarjoaa HIISIn omat oluet kotiin vietäväksi.",
+                "en": "HIISI Taproom & Bottleshop combines a microbrewery, restaurant and bar right by Lutakonaukio square. Weekday €15 lunch and evening à la carte: burgers, snacks and mains, with gluten-free and vegan options. The Bottleshop sells HIISI’s own beers to take home."
+            },
+            "highlights": {
+                "fi": [
+                    "Lounas ma–pe 10:30–15 · 15 € sis. päivän erikoisen, keiton, salaatin, leivän ja juoman",
+                    "À la carte: burgerit, snackit, pääruoat, jälkiruoat (GF & vegaani)",
+                    "Bottleshop auki klo 21:00 saakka",
+                    "Olutmaisteluja ja yksityinen kabinetti ryhmille",
+                    "Sijainti: Lutakonaukio 3, 40100 Jyväskylä · taproom@hiisi.beer · +358 50 339 9416"
+                ],
+                "en": [
+                    "Lunch Mon–Fri 10:30–15:00 · €15 incl. daily special, soup, salad, bread, drink",
+                    "À la carte: burgers, snacks, mains, desserts (GF & vegan)",
+                    "Bottleshop open until 21:00",
+                    "Beer tastings and a private cabinet for groups",
+                    "Location: Lutakonaukio 3, 40100 Jyväskylä · taproom@hiisi.beer · +358 50 339 9416"
+                ]
+            },
+            "image": "/images/featured/festivals-culture/tanssisali-lutakko.jpg",
+            "url": "https://hiisi.beer/en/taproom/",
+            "email": "taproom@hiisi.beer",
+            "phone": "+358 50 339 9416",
+            "address": "Lutakonaukio 3, 40100 Jyväskylä",
+            "latitude": 62.239272,
+            "longitude": 25.7546243,
+            "startDate": null,
+            "endDate": null,
+            "facts": [
+                {
+                    "label": {
+                        "fi": "Tyyppi",
+                        "en": "Type"
+                    },
+                    "value": {
+                        "fi": "Taproom & bottleshop · ravintola ja baari",
+                        "en": "Taproom & bottleshop · restaurant and bar"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Lounas",
+                        "en": "Lunch"
+                    },
+                    "value": {
+                        "fi": "Ma–pe 10:30–15:00, 15 € (päivän erikoinen, keitto, salaatti, leipä, juoma)",
+                        "en": "Mon–Fri 10:30–15:00, €15 (daily special, soup, salad, bread, drink)"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "À la carte",
+                        "en": "À la carte"
+                    },
+                    "value": {
+                        "fi": "Iltaisin ja viikonloppuisin — burgereita, snacksejä, pääruokia, jälkiruokia (gluteeniton & vegaani-vaihtoehdot)",
+                        "en": "Evenings & weekends — burgers, snacks, mains, desserts (GF & vegan options)"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Aukiolot",
+                        "en": "Hours"
+                    },
+                    "value": {
+                        "fi": "Ma–ke 10:30–16, to 10:30–21, pe 10:30–23, la 16–23, su suljettu",
+                        "en": "Mon–Wed 10:30–16, Thu 10:30–21, Fri 10:30–23, Sat 16–23, Sun closed"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Bottleshop",
+                        "en": "Bottleshop"
+                    },
+                    "value": {
+                        "fi": "Auki klo 21:00 asti",
+                        "en": "Open until 21:00"
+                    }
+                }
+            ],
+            "lineup": [],
+            "faq": [],
+            "showsStay": false,
+            "commerce": {
+                "ticketInfo": null,
+                "ticketFaq": []
+            }
+        },
+        {
+            "slug": "finlandia-marathon",
+            "group": "events",
+            "title": {
+                "fi": "Finlandia Marathon",
+                "en": "Finlandia Marathon"
+            },
+            "eyebrow": {
+                "fi": "Tapahtuma · Liikunta",
+                "en": "Event · Sport"
+            },
+            "subtitle": {
+                "fi": "Jyväskylän maratonklassikko syyskuussa.",
+                "en": "Jyväskylä’s marathon classic in September."
+            },
+            "about": {
+                "fi": "Finlandia Marathon juostaan Jyväskylässä 17.–18.9.2027. Reitit ja aikataulut löydät tapahtuman omalta sivustolta.",
+                "en": "The Finlandia Marathon takes place in Jyväskylä on 17–18 September 2027. See the event’s own website for routes and schedules."
+            },
+            "highlights": {
+                "fi": [],
+                "en": []
+            },
+            "image": "/images/featured/food-sauna/gallery-3.jpg",
+            "url": "https://finlandiamarathon.fi/",
+            "email": null,
+            "phone": null,
+            "address": "Jyväskylä, Finland",
+            "latitude": null,
+            "longitude": null,
+            "startDate": "2027-09-17",
+            "endDate": "2027-09-18",
+            "facts": [],
+            "lineup": [],
+            "faq": [],
+            "showsStay": false,
+            "commerce": {
+                "ticketInfo": null,
+                "ticketFaq": []
+            }
+        },
+        {
+            "slug": "kansainvaliset-suurmarkkinat",
+            "group": "events",
+            "title": {
+                "fi": "Kansainväliset Suurmarkkinat",
+                "en": "International Grand Markets"
+            },
+            "eyebrow": {
+                "fi": "Tapahtuma · Kesäkuu",
+                "en": "Event · June"
+            },
+            "subtitle": {
+                "fi": "10.–13.6.2027 Lutakonaukiolla — yli 30 maan myyjät, käsityöt, kansainvälinen ruoka ja lapsille karnevaaliattraktioita.",
+                "en": "10–13 June 2027 on Lutakonaukio — vendors from 30+ countries, crafts, international food and a children’s carnival."
+            },
+            "about": {
+                "fi": "Jyväskylän Kansainväliset Suurmarkkinat tuovat Lutakonaukiolle yli 30 maan myyjät kesäkuun toisena viikonloppuna. Tarjolla erikoistuotteita, kansainvälisiä ruokapisteitä, käsitöitä, tekstiilejä ja lasten karnevaalia — konsepti perustuu siihen, että tuottajat itse esittelevät ja myyvät tuotteitaan.",
+                "en": "Jyväskylä International Grand Markets bring vendors from over 30 countries to Lutakonaukio for the second weekend of June. The market features specialty goods, international food stations, crafts, textiles and a children’s carnival — built on the idea that producers themselves present and sell their products."
+            },
+            "highlights": {
+                "fi": [
+                    "To 10.6. 10–20 · Pe 11.6. 10–20 · La 12.6. 10–20 · Su 13.6. 10–18",
+                    "Yli 30 maan myyjät + suomalaiset alueet",
+                    "Kansainväliset ruokapisteet, käsityöt, tekstiilit, erikoistuotteet",
+                    "Lasten karnevaaliattraktioita",
+                    "Maksuton sisäänpääsy",
+                    "Järjestäjä: TMK Tori- ja markkinakaupan palvelukeskus Oy · +358 20 749 8700 · tmk@markkina.net",
+                    "eurooppamarkkinat.fi/jyvaskyla"
+                ],
+                "en": [
+                    "Thu–Sat 10:00–20:00 · Sun 10:00–18:00",
+                    "Vendors from 30+ countries + Finnish regions",
+                    "International food stations, crafts, textiles, specialty goods",
+                    "Children’s carnival attractions",
+                    "Free entry",
+                    "Operator: TMK Tori- ja markkinakaupan palvelukeskus Oy · +358 20 749 8700 · tmk@markkina.net",
+                    "eurooppamarkkinat.fi/jyvaskyla"
+                ]
+            },
+            "image": "/images/featured/business-majoitus/innova-2.jpg",
+            "url": "https://www.eurooppamarkkinat.fi/jyvaskyla/",
+            "email": "tmk@markkina.net",
+            "phone": "+358 20 749 8700",
+            "address": "Lutakonaukio, 40100 Jyväskylä",
+            "latitude": null,
+            "longitude": null,
+            "startDate": "2027-06-10",
+            "endDate": "2027-06-13",
+            "facts": [
+                {
+                    "label": {
+                        "fi": "Päivämäärät",
+                        "en": "Dates"
+                    },
+                    "value": {
+                        "fi": "10.–13.6.2027",
+                        "en": "10–13 Jun 2027"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Aukiolot",
+                        "en": "Hours"
+                    },
+                    "value": {
+                        "fi": "To–La 10–20 · Su 10–18",
+                        "en": "Thu–Sat 10:00–20:00 · Sun 10:00–18:00"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Sijainti",
+                        "en": "Location"
+                    },
+                    "value": {
+                        "fi": "Lutakonaukio, Jyväskylä",
+                        "en": "Lutakonaukio square, Jyväskylä"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Maita",
+                        "en": "Countries"
+                    },
+                    "value": {
+                        "fi": "Yli 30 maan myyjät + suomalaiset alueet",
+                        "en": "Vendors from 30+ countries + Finnish regions"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Sisäänpääsy",
+                        "en": "Entry"
+                    },
+                    "value": {
+                        "fi": "Maksuton",
+                        "en": "Free"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Järjestäjä",
+                        "en": "Organizer"
+                    },
+                    "value": {
+                        "fi": "TMK Tori- ja markkinakaupan palvelukeskus Oy",
+                        "en": "TMK Tori- ja markkinakaupan palvelukeskus Oy"
+                    }
+                }
+            ],
+            "lineup": [],
+            "faq": [],
+            "showsStay": false,
+            "commerce": {
+                "ticketInfo": null,
+                "ticketFaq": []
+            }
+        },
+        {
+            "slug": "waves",
+            "group": "food-sauna",
+            "title": {
+                "fi": "Konttiravintola Waves",
+                "en": "Konttiravintola Waves"
+            },
+            "eyebrow": {
+                "fi": "Konttiravintola · Burger",
+                "en": "Container restaurant · Burgers"
+            },
+            "subtitle": {
+                "fi": "Satamakatu 2 B — burgereita ja salaatteja kontista, Sandels-oluella.",
+                "en": "Satamakatu 2 B — burgers and salads from a container, with Sandels beer."
+            },
+            "about": {
+                "fi": "Konttiravintola Waves on Lutakon sataman vilkkaimpia kesäravintoloita Satamakatu 2 B:ssä, Konttiravintola Mortonin naapurissa. Menulla burgereita, salaatteja ja länsimaista pikaruokaa, Sandels-olut kumppanina. Google-arviointi 4,4/5 (86 arviota).",
+                "en": "Konttiravintola Waves is one of Lutakon Satama’s busiest summer container restaurants at Satamakatu 2 B, right next door to Konttiravintola Morton. The menu features burgers, salads and Western fast food, with Sandels beer as the partner brand. 4.4 / 5 on Google (86 reviews)."
+            },
+            "highlights": {
+                "fi": [
+                    "Burgerit ja salaatit kontti-ravintolasta",
+                    "Sandels-olutkumppani",
+                    "Avoinna klo 10:30 alkaen",
+                    "Sijainti: Satamakatu 2 B, 40100 Jyväskylä",
+                    "Puhelin: 050 366 6736",
+                    "Google-arvio 4,4 / 5 (86 arviota)"
+                ],
+                "en": [
+                    "Burgers and salads from a shipping-container kitchen",
+                    "Sandels beer partner",
+                    "Open from 10:30",
+                    "Location: Satamakatu 2 B, 40100 Jyväskylä",
+                    "Phone: 050 366 6736",
+                    "Google rating 4.4 / 5 (86 reviews)"
+                ]
+            },
+            "image": "/images/featured/marina-recreation/gallery-1.jpg",
+            "url": null,
+            "email": null,
+            "phone": "050 366 6736",
+            "address": "Satamakatu 2 B, 40100 Jyväskylä",
+            "latitude": null,
+            "longitude": null,
+            "startDate": null,
+            "endDate": null,
+            "facts": [
+                {
+                    "label": {
+                        "fi": "Tyyppi",
+                        "en": "Type"
+                    },
+                    "value": {
+                        "fi": "Konttiravintola · länsimaista keittiötä, burgereita ja salaatteja",
+                        "en": "Container restaurant · Western cuisine, burgers and salads"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Aukeaa",
+                        "en": "Opens"
+                    },
+                    "value": {
+                        "fi": "Klo 10:30 alkaen",
+                        "en": "From 10:30"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Sijainti",
+                        "en": "Location"
+                    },
+                    "value": {
+                        "fi": "Satamakatu 2 B — Konttiravintola Mortonin naapurissa",
+                        "en": "Satamakatu 2 B — next door to Konttiravintola Morton"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Asiakasarvio",
+                        "en": "Customer rating"
+                    },
+                    "value": {
+                        "fi": "Google 4,4 / 5 (86 arviota)",
+                        "en": "Google 4.4 / 5 (86 reviews)"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Yhteistyö",
+                        "en": "Partnership"
+                    },
+                    "value": {
+                        "fi": "Sandels-olutkumppani",
+                        "en": "Sandels beer partner"
+                    }
+                }
+            ],
+            "lineup": [],
+            "faq": [],
+            "showsStay": false,
+            "commerce": {
+                "ticketInfo": null,
+                "ticketFaq": []
+            }
+        },
+        {
+            "slug": "reserved-gym",
+            "group": "culture-sports",
+            "title": {
+                "fi": "Reserved Gym",
+                "en": "Reserved Gym"
+            },
+            "eyebrow": {
+                "fi": "Liikunta · Kuntosali",
+                "en": "Sports · Gym"
+            },
+            "subtitle": {
+                "fi": "\"Yksityinen kuntosali Jyväskylän keskustassa\" — Lutakonaukio 1.",
+                "en": "\"A private gym in the heart of Jyväskylä\" — Lutakonaukio 1."
+            },
+            "about": {
+                "fi": "Reserved Gym on tuntiperusteinen yksityiskuntosali Lutakonaukion laidalla. Varaa koko sali itsellesi tai pienelle ryhmälle — ei kuukausimaksua, vain tuntivarauksia. Sopii personal trainerille ja asiakkaalle (1 + jopa 3 valmentajaa per vuoro). Salin panoraamanäkymä avautuu Lutakonaukiolle.",
+                "en": "Reserved Gym is an hourly-booked private gym at the edge of Lutakonaukio. Reserve the entire facility for yourself or a small group — no monthly fees, just per-use bookings. Ideal for personal trainers and their clients (1 trainer + up to 3 clients per slot). Panoramic view over Lutakonaukio square."
+            },
+            "highlights": {
+                "fi": [
+                    "Tuntivaraus — koko sali käytössäsi varauksen ajan",
+                    "Ei kuukausi- tai vuosijäsenmaksua",
+                    "Panoraamanäkymä Lutakonaukiolle",
+                    "Sopii personal trainereille (1 valmentaja + 3 asiakasta)",
+                    "Yhteys: info@reservedgym.fi · +358 50 581 5372"
+                ],
+                "en": [
+                    "Hourly booking — the whole gym is yours for the slot",
+                    "No monthly or annual membership fees",
+                    "Panoramic view over Lutakonaukio square",
+                    "Ideal for personal trainers (1 trainer + 3 clients)",
+                    "Contact: info@reservedgym.fi · +358 50 581 5372"
+                ]
+            },
+            "image": "/images/featured/business-majoitus/innova-1.jpg",
+            "url": "https://www.reservedgym.fi/",
+            "email": "info@reservedgym.fi",
+            "phone": "+358 50 581 5372",
+            "address": "Lutakonaukio 1, 40100 Jyväskylä",
+            "latitude": 62.2391076,
+            "longitude": 25.7535406,
+            "startDate": null,
+            "endDate": null,
+            "facts": [
+                {
+                    "label": {
+                        "fi": "Tyyppi",
+                        "en": "Type"
+                    },
+                    "value": {
+                        "fi": "Yksityinen kuntosali (tuntivaraus)",
+                        "en": "Private booking gym (hourly)"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Sijainti",
+                        "en": "Location"
+                    },
+                    "value": {
+                        "fi": "Lutakonaukio 1, panoraamanäkymä aukiolle",
+                        "en": "Lutakonaukio 1, panoramic view over the square"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Konsepti",
+                        "en": "Concept"
+                    },
+                    "value": {
+                        "fi": "Varaa koko sali itsellesi tai pienelle ryhmälle (1 + 3 valmentajaa)",
+                        "en": "Book the whole gym for yourself or a small group (1 + 3 trainers)"
+                    }
+                }
+            ],
+            "lineup": [],
+            "faq": [],
+            "showsStay": false,
+            "commerce": {
+                "ticketInfo": null,
+                "ticketFaq": []
+            }
+        },
+        {
+            "slug": "innova-1",
+            "group": "business-majoitus",
+            "title": {
+                "fi": "Innova 1",
+                "en": "Innova 1"
+            },
+            "eyebrow": {
+                "fi": "Business · Toimitila",
+                "en": "Business · Office"
+            },
+            "subtitle": {
+                "fi": "Piippukatu 11 — Kielon edustava ja kestävän kehityksen mukainen toimistorakennus Lutakossa.",
+                "en": "Piippukatu 11 — Kielo’s flagship sustainable office building in the heart of Lutakko."
+            },
+            "about": {
+                "fi": "Innova 1 on Lutakon sydämessä sijaitseva moderni toimistorakennus, joka yhdistää keskeisen sijainnin, laadukkaat palvelut ja kestävän kehityksen. Joustavat ja muunneltavat toimitilat eri kokoisille yrityksille. BREEAM Very Good -sertifioitu, 100 % vihreä energia.",
+                "en": "Innova 1 is a modern office building in the heart of Lutakko combining central location, premium services and sustainability. Flexible, customisable spaces for companies of every size. BREEAM Very Good certification, 100% green energy."
+            },
+            "highlights": {
+                "fi": [
+                    "Osoite: Piippukatu 11, 40100 Jyväskylä",
+                    "BREEAM Very Good -sertifikaatti",
+                    "Ravintola Fiilu, kokouskeskus, sauna ja edustustila \"Lutakon Huippu\"",
+                    "Parkkihalli sähköauton latausasemilla; pyöräpaikat ja yhteiskäyttöiset e-pyörät",
+                    "Linja-autoasema ja juna-asema 400 m päässä",
+                    "Vuokraus: Minna Hämäläinen +358 40 564 8042 · minna.hamalainen@kielotoimitilat.fi"
+                ],
+                "en": [
+                    "Address: Piippukatu 11, 40100 Jyväskylä",
+                    "BREEAM Very Good certification",
+                    "Fiilu restaurant, conference centre, sauna and \"Lutakon Huippu\" representation space",
+                    "Parking garage with EV charging; bike storage + shared e-bikes",
+                    "Bus & train stations within 400 m",
+                    "Leasing: Minna Hämäläinen +358 40 564 8042 · minna.hamalainen@kielotoimitilat.fi"
+                ]
+            },
+            "image": "/images/featured/business-majoitus/innova-1.jpg",
+            "url": "https://www.kielotoimitilat.fi/property/piippukatu-11/",
+            "email": "minna.hamalainen@kielotoimitilat.fi",
+            "phone": "+358 40 564 8042",
+            "address": "Piippukatu 11, 40100 Jyväskylä",
+            "latitude": 62.241009,
+            "longitude": 25.7572899,
+            "startDate": null,
+            "endDate": null,
+            "facts": [
+                {
+                    "label": {
+                        "fi": "Operaattori",
+                        "en": "Operator"
+                    },
+                    "value": {
+                        "fi": "Kielo Toimitilat",
+                        "en": "Kielo Toimitilat"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Sertifikaatti",
+                        "en": "Certification"
+                    },
+                    "value": {
+                        "fi": "BREEAM Very Good · 100 % vihreä sähkö ja kaukolämpö",
+                        "en": "BREEAM Very Good · 100% green electricity & district heating"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Palvelut",
+                        "en": "Amenities"
+                    },
+                    "value": {
+                        "fi": "Ravintola Fiilu, kokouskeskus, sauna (\"Lutakon Huippu\"), parkkihalli + sähköauton lataus, pyöräpaikat + e-pyörät",
+                        "en": "Fiilu restaurant, conference centre, \"Lutakon Huippu\" sauna, parking + EV charging, bike storage + e-bikes"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Etäisyydet",
+                        "en": "Distances"
+                    },
+                    "value": {
+                        "fi": "Linja-autoasema 400 m · juna-asema 400 m · lentokenttä 23 km",
+                        "en": "Bus station 400 m · train station 400 m · airport 23 km"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Vuokraus",
+                        "en": "Leasing"
+                    },
+                    "value": {
+                        "fi": "Minna Hämäläinen, Key Account Manager",
+                        "en": "Minna Hämäläinen, Key Account Manager"
+                    }
+                }
+            ],
+            "lineup": [],
+            "faq": [],
+            "showsStay": false,
+            "commerce": {
+                "ticketInfo": null,
+                "ticketFaq": []
+            }
+        },
+        {
+            "slug": "innova-2",
+            "group": "business-majoitus",
+            "title": {
+                "fi": "Innova 2",
+                "en": "Innova 2"
+            },
+            "eyebrow": {
+                "fi": "Business · Toimitila",
+                "en": "Business · Office"
+            },
+            "subtitle": {
+                "fi": "Lutakonaukio 7 — \"Kestävää toimitilaa Lutakon sydämessä\", LEED Platinum.",
+                "en": "Lutakonaukio 7 — \"Sustainable office space in Lutakko’s heart\", LEED Platinum."
+            },
+            "about": {
+                "fi": "Innova 2 on kuusikerroksinen, LEED Platinum -sertifioitu toimistorakennus Jyväsjärven rannassa, Lutakon ytimessä. Joustavat toimitilakoot, sauna, kokoustilat ja kaikki Innova 1:n palvelut kävelymatkan päässä. Vapaina nyt 112 m², 163 m² ja 166 m² yksiköt.",
+                "en": "Innova 2 is a six-storey, LEED Platinum-certified office building on the shore of Jyväsjärvi, at the heart of Lutakko. Flexible unit sizes, sauna, meeting rooms and all Innova 1 services within walking distance. Available now: 112 m², 163 m², 166 m² units."
+            },
+            "highlights": {
+                "fi": [
+                    "Osoite: Lutakonaukio 7, 40100 Jyväskylä",
+                    "6 kerrosta · LEED Platinum · 100 % vihreä energia",
+                    "Vapaana 112 m², 163 m², 166 m²",
+                    "Parkkihalli + EV-lataus, sauna, kokoustilat, aulapalvelu",
+                    "Naapurin Innova 1:n ravintola, Paviljonki vieressä",
+                    "Vuokraus: Minna Hämäläinen +358 40 564 8042"
+                ],
+                "en": [
+                    "Address: Lutakonaukio 7, 40100 Jyväskylä",
+                    "6 floors · LEED Platinum · 100% green energy",
+                    "Available: 112 m², 163 m², 166 m²",
+                    "Parking + EV charging, sauna, meeting rooms, lobby service",
+                    "Restaurant in adjacent Innova 1; Paviljonki convention centre next door",
+                    "Leasing: Minna Hämäläinen +358 40 564 8042"
+                ]
+            },
+            "image": "/images/featured/business-majoitus/innova-2.jpg",
+            "url": "https://www.kielotoimitilat.fi/property/lutakonaukio-7/",
+            "email": "minna.hamalainen@kielotoimitilat.fi",
+            "phone": "+358 40 564 8042",
+            "address": "Lutakonaukio 7, 40100 Jyväskylä",
+            "latitude": 62.2399649,
+            "longitude": 25.7555646,
+            "startDate": null,
+            "endDate": null,
+            "facts": [
+                {
+                    "label": {
+                        "fi": "Operaattori",
+                        "en": "Operator"
+                    },
+                    "value": {
+                        "fi": "Kielo Toimitilat",
+                        "en": "Kielo Toimitilat"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Sertifikaatti",
+                        "en": "Certification"
+                    },
+                    "value": {
+                        "fi": "LEED Platinum · 100 % vihreä energia",
+                        "en": "LEED Platinum · 100% green energy"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Kerroksia",
+                        "en": "Floors"
+                    },
+                    "value": {
+                        "fi": "6",
+                        "en": "6"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Vapaina nyt",
+                        "en": "Available now"
+                    },
+                    "value": {
+                        "fi": "112 m², 163 m², 166 m² yksiköt",
+                        "en": "112 m², 163 m², 166 m² units"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Palvelut",
+                        "en": "Amenities"
+                    },
+                    "value": {
+                        "fi": "Parkkihalli + EV-lataus, sauna, kokoustilat, aulapalvelu, catering",
+                        "en": "Parking + EV charging, sauna, meeting rooms, lobby service, catering"
+                    }
+                }
+            ],
+            "lineup": [],
+            "faq": [],
+            "showsStay": false,
+            "commerce": {
+                "ticketInfo": null,
+                "ticketFaq": []
+            }
+        },
+        {
+            "slug": "paviljonki",
+            "group": "business-majoitus",
+            "title": {
+                "fi": "Jyväskylän Paviljonki",
+                "en": "Jyväskylän Paviljonki"
+            },
+            "eyebrow": {
+                "fi": "Business · Tapahtumatalo",
+                "en": "Business · Event house"
+            },
+            "subtitle": {
+                "fi": "\"Suomen monipuolisin tapahtumatalo\" Lutakonaukion vieressä — messut, kongressit, konsertit ja yritystapahtumat saman katon alla.",
+                "en": "\"Finland’s most versatile event house\" right beside Lutakonaukio — trade fairs, congresses, concerts and corporate events under one roof."
+            },
+            "about": {
+                "fi": "Paviljonki on Jyväskylän pääasiallinen tapahtumatalo ja Lutakon ydinrakennuksia: messukeskus, kongressisali ja konserttitila samassa kompleksissa Lutakonaukion laidalla. Operaattorina toimii Jyväskylän Messut Oy. Paikalla järjestetään ympäri vuoden suuria messuja, kongresseja, konsertteja, yritystapahtumia ja gaaloja — sekä toistuvasti Secto Rally Finlandin Servicepark. Talossa toimii myös oma tapahtumatuotantotiimi (Paviljonki Productions).",
+                "en": "Paviljonki is Jyväskylä’s principal event house and one of Lutakko’s core buildings: an exhibition centre, congress hall and concert venue in a single complex beside Lutakonaukio square. Operated by Jyväskylän Messut Oy, it hosts trade fairs, congresses, concerts, corporate events and galas year-round — and is the recurring home of the Secto Rally Finland Service Park. The in-house team Paviljonki Productions handles full event production."
+            },
+            "highlights": {
+                "fi": [
+                    "Osoite: Lutakonaukio 12, 40100 Jyväskylä",
+                    "\"Suomen monipuolisin tapahtumatalo\" — messut, kongressit, konsertit, gaalat",
+                    "Operaattori: Jyväskylän Messut Oy (Y 0626505-0)",
+                    "Omat ravintolat, AV-tekniikka, parkkihalli, Paviljonki Productions -tapahtumatuotanto",
+                    "Tunnettuja tapahtumia 2027: Secto Rally Finland Servicepark 29.7.–1.8., messut ja kongressit ympäri vuoden, Jyväskylä Sinfonia",
+                    "Yhteys: +358 14 339 8100 · paviljonki@paviljonki.fi · paviljonki.fi"
+                ],
+                "en": [
+                    "Address: Lutakonaukio 12, 40100 Jyväskylä",
+                    "\"Finland’s most versatile event house\" — trade fairs, congresses, concerts, galas",
+                    "Operator: Jyväskylän Messut Oy (Business ID 0626505-0)",
+                    "In-house restaurants, AV technology, parking, Paviljonki Productions event production",
+                    "Notable events 2027: Secto Rally Finland Service Park 29 Jul – 1 Aug · trade fairs and congresses year-round · Jyväskylä Sinfonia",
+                    "Contact: +358 14 339 8100 · paviljonki@paviljonki.fi · paviljonki.fi"
+                ]
+            },
+            "image": "/images/featured/business-majoitus/solo-sokos-hotel-2.jpg",
+            "url": "https://www.paviljonki.fi/",
+            "email": "paviljonki@paviljonki.fi",
+            "phone": "+358 14 339 8100",
+            "address": "Lutakonaukio 12, 40100 Jyväskylä",
+            "latitude": 62.2393531,
+            "longitude": 25.7588205,
+            "startDate": null,
+            "endDate": null,
+            "facts": [
+                {
+                    "label": {
+                        "fi": "Tyyppi",
+                        "en": "Type"
+                    },
+                    "value": {
+                        "fi": "Messukeskus, kongressitalo ja konserttisali (Jyväskylän Messut Oy)",
+                        "en": "Exhibition centre, congress house and concert hall (operated by Jyväskylän Messut Oy)"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Slogan",
+                        "en": "Tagline"
+                    },
+                    "value": {
+                        "fi": "\"Suomen monipuolisin tapahtumatalo\"",
+                        "en": "\"Finland’s most versatile event house\""
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Käyttötarkoitukset",
+                        "en": "Use cases"
+                    },
+                    "value": {
+                        "fi": "Messut, kongressit, seminaarit, yritystapahtumat, konsertit, gaalat",
+                        "en": "Trade fairs, congresses, seminars, corporate events, concerts, galas"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Palvelut",
+                        "en": "Services"
+                    },
+                    "value": {
+                        "fi": "Omat ravintolat, AV-tekniikka, parkkihalli, Paviljonki Productions -tapahtumatuotanto",
+                        "en": "In-house restaurants, AV technology, parking, Paviljonki Productions in-house event management"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Tunnettuja tapahtumia 2027",
+                        "en": "Notable events 2027"
+                    },
+                    "value": {
+                        "fi": "Secto Rally Finland Servicepark 29.7.–1.8. · messut ja kongressit ympäri vuoden · Jyväskylä Sinfonia -konsertit",
+                        "en": "Secto Rally Finland Service Park 29 Jul – 1 Aug · trade fairs and congresses year-round · Jyväskylä Sinfonia concerts"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Y-tunnus",
+                        "en": "Business ID"
+                    },
+                    "value": {
+                        "fi": "0626505-0",
+                        "en": "0626505-0"
+                    }
+                }
+            ],
+            "lineup": [],
+            "faq": [],
+            "showsStay": false,
+            "commerce": {
+                "ticketInfo": null,
+                "ticketFaq": []
+            }
+        },
+        {
+            "slug": "solo-sokos-hotel-paviljonki",
+            "group": "business-majoitus",
+            "title": {
+                "fi": "Solo Sokos Hotel Paviljonki",
+                "en": "Solo Sokos Hotel Paviljonki"
+            },
+            "eyebrow": {
+                "fi": "Hotelli · Majoitus",
+                "en": "Hotel · Accommodation"
+            },
+            "subtitle": {
+                "fi": "Lutakonaukio 10 — Sokoksen lippulaiva-hotelli messu- ja festivaalikävijöille, vieressä Paviljonki ja vieraslaituri.",
+                "en": "Lutakonaukio 10 — Sokos flagship hotel for fair and festival visitors, next door to Paviljonki and the guest marina."
+            },
+            "about": {
+                "fi": "Solo Sokos Hotel Paviljonki on Sokos Hotels -ketjun lippulaiva Jyväskylässä. Hotelli sijaitsee aivan Paviljongin vieressä Lutakonaukiolla, viiden minuutin kävelymatkan päässä keskustasta. Huoneluokat Solo Kingistä Ultimate-terassihuoneeseen, ylimmässä kerroksessa sauna ja kuntosali järvinäkymin, talossa italialainen Trattoria Aukio. Hotelli on Green Key- ja Sustainable Travel Finland -sertifioitu.",
+                "en": "Solo Sokos Hotel Paviljonki is the Sokos Hotels flagship in Jyväskylä. Located right next to Paviljonki on Lutakonaukio, a five-minute walk to the city centre. Room categories from Solo King to the Ultimate Terrace; top floor sauna and gym with lake views; in-house Italian restaurant Trattoria Aukio. Green Key and Sustainable Travel Finland certified."
+            },
+            "highlights": {
+                "fi": [
+                    "Osoite: Lutakonaukio 10, 40100 Jyväskylä",
+                    "Sauna ja kuntosali ylimmässä kerroksessa, järvinäkymin",
+                    "Aamiainen 2. kerroksessa — ma–pe 6:15–10, la–su 7:30–12",
+                    "Trattoria Aukio (italialainen) talossa — pizzaa, pastaa, risottoa",
+                    "Huonetyypit Solo King / Twin / Triple, Supreme + sauna, Ultimate Terrace",
+                    "Ilmainen Wi-Fi ja Chromecast joka huoneessa · sähköauton lataus · kesäpyörät",
+                    "Green Key · Sustainable Travel Finland · Finland’s Most Trusted Hotel Chain 2023",
+                    "Lemmikkihuoneita saatavilla"
+                ],
+                "en": [
+                    "Address: Lutakonaukio 10, 40100 Jyväskylä",
+                    "Sauna and gym on the top floor with lake views",
+                    "Breakfast on 2nd floor — Mon–Fri 06:15–10:00, Sat–Sun 07:30–12:00",
+                    "Trattoria Aukio (Italian) on-site — pizza, pasta, risotto",
+                    "Room types: Solo King / Twin / Triple, Supreme + sauna, Ultimate Terrace",
+                    "Free Wi-Fi and Chromecast in every room · EV charging · summer bicycles",
+                    "Green Key · Sustainable Travel Finland · Finland’s Most Trusted Hotel Chain 2023",
+                    "Pet-friendly rooms available"
+                ]
+            },
+            "image": "/images/featured/business-majoitus/solo-sokos-hotel.jpg",
+            "url": "https://www.sokoshotels.fi/hotellit/jyvaskyla/solo-sokos-hotel-paviljonki",
+            "email": "Paviljonki.Jyvaskyla@sokoshotels.fi",
+            "phone": "+358 20 1234 645",
+            "address": "Lutakonaukio 10, 40100 Jyväskylä",
+            "latitude": 62.2393999,
+            "longitude": 25.7570621,
+            "startDate": null,
+            "endDate": null,
+            "facts": [
+                {
+                    "label": {
+                        "fi": "Tyyppi",
+                        "en": "Type"
+                    },
+                    "value": {
+                        "fi": "Sokoksen lippulaiva-hotelli (Solo-konsepti) messu- ja festivaalikävijöille",
+                        "en": "Sokos flagship hotel (Solo concept) for fair and festival visitors"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Huonetyypit",
+                        "en": "Room types"
+                    },
+                    "value": {
+                        "fi": "Solo King / Twin / Triple (26–28 m²), Supreme (35 m²), Ultimate (63–100 m²) — myös saunalliset ja terassihuoneet",
+                        "en": "Solo King / Twin / Triple (26–28 m²), Supreme (35 m²), Ultimate (63–100 m²) — incl. rooms with sauna and terrace"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Sauna ja kuntosali",
+                        "en": "Sauna & gym"
+                    },
+                    "value": {
+                        "fi": "Ylimmässä kerroksessa järvinäkymin — sauna ma–pe 17–22, la–su myös 8–10; kuntosali ma–pe 6:30–21:30, la–su 7:30–21:30",
+                        "en": "Top floor with lake views — sauna Mon–Fri 17:00–22:00, Sat–Sun also 08:00–10:00; gym Mon–Fri 06:30–21:30, Sat–Sun 07:30–21:30"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Aamiainen",
+                        "en": "Breakfast"
+                    },
+                    "value": {
+                        "fi": "2. kerros — ma–pe 6:15–10, la–su 7:30–12",
+                        "en": "2nd floor — Mon–Fri 06:15–10:00, Sat–Sun 07:30–12:00"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Ravintola",
+                        "en": "Restaurant"
+                    },
+                    "value": {
+                        "fi": "Trattoria Aukio (italialainen) talossa — puu-uunipizzat, pasta, risotto",
+                        "en": "Trattoria Aukio (Italian) on-site — wood-oven pizza, pasta, risotto"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Sertifikaatit",
+                        "en": "Certifications"
+                    },
+                    "value": {
+                        "fi": "Green Key · Sustainable Travel Finland · \"Finland’s Most Trusted Hotel Chain\" 2023",
+                        "en": "Green Key · Sustainable Travel Finland · \"Finland’s Most Trusted Hotel Chain\" 2023"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Etäisyydet",
+                        "en": "Distances"
+                    },
+                    "value": {
+                        "fi": "5 min kävelymatkan keskustasta · matkakeskus vieressä · Paviljongin naapurissa",
+                        "en": "5 min walk to city centre · travel centre next door · adjacent to Paviljonki"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Lemmikit",
+                        "en": "Pets"
+                    },
+                    "value": {
+                        "fi": "Lemmikkihuoneita saatavilla",
+                        "en": "Pet-friendly rooms available"
+                    }
+                }
+            ],
+            "lineup": [],
+            "faq": [],
+            "showsStay": false,
+            "commerce": {
+                "ticketInfo": null,
+                "ticketFaq": []
+            }
+        },
+        {
+            "slug": "innova-4",
+            "group": "business-majoitus",
+            "title": {
+                "fi": "Innova 4",
+                "en": "Innova 4"
+            },
+            "eyebrow": {
+                "fi": "Business · Toimitila",
+                "en": "Business · Office"
+            },
+            "subtitle": {
+                "fi": "Lutakonaukio 1 — \"Viihtyisä työympäristö Lutakon sydämessä\", LEED Gold.",
+                "en": "Lutakonaukio 1 — \"A pleasant work environment in Lutakko’s heart\", LEED Gold."
+            },
+            "about": {
+                "fi": "Innova 4 on LEED Gold -sertifioitu moderni toimistorakennus Lutakon sydämessä. Joustavat toimistokoot pienille ja keskisuurille yrityksille; talossa kuntosali (Reserved Gym), ruokakauppa, sauna järvinäkymin, kokoustilat ja parkkihalli sähköauton latauksella.",
+                "en": "Innova 4 is a LEED Gold-certified modern office building at the heart of Lutakko. Flexible office sizes for small and mid-sized companies; the building hosts a gym (Reserved Gym), a grocery store, a lake-view sauna, meeting rooms and a parking garage with EV charging."
+            },
+            "highlights": {
+                "fi": [
+                    "Osoite: Lutakonaukio 1, 40100 Jyväskylä",
+                    "LEED Gold · 100 % vihreä energia",
+                    "Vapaana 51 m² ja 69 m² toimistot",
+                    "Talossa: kuntosali (Reserved Gym), ruokakauppa, kokoustilat",
+                    "Sauna Vasikkasaaren järvinäkymin",
+                    "Linja-auto- ja juna-asema 750 m päässä"
+                ],
+                "en": [
+                    "Address: Lutakonaukio 1, 40100 Jyväskylä",
+                    "LEED Gold · 100% green energy",
+                    "Available: 51 m² and 69 m² offices",
+                    "In-building: gym (Reserved Gym), grocery store, meeting rooms",
+                    "Sauna with Vasikkasaari lake views",
+                    "Bus & train stations within 750 m"
+                ]
+            },
+            "image": "/images/featured/business-majoitus/innova-1.jpg",
+            "url": "https://www.kielotoimitilat.fi/property/lutakonaukio-1/",
+            "email": "minna.hamalainen@kielotoimitilat.fi",
+            "phone": "+358 40 564 8042",
+            "address": "Lutakonaukio 1, 40100 Jyväskylä",
+            "latitude": 62.2391076,
+            "longitude": 25.7535406,
+            "startDate": null,
+            "endDate": null,
+            "facts": [
+                {
+                    "label": {
+                        "fi": "Operaattori",
+                        "en": "Operator"
+                    },
+                    "value": {
+                        "fi": "Kielo Toimitilat",
+                        "en": "Kielo Toimitilat"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Sertifikaatti",
+                        "en": "Certification"
+                    },
+                    "value": {
+                        "fi": "LEED Gold · 100 % vihreä energia",
+                        "en": "LEED Gold · 100% green energy"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Vapaina nyt",
+                        "en": "Available now"
+                    },
+                    "value": {
+                        "fi": "51 m² ja 69 m² toimistot",
+                        "en": "51 m² and 69 m² offices"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Palvelut",
+                        "en": "Amenities"
+                    },
+                    "value": {
+                        "fi": "Parkkihalli + EV-lataus, sauna (Vasikkasaari-järvinäkymin), kokoustilat, kuntosali (Reserved Gym), ruokakauppa",
+                        "en": "Parking + EV charging, sauna (Vasikkasaari lake views), meeting rooms, gym (Reserved Gym), grocery store"
+                    }
+                }
+            ],
+            "lineup": [],
+            "faq": [],
+            "showsStay": false,
+            "commerce": {
+                "ticketInfo": null,
+                "ticketFaq": []
+            }
+        }
+    ],
+    "stay": {
+        "prices": [
+            {
+                "value": "139 €",
+                "label": {
+                    "fi": "Hotellihuone / yö",
+                    "en": "Hotel room / night"
+                },
+                "note": {
+                    "fi": "Jyväskylän hotellien keskihinta heinäkuussa 2026 (Tilastokeskus, ennakkotieto).",
+                    "en": "Average for Jyväskylä hotels in July 2026 (Statistics Finland, preliminary)."
+                }
+            },
+            {
+                "value": "142 €",
+                "label": {
+                    "fi": "Airbnb / yö",
+                    "en": "Airbnb / night"
+                },
+                "note": {
+                    "fi": "Jyväskylän Airbnb-kohteiden keskihinta heinäkuussa 2026 (AirROI), koko asunto tai huone.",
+                    "en": "Average for Jyväskylä Airbnb listings in July 2026 (AirROI), whole homes and rooms."
+                }
+            }
+        ],
+        "hotels": [
+            {
+                "name": "Solo Sokos Hotel Paviljonki",
+                "address": "Lutakonaukio 10",
+                "note": {
+                    "fi": "Lutakossa, Paviljongin vieressä",
+                    "en": "In Lutakko, next to Paviljonki"
+                },
+                "url": "https://www.sokoshotels.fi/hotellit/jyvaskyla/solo-sokos-hotel-paviljonki"
+            },
+            {
+                "name": "Original Sokos Hotel Alexandra",
+                "address": "Hannikaisenkatu 35",
+                "note": {
+                    "fi": "Matkakeskusta vastapäätä",
+                    "en": "Opposite the travel centre"
+                },
+                "url": "https://www.sokoshotels.fi/hotellit/jyvaskyla/original-sokos-hotel-alexandra"
+            },
+            {
+                "name": "Scandic Jyväskylä City",
+                "address": "Väinönkatu 3",
+                "note": {
+                    "fi": "Keskustassa, rautatieaseman lähellä",
+                    "en": "City centre, near the railway station"
+                },
+                "url": "https://www.scandichotels.com/fi/hotellit/scandic-jyvaskyla-city"
+            },
+            {
+                "name": "Scandic Jyväskylä Station",
+                "address": "Vapaudenkatu 73",
+                "note": {
+                    "fi": "Keskustassa, rautatieaseman lähellä",
+                    "en": "City centre, near the railway station"
+                },
+                "url": "https://www.scandichotels.com/fi/hotellit/scandic-jyvaskyla-station"
+            },
+            {
+                "name": "Hotel Verso",
+                "address": "Kauppakatu 35",
+                "note": {
+                    "fi": "Keskustassa, oma pysäköintihalli",
+                    "en": "City centre, own parking garage"
+                },
+                "url": "https://hotelliverso.fi/"
+            },
+            {
+                "name": "Hotelli Yöpuu",
+                "address": "Yliopistonkatu 23",
+                "note": {
+                    "fi": "Keskustan boutique-hotelli, 26 huonetta",
+                    "en": "Boutique hotel in the centre, 26 rooms"
+                },
+                "url": "https://www.hotelliyopuu.fi/"
+            },
+            {
+                "name": "GreenStar Hotel",
+                "address": "Heikinkatu 3",
+                "note": {
+                    "fi": "Edullisempi, enintään 3 hengen huoneet",
+                    "en": "Budget-friendly, rooms for up to 3"
+                },
+                "url": "https://www.greenstar.fi/hotellit/jyvaskyla/"
+            },
+            {
+                "name": "Hotelli Alba",
+                "address": "Ahlmaninkatu 4",
+                "note": {
+                    "fi": "Jyväsjärven rannalla, yliopiston kampuksella",
+                    "en": "By Lake Jyväsjärvi, on the university campus"
+                },
+                "url": "https://www.hotellialba.fi/"
+            }
+        ],
+        "rentals": [
+            {
+                "name": "Airbnb",
+                "note": {
+                    "fi": "Asunnot ja huoneet Jyväskylässä",
+                    "en": "Homes and rooms in Jyväskylä"
+                },
+                "url": "https://www.airbnb.fi/jyvaskyla-finland/stays"
+            },
+            {
+                "name": "Booking.com",
+                "note": {
+                    "fi": "Hotellit, huoneistot ja hostellit",
+                    "en": "Hotels, apartments and hostels"
+                },
+                "url": "https://www.booking.com/city/fi/jyvaskyla.fi.html"
+            }
+        ]
+    },
+    "faq": [
+        {
+            "q": {
+                "fi": "Mikä on Lutakko?",
+                "en": "What is Lutakko?"
+            },
+            "a": {
+                "fi": "Lutakko on Jyväskylän keskustan kaupunginosa Jyväsjärven rannalla. Sen sydän on Lutakon satama – Päijänteen pohjoisin matkustajasatama – jonka ympärillä ovat Lutakonaukio, Tanssisali Lutakko, ravintolalaivat, saunat ja vierasvenesatama.",
+                "en": "Lutakko is a central district of Jyväskylä, Finland, on the shore of Lake Jyväsjärvi. Its heart is Lutakon Satama – the northernmost passenger harbour of Lake Päijänne – surrounded by Lutakonaukio square, Tanssisali Lutakko, restaurant ships, saunas and the guest marina."
+            }
+        },
+        {
+            "q": {
+                "fi": "Missä Lutakon satama sijaitsee?",
+                "en": "Where is Lutakon Satama?"
+            },
+            "a": {
+                "fi": "Lutakon satama on osoitteessa Lutakko, 40100 Jyväskylä, kävelymatkan päässä Jyväskylän keskustasta ja Matkakeskuksesta. Satamasta alkaa myös 13 kilometrin esteetön Rantaraitti.",
+                "en": "Lutakon Satama is in Lutakko, 40100 Jyväskylä, within walking distance of the city centre and the Matkakeskus travel centre. The 13 km accessible Rantaraitti lakeside promenade starts at the harbour."
+            }
+        },
+        {
+            "q": {
+                "fi": "Mitä tapahtumia Lutakossa on vuonna 2027?",
+                "en": "What events are held in Lutakko in 2027?"
+            },
+            "a": {
+                "fi": "Vuoden 2027 suuret tapahtumat ovat OlutSatama (kesäkuu, päivät vahvistuvat), SuomiPop 15.–17.7., Secto Rally Finland 29.7.–1.8. huoltoalueena Paviljonki sekä Finlandia Marathon 17.–18.9.",
+                "en": "The major 2027 events are OlutSatama (June, dates to be announced), SuomiPop on 15–17 July, Secto Rally Finland on 29 July – 1 August with its service park at Paviljonki, and the Finlandia Marathon on 17–18 September."
+            }
+        },
+        {
+            "q": {
+                "fi": "Missä Lutakossa voi syödä?",
+                "en": "Where can I eat in Lutakko?"
+            },
+            "a": {
+                "fi": "Lutakossa ovat muun muassa Saunaravintola Sataman Viilu, ravintolalaiva M/S Musta Magia, Konttiravintola Morton, Ravintolalaiva Gaia, Jyväskylän Sataman Kahvila vuoden 1919 puurakennuksessa sekä HIISI-panimon taproom.",
+                "en": "Lutakko has Saunaravintola Sataman Viilu, the restaurant ship M/S Musta Magia, Konttiravintola Morton, Ravintolalaiva Gaia, Jyväskylän Sataman Kahvila in a 1919 timber building, and the HIISI brewery taproom, among others."
+            }
+        },
+        {
+            "q": {
+                "fi": "Voiko Lutakossa saunoa?",
+                "en": "Can I go to the sauna in Lutakko?"
+            },
+            "a": {
+                "fi": "Voi. Saunaravintola Sataman Viilun löylyhuone on veden äärellä, ja satamassa toimii useita saunalauttoja.",
+                "en": "Yes. Saunaravintola Sataman Viilu has a lakeside sauna, and several sauna rafts operate from the harbour."
+            }
+        },
+        {
+            "q": {
+                "fi": "Onko Lutakon satamassa vierasvenepaikkoja?",
+                "en": "Does Lutakon Satama have guest berths?"
+            },
+            "a": {
+                "fi": "Kyllä. Satamassa on 46 vierasvenepaikkaa, joissa on sähkö, vesi, polttoaine ja saunamahdollisuus.",
+                "en": "Yes. The harbour has 46 guest berths with shore power, water, fuel and sauna access."
+            }
+        },
+        {
+            "q": {
+                "fi": "Mikä on Lutakko.info?",
+                "en": "What is Lutakko.info?"
+            },
+            "a": {
+                "fi": "Lutakko.info on Voon IQ:n ylläpitämä kaksikielinen (suomi/englanti) kävijä- ja kumppanisivusto, joka kokoaa Lutakon tapahtumat, ravintolat, saunat ja palvelut yhteen paikkaan.",
+                "en": "Lutakko.info is a bilingual (Finnish/English) visitor and partner site run by Voon IQ that brings Lutakko’s events, restaurants, saunas and services together in one place."
+            }
+        }
+    ]
+}
