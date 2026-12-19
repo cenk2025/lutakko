@@ -5,6 +5,101 @@
 	};
 	objectVersion = 77;
 	objects = {
+		4C55544B0000000000000020 = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LutakkoUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		4C55544B0000000000000021 = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = LutakkoUITests;
+			sourceTree = "<group>";
+		};
+		4C55544B0000000000000022 = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4C55544B0000000000000001;
+			proxyType = 1;
+			remoteGlobalIDString = 4C55544B0000000000000004;
+			remoteInfo = Lutakko;
+		};
+		4C55544B0000000000000023 = {
+			isa = PBXTargetDependency;
+			target = 4C55544B0000000000000004;
+			targetProxy = 4C55544B0000000000000022;
+		};
+		4C55544B0000000000000024 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4C55544B0000000000000025 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4C55544B0000000000000026 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4C55544B0000000000000027 /* LutakkoUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4C55544B0000000000000028;
+			buildPhases = (
+				4C55544B0000000000000024,
+				4C55544B0000000000000025,
+				4C55544B0000000000000026,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4C55544B0000000000000023,
+			);
+			fileSystemSynchronizedGroups = (
+				4C55544B0000000000000021,
+			);
+			name = LutakkoUITests;
+			productName = LutakkoUITests;
+			productReference = 4C55544B0000000000000020;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		4C55544B0000000000000028 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4C55544B0000000000000029,
+				4C55544B000000000000002A,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4C55544B0000000000000029 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 3LQ7Y4YM95;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = fi.voon.lutakko.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = Lutakko;
+			};
+			name = Debug;
+		};
+		4C55544B000000000000002A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 3LQ7Y4YM95;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = fi.voon.lutakko.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = Lutakko;
+			};
+			name = Release;
+		};
 		4C55544B000000000000001B = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 4C55544B0000000000000001;
@@ -44,6 +139,7 @@
 			children = (
 				4C55544B0000000000000008,
 				4C55544B0000000000000009,
+				4C55544B0000000000000021,
 				4C55544B0000000000000003,
 			);
 			sourceTree = "<group>";
@@ -53,6 +149,7 @@
 			children = (
 				4C55544B0000000000000006,
 				4C55544B0000000000000007,
+				4C55544B0000000000000020,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -149,6 +246,9 @@
 					4C55544B0000000000000005 = {
 						TestTargetID = 4C55544B0000000000000004;
 					};
+					4C55544B0000000000000027 = {
+						TestTargetID = 4C55544B0000000000000004;
+					};
 				};
 			};
 			buildConfigurationList = 4C55544B0000000000000011;
@@ -168,6 +268,7 @@
 			targets = (
 				4C55544B0000000000000004,
 				4C55544B0000000000000005,
+				4C55544B0000000000000027,
 			);
 		};
 		4C55544B0000000000000014 /* Debug */ = {
@@ -183,7 +284,7 @@
 				GCC_OPTIMIZATION_LEVEL = 0;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.0;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
 				SUPABASE_ANON_KEY = "";
@@ -206,7 +307,7 @@
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.0;
 				SDKROOT = iphoneos;
 				SUPABASE_ANON_KEY = "";
 				SUPABASE_HOST = "";
@@ -224,7 +325,7 @@
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = "";
+				DEVELOPMENT_TEAM = 3LQ7Y4YM95;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Lutakko/Info.plist;
@@ -247,7 +348,7 @@
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = "";
+				DEVELOPMENT_TEAM = 3LQ7Y4YM95;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Lutakko/Info.plist;
@@ -269,6 +370,7 @@
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				GENERATE_INFOPLIST_FILE = YES;
+				DEVELOPMENT_TEAM = 3LQ7Y4YM95;
 				PRODUCT_BUNDLE_IDENTIFIER = fi.voon.lutakko.tests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				TARGETED_DEVICE_FAMILY = 1;
@@ -282,6 +384,7 @@
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				GENERATE_INFOPLIST_FILE = YES;
+				DEVELOPMENT_TEAM = 3LQ7Y4YM95;
 				PRODUCT_BUNDLE_IDENTIFIER = fi.voon.lutakko.tests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				TARGETED_DEVICE_FAMILY = 1;

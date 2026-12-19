@@ -54,7 +54,7 @@ struct PlacesView: View {
             }
             .background(.canvas)
             .navigationTitle(lang("Paikat", "Places"))
-            .searchable(text: $query, prompt: lang("Hae paikkoja", "Search places"))
+            .searchable(text: $query, placement: .navigationBarDrawer(displayMode: .always), prompt: lang("Hae paikkoja", "Search places"))
             .venueDestinations()
         }
     }

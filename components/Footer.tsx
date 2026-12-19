@@ -1,6 +1,7 @@
 'use client';
 
 import { FormEvent, useState } from 'react';
+import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { useLang } from '@/context/LanguageContext';
 import { CATEGORIES, FOOTER_LINKS, NAV_LINKS, SITE_META } from '@/data/content';
@@ -208,6 +209,14 @@ export default function Footer() {
             {lang === 'fi'
               ? ' — sydämellä Jyväskylässä.'
               : ' — with love in Jyväskylä.'}
+          </p>
+          <p className="flex gap-5">
+            <Link className="inline-flex min-h-[44px] items-center text-white/75 hover:text-white" href={lang === 'fi' ? '/tietosuoja/' : '/tietosuoja/#en'}>
+              {lang === 'fi' ? 'Tietosuoja' : 'Privacy'}
+            </Link>
+            <Link className="inline-flex min-h-[44px] items-center text-white/75 hover:text-white" href={lang === 'fi' ? '/tuki/' : '/tuki/#en'}>
+              {lang === 'fi' ? 'Tuki' : 'Support'}
+            </Link>
           </p>
         </div>
       </div>

@@ -32,6 +32,7 @@ struct MoreView: View {
                         .controlSize(.large)
                     }
                     section(lang("Lutakko lyhyesti.", "Lutakko in brief.")) { FAQList(items: store.content.faq) }
+                    section(lang("Tuki ja tietosuoja.", "Support and privacy.")) { support }
                     about
                 }
                 .padding(Theme.margin)
@@ -50,6 +51,15 @@ struct MoreView: View {
         }
     }
 
+    private var support: some View {
+        VStack(alignment: .leading, spacing: 4) {
+            TextLink(lang("Tuki", "Support"), Site.support(lang))
+            TextLink(lang("Tietosuojaseloste", "Privacy policy"), Site.privacy(lang))
+            TextLink(Site.email, URL(string: "mailto:\(Site.email)")!)
+        }
+        .tint(.accentColor)
+    }
+
     private var about: some View {
         VStack(alignment: .leading, spacing: 4) {
             Image(.voonLogo)
@@ -60,8 +70,8 @@ struct MoreView: View {
                 .padding(.bottom, 12)
             Text(lang("Sovelluksen on tehnyt VOON IQ Jyväskylässä.", "Made in Jyväskylä by VOON IQ."))
             Text(lang("Kuvat: Cenk Yakinlar", "Photos: Cenk Yakinlar"))
+            Text(lang("Versio \(Site.appVersion)", "Version \(Site.appVersion)"))
             TextLink("lutakko.info", Site.url)
-            TextLink(Site.email, URL(string: "mailto:\(Site.email)")!)
         }
         .font(.subheadline)
         .foregroundStyle(.textSecondary)

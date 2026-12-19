@@ -3,6 +3,7 @@ import SwiftUI
 struct HomeView: View {
     @Environment(\.lang) private var lang
     @Environment(ContentStore.self) private var store
+    @Environment(\.verticalSizeClass) private var height
 
     @State private var heroIsGone = false
 
@@ -40,7 +41,7 @@ struct HomeView: View {
 
     private var hero: some View {
         Photo(path: "/images/featured/marina-recreation/hero.jpg")
-            .frame(height: 520)
+            .frame(height: height == .compact ? 300 : 520)
             .overlay {
                 LinearGradient(colors: [.black.opacity(0.25), .clear, .black.opacity(0.75)], startPoint: .top, endPoint: .bottom)
             }

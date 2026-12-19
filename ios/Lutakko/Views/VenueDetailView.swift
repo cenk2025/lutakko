@@ -5,6 +5,7 @@ import SwiftUI
 struct VenueDetailView: View {
     @Environment(\.lang) private var lang
     @Environment(\.openURL) private var openURL
+    @Environment(\.verticalSizeClass) private var height
     @Environment(ContentStore.self) private var store
     @Environment(Favorites.self) private var favorites
     @State private var addsToCalendar = false
@@ -16,7 +17,7 @@ struct VenueDetailView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 44) {
                 VStack(alignment: .leading, spacing: 28) {
-                    Photo(path: venue.image).frame(height: 360)
+                    Photo(path: venue.image).frame(height: height == .compact ? 240 : 360)
                     header
                     actions
                 }
@@ -47,7 +48,8 @@ struct VenueDetailView: View {
                     Label(favorites.contains(venue) ? lang("Poista tallennetuista", "Remove from saved") : lang("Tallenna", "Save"),
                           systemImage: favorites.contains(venue) ? "heart.fill" : "heart")
                 }
-                ShareLink(item: venue.webURL)
+                .tint(.barButton)
+                ShareLink(item: venue.webURL).tint(.barButton)
             }
         }
         .sheet(isPresented: $addsToCalendar) {

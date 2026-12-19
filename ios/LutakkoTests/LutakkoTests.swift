@@ -121,3 +121,12 @@ struct CommerceTests {
         #expect(url.contains("target_slug.eq.suomipop"))
     }
 }
+
+struct LegalTests {
+    /// App Review opens these, and both stores' forms use the same addresses.
+    @Test func legalPages() {
+        #expect(Site.privacy(.fi).absoluteString == "https://lutakko.info/tietosuoja/")
+        #expect(Site.support(.en).absoluteString == "https://lutakko.info/tuki/#en")
+        #expect(Site.appVersion.hasPrefix("1."))
+    }
+}
