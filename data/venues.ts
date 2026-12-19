@@ -33,6 +33,8 @@ export interface VenueEntry {
   seo?: { title: string; description: string };
   /** Announced artists. Shown on the page and emitted as Event performers. */
   lineup?: string[];
+  /** Show the accommodation section (data/accommodation.ts). */
+  stay?: boolean;
   faq?: Record<Lang, FaqItem[]>;
   fi: VenueCopy;
   en: VenueCopy;
@@ -124,6 +126,7 @@ export const VENUES: VenueEntry[] = [
       'Zen Café', 'Tehosekoitin', 'Ahti', 'Arttu Wiskari', 'Elastinen',
       'Erika Vikman', 'Minttu', 'Nelli Matula', 'Uniklubi', 'Vesterinen Yhtyeineen',
     ],
+    stay: true,
     // Source: suomipopfestivaali.fi/jyvaskyla/info (checked 19 Dec 2026).
     faq: {
       fi: [
@@ -133,7 +136,9 @@ export const VENUES: VenueEntry[] = [
         { q: 'Mikä on Suomipopin ikäraja?', a: 'Tapahtuman ikäraja on 18 vuotta. Alle 18-vuotiaat eivät pääse alueelle edes huoltajan kanssa, joten ota mukaan voimassa oleva henkilöllisyystodistus.' },
         { q: 'Missä Suomipopin aikana voi pysäköidä?', a: 'Festivaalilla ei ole omaa pysäköintialuetta. Lähimmät parkkihallit ovat P-Paviljonki 1 ja P-Paviljonki 2. Uno Savolankadun kadunvarsipaikat sekä Fortunakujan ja Satamapuiston P-alueet eivät ole käytössä tapahtuman aikana.' },
         { q: 'Miten festivaalille pääsee junalla tai bussilla?', a: 'Lutakonaukio on Jyväskylän matkakeskuksen tuntumassa, ja perille pääsee kävellen Paviljonki-opasteita seuraamalla. Lähimmät paikallisbussit pysähtyvät Schaumannin puistotiellä noin 200 metrin päässä sekä Satamakadulla.' },
-        { q: 'Missä festivaalin lähellä voi syödä ja yöpyä?', a: 'Lutakossa ovat muun muassa Saunaravintola Sataman Viilu, Konttiravintola Morton ja Trattoria Aukio sekä Solo Sokos Hotel Paviljonki. Varaa ajoissa ja tarkista aukioloajat ravintolasta.' },
+        { q: 'Missä Suomipopin aikana voi yöpyä?', a: 'Lähin hotelli on Solo Sokos Hotel Paviljonki Lutakonaukiolla. Keskustassa ovat muun muassa Original Sokos Hotel Alexandra, Scandic Jyväskylä City, Scandic Jyväskylä Station, Hotel Verso, Hotelli Yöpuu ja GreenStar. Asuntoja ja huoneita löytyy myös Airbnb:stä.' },
+        { q: 'Paljonko majoitus Jyväskylässä maksaa heinäkuussa?', a: 'Heinäkuussa 2026 hotellihuone maksoi Jyväskylässä keskimäärin noin 139 euroa yöltä (Tilastokeskus) ja Airbnb-kohde noin 142 euroa yöltä (AirROI). Festivaaliviikonloppuna hinnat voivat olla selvästi korkeampia.' },
+        { q: 'Missä festivaalin lähellä voi syödä?', a: 'Lutakossa ovat muun muassa Saunaravintola Sataman Viilu, Konttiravintola Morton ja Trattoria Aukio. Tarkista aukioloajat ravintolasta.' },
       ],
       en: [
         { q: 'When and where is Suomipop Festival Jyväskylä 2027?', a: 'Suomipop Festival takes place 15–17 July 2027 on Lutakonaukio square in Jyväskylä. The nearest address is Lutakonaukio 1, 40100 Jyväskylä, about 600 metres from the city centre.' },
@@ -142,7 +147,9 @@ export const VENUES: VenueEntry[] = [
         { q: 'What is the age limit?', a: 'The age limit is 18. Under-18s are not admitted even with a guardian, so bring a valid photo ID.' },
         { q: 'Where can I park during Suomipop?', a: 'The festival has no parking area of its own. The nearest car parks are P-Paviljonki 1 and P-Paviljonki 2. Street parking on Uno Savolankatu and the Fortunakuja and Satamapuisto parking areas are closed during the event.' },
         { q: 'How do I get there by train or bus?', a: 'Lutakonaukio is right by the Jyväskylä travel centre; walk and follow the Paviljonki signs. The nearest local buses stop on Schaumannin puistotie, about 200 metres away, and on Satamakatu.' },
-        { q: 'Where can I eat and stay nearby?', a: 'Lutakko has the sauna restaurant Sataman Viilu, container restaurant Morton and Trattoria Aukio, plus Solo Sokos Hotel Paviljonki. Book early and check opening hours with the restaurant.' },
+        { q: 'Where can I stay during Suomipop?', a: 'The nearest hotel is Solo Sokos Hotel Paviljonki on Lutakonaukio. City-centre options include Original Sokos Hotel Alexandra, Scandic Jyväskylä City, Scandic Jyväskylä Station, Hotel Verso, Hotelli Yöpuu and GreenStar. Homes and rooms are also available on Airbnb.' },
+        { q: 'How much does accommodation in Jyväskylä cost in July?', a: 'In July 2026 a hotel room in Jyväskylä cost about €139 per night on average (Statistics Finland) and an Airbnb about €142 per night (AirROI). Prices can be clearly higher on the festival weekend.' },
+        { q: 'Where can I eat nearby?', a: 'Lutakko has the sauna restaurant Sataman Viilu, container restaurant Morton and Trattoria Aukio. Check opening hours with the restaurant.' },
       ],
     },
     fi: {

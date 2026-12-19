@@ -7,6 +7,7 @@ import { useLang } from '@/context/LanguageContext';
 import { VENUES, getVenue } from '@/data/venues';
 import SmartImage from '@/components/SmartImage';
 import FaqList from '@/components/FaqList';
+import StaySection from '@/components/StaySection';
 import HeroBannerAd from '@/components/ads/HeroBannerAd';
 
 interface Props {
@@ -233,6 +234,8 @@ export default function VenuePageClient({ slug }: Props) {
           </p>
         </section>
       )}
+
+      {venue.stay && <StaySection lang={lang} />}
 
       {venue.faq && (
         <section className="mx-auto mt-20 max-w-6xl px-6 sm:px-10 lg:px-14" aria-labelledby="faq-heading">
