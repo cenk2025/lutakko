@@ -1,4 +1,5 @@
 import type { Lang } from './content';
+import type { FaqItem } from './faq';
 
 export type VenueKind = 'venue' | 'event';
 
@@ -28,6 +29,11 @@ export interface VenueEntry {
   phone: string | null;
   address: string | null;
   facts: VenueFact[];
+  /** Search-result title/description (Finnish). Falls back to the hero copy. */
+  seo?: { title: string; description: string };
+  /** Announced artists. Shown on the page and emitted as Event performers. */
+  lineup?: string[];
+  faq?: Record<Lang, FaqItem[]>;
   fi: VenueCopy;
   en: VenueCopy;
 }
@@ -101,26 +107,58 @@ export const VENUES: VenueEntry[] = [
     url: 'https://suomipopfestivaali.fi/jyvaskyla/',
     email: null,
     phone: null,
-    address: 'Lutakko, Jyväskylä',
+    address: 'Lutakonaukio 1, 40100 Jyväskylä',
     facts: [
       { fi: { label: 'Päivämäärät', value: '15.–17.7.2027' }, en: { label: 'Dates', value: '15–17 Jul 2027' } },
       { fi: { label: 'Liput', value: 'suomipopfestivaali.fi/jyvaskyla/liput' }, en: { label: 'Tickets', value: 'suomipopfestivaali.fi/jyvaskyla/liput' } },
-      { fi: { label: 'Sijainti', value: 'Lutakon rantakortteli' }, en: { label: 'Location', value: 'Lutakko waterfront block' } },
+      { fi: { label: 'Sijainti', value: 'Lutakonaukio, Jyväskylä' }, en: { label: 'Location', value: 'Lutakonaukio square, Jyväskylä' } },
+      { fi: { label: 'Ikäraja', value: 'K-18' }, en: { label: 'Age limit', value: '18+' } },
     ],
+    seo: {
+      title: 'Suomipop Festivaali Jyväskylä 2027: esiintyjät ja liput',
+      description:
+        'Suomipop Festivaali 15.–17.7.2027 Lutakonaukiolla Jyväskylässä. Katso esiintyjät (mm. Zen Café, Tehosekoitin, Erika Vikman), liput, pysäköinti ja majoitus.',
+    },
+    // Source: suomipopfestivaali.fi/jyvaskyla/ohjelma (checked 19 Dec 2026).
+    lineup: [
+      'Zen Café', 'Tehosekoitin', 'Ahti', 'Arttu Wiskari', 'Elastinen',
+      'Erika Vikman', 'Minttu', 'Nelli Matula', 'Uniklubi', 'Vesterinen Yhtyeineen',
+    ],
+    // Source: suomipopfestivaali.fi/jyvaskyla/info (checked 19 Dec 2026).
+    faq: {
+      fi: [
+        { q: 'Milloin ja missä Suomipop Festivaali Jyväskylä 2027 järjestetään?', a: 'Suomipop Festivaali järjestetään 15.–17.7.2027 Lutakonaukiolla Jyväskylässä. Lähin osoite on Lutakonaukio 1, 40100 Jyväskylä, noin 600 metriä keskustasta.' },
+        { q: 'Ketkä esiintyvät Suomipopissa 2027?', a: 'Tähän mennessä on julkistettu Zen Café, Tehosekoitin, Ahti, Arttu Wiskari, Elastinen, Erika Vikman, Minttu, Nelli Matula, Uniklubi ja Vesterinen Yhtyeineen. Lisää artisteja julkistetaan alkuvuodesta 2027.' },
+        { q: 'Mistä Suomipopin liput ostetaan?', a: 'Viralliset lipunmyyjät ovat Tiketti ja Lippu.fi. Myynnissä on 1, 2 ja 3 päivän lippuja, ja VIP-liput tulevat myyntiin myöhemmin. Lutakko.info ei myy lippuja.' },
+        { q: 'Mikä on Suomipopin ikäraja?', a: 'Tapahtuman ikäraja on 18 vuotta. Alle 18-vuotiaat eivät pääse alueelle edes huoltajan kanssa, joten ota mukaan voimassa oleva henkilöllisyystodistus.' },
+        { q: 'Missä Suomipopin aikana voi pysäköidä?', a: 'Festivaalilla ei ole omaa pysäköintialuetta. Lähimmät parkkihallit ovat P-Paviljonki 1 ja P-Paviljonki 2. Uno Savolankadun kadunvarsipaikat sekä Fortunakujan ja Satamapuiston P-alueet eivät ole käytössä tapahtuman aikana.' },
+        { q: 'Miten festivaalille pääsee junalla tai bussilla?', a: 'Lutakonaukio on Jyväskylän matkakeskuksen tuntumassa, ja perille pääsee kävellen Paviljonki-opasteita seuraamalla. Lähimmät paikallisbussit pysähtyvät Schaumannin puistotiellä noin 200 metrin päässä sekä Satamakadulla.' },
+        { q: 'Missä festivaalin lähellä voi syödä ja yöpyä?', a: 'Lutakossa ovat muun muassa Saunaravintola Sataman Viilu, Konttiravintola Morton ja Trattoria Aukio sekä Solo Sokos Hotel Paviljonki. Varaa ajoissa ja tarkista aukioloajat ravintolasta.' },
+      ],
+      en: [
+        { q: 'When and where is Suomipop Festival Jyväskylä 2027?', a: 'Suomipop Festival takes place 15–17 July 2027 on Lutakonaukio square in Jyväskylä. The nearest address is Lutakonaukio 1, 40100 Jyväskylä, about 600 metres from the city centre.' },
+        { q: 'Who is playing at Suomipop 2027?', a: 'Announced so far: Zen Café, Tehosekoitin, Ahti, Arttu Wiskari, Elastinen, Erika Vikman, Minttu, Nelli Matula, Uniklubi and Vesterinen Yhtyeineen. More artists will be announced in early 2027.' },
+        { q: 'Where can I buy Suomipop tickets?', a: 'The official sellers are Tiketti and Lippu.fi. 1, 2 and 3-day tickets are on sale, and VIP tickets will follow later. Lutakko.info does not sell tickets.' },
+        { q: 'What is the age limit?', a: 'The age limit is 18. Under-18s are not admitted even with a guardian, so bring a valid photo ID.' },
+        { q: 'Where can I park during Suomipop?', a: 'The festival has no parking area of its own. The nearest car parks are P-Paviljonki 1 and P-Paviljonki 2. Street parking on Uno Savolankatu and the Fortunakuja and Satamapuisto parking areas are closed during the event.' },
+        { q: 'How do I get there by train or bus?', a: 'Lutakonaukio is right by the Jyväskylä travel centre; walk and follow the Paviljonki signs. The nearest local buses stop on Schaumannin puistotie, about 200 metres away, and on Satamakatu.' },
+        { q: 'Where can I eat and stay nearby?', a: 'Lutakko has the sauna restaurant Sataman Viilu, container restaurant Morton and Trattoria Aukio, plus Solo Sokos Hotel Paviljonki. Book early and check opening hours with the restaurant.' },
+      ],
+    },
     fi: {
       hero: {
         eyebrow: 'Tapahtuma · Heinäkuu',
-        title: 'SuomiPop Festival 2027',
+        title: 'Suomipop Festivaali Jyväskylä 2027',
         subtitle: 'Kolme päivää, kymmeniä artisteja, yksi rantanäkymä — Lutakko muuttuu Suomen suurimmaksi kesäsaliksi.',
       },
       about:
-        'SuomiPop Festival on yksi Suomen suurimmista kotimaisen popin festivaaleista. Heinäkuun puolivälin viikonloppu kokoaa Lutakon rantaan kymmenet artistit ja kymmenettuhannet kävijät — kaupungin keskusta kuuluu festivaalille kolmen päivän ajan.',
+        'Suomipop Festivaali on yksi Suomen suurimmista kotimaisen popin festivaaleista. Heinäkuun puolivälin viikonloppu kokoaa Lutakon rantaan kymmenet artistit ja kymmenettuhannet kävijät — kaupungin keskusta kuuluu festivaalille kolmen päivän ajan.',
       highlights: [
         '15.–17.7.2027 Jyväskylässä',
         'Liput: suomipopfestivaali.fi/jyvaskyla/liput',
         'Päälava rannalla — Pohjoismaiden komein järvinäkymä esiintyjien takana',
         'Aukion ympärillä street food + pop-up-baareja',
-        'Hotellit Lutakon kortteleissa: Solo Sokos Paviljonki, Original Sokos Alexandra',
+        'Hotellit: Solo Sokos Hotel Paviljonki Lutakossa, Original Sokos Hotel Alexandra keskustassa',
       ],
       pitch:
         'SuomiPop on Jyväskylän kesän näkyvin tapahtuma. Brändinäkyvyys festivaalisivulla — bännerit, mainospaikat, ja tapahtumakohtaiset paketit.',
@@ -128,7 +166,7 @@ export const VENUES: VenueEntry[] = [
     en: {
       hero: {
         eyebrow: 'Event · July',
-        title: 'SuomiPop Festival 2027',
+        title: 'Suomipop Festival Jyväskylä 2027',
         subtitle: 'Three days, dozens of artists, one lakefront view — Lutakko becomes Finland’s biggest open-air living room.',
       },
       about:
@@ -138,7 +176,7 @@ export const VENUES: VenueEntry[] = [
         'Tickets: suomipopfestivaali.fi/jyvaskyla/liput',
         'Lakefront mainstage with the Nordics’ most cinematic backdrop',
         'Street food + pop-up bars around the square',
-        'Hotels in the Lutakko block: Solo Sokos Paviljonki, Original Sokos Alexandra',
+        'Hotels: Solo Sokos Hotel Paviljonki in Lutakko, Original Sokos Hotel Alexandra in the city centre',
       ],
       pitch:
         'SuomiPop is the most visible event of Jyväskylä’s summer. On-page brand visibility — banners, ad slots, event-specific sponsor packages.',

@@ -6,6 +6,7 @@ import { motion } from 'framer-motion';
 import { useLang } from '@/context/LanguageContext';
 import { VENUES, getVenue } from '@/data/venues';
 import SmartImage from '@/components/SmartImage';
+import FaqList from '@/components/FaqList';
 import HeroBannerAd from '@/components/ads/HeroBannerAd';
 
 interface Props {
@@ -208,6 +209,39 @@ export default function VenuePageClient({ slug }: Props) {
           </dl>
         </motion.aside>
       </section>
+
+      {venue.lineup && (
+        <section className="mx-auto mt-20 max-w-6xl px-6 sm:px-10 lg:px-14" aria-labelledby="lineup-heading">
+          <h2 id="lineup-heading" className="font-display text-2xl font-extrabold text-white sm:text-3xl">
+            {lang === 'fi' ? 'Esiintyjät 2027' : 'Line-up 2027'}
+          </h2>
+          <ul className="mt-6 flex flex-wrap gap-3">
+            {venue.lineup.map((name) => (
+              <li
+                key={name}
+                className="rounded-full border px-5 py-2.5 text-base font-medium text-white sm:text-lg"
+                style={{ borderColor: `${themed}0.35)`, background: `${themed}0.08)` }}
+              >
+                {name}
+              </li>
+            ))}
+          </ul>
+          <p className="mt-4 text-sm font-light text-white/65">
+            {lang === 'fi'
+              ? 'Tähän mennessä julkistetut artistit. Lisää nimiä julkistetaan alkuvuodesta 2027.'
+              : 'Artists announced so far. More names will follow in early 2027.'}
+          </p>
+        </section>
+      )}
+
+      {venue.faq && (
+        <section className="mx-auto mt-20 max-w-6xl px-6 sm:px-10 lg:px-14" aria-labelledby="faq-heading">
+          <h2 id="faq-heading" className="font-display text-2xl font-extrabold text-white sm:text-3xl">
+            {lang === 'fi' ? 'Usein kysyttyä' : 'Good to know'}
+          </h2>
+          <FaqList items={venue.faq[lang]} />
+        </section>
+      )}
 
       {/* Internal links to the rest of Lutakko (helps visitors + crawlers) */}
       <RelatedVenues slug={venue.slug} category={venue.category} />
