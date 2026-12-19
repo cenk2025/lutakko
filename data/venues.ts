@@ -1094,7 +1094,7 @@ VENUES.push(
     category: 'business-majoitus',
     themeColor: '#a78bfa',
     themeRgb: [167, 139, 250],
-    image: '/images/featured/business-majoitus/solo-sokos-hotel-2.jpg',
+    image: '/images/featured/business-majoitus/paviljonki.jpg',
     url: 'https://www.paviljonki.fi/',
     email: 'paviljonki@paviljonki.fi',
     phone: '+358 14 339 8100',
