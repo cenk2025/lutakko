@@ -31,5 +31,10 @@ Supabase values: build settings `SUPABASE_HOST` (host only, no `https://`) and
 
 ## App Store
 
-Needs an Apple Developer Program team (set it under Signing & Capabilities), a privacy
-policy URL and screenshots. The app itself collects no data.
+- [MOBIL-UYGULAMA-REHBERI.md](MOBIL-UYGULAMA-REHBERI.md): every step to the App Store, and what is still open (in Turkish)
+- [store/app-store.md](store/app-store.md): texts and answers for App Store Connect
+- `ios/screenshots.sh`: makes the App Store screenshots from the running app
+- `LutakkoUI` scheme: screenshots, accessibility audit, largest text size and landscape
+
+The app collects no data. Turning on a feature above changes the privacy answers and
+https://lutakko.info/tietosuoja/.

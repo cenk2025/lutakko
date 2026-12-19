@@ -62,6 +62,13 @@ extension View {
     }
 }
 
+extension Color {
+    /// On iOS 26+ bar buttons sit on glass over the photo, where the accent is hard to see.
+    static var barButton: Color {
+        if #available(iOS 26, *) { .textPrimary } else { .accentColor }
+    }
+}
+
 struct SectionTitle: View {
     let text: String
     init(_ text: String) { self.text = text }

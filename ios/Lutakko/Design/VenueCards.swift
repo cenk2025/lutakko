@@ -3,6 +3,7 @@ import SwiftUI
 /// Photo on top, text below, on a white layer.
 struct VenueCard: View {
     @Environment(\.lang) private var lang
+    @Environment(\.dynamicTypeSize) private var textSize
     let venue: Venue
     var imageHeight: CGFloat = 200
 
@@ -25,7 +26,7 @@ struct VenueCard: View {
                 Text(lang(venue.subtitle))
                     .font(.subheadline)
                     .foregroundStyle(.textSecondary)
-                    .lineLimit(3)
+                    .lineLimit(textSize.isAccessibilitySize ? nil : 3)
             }
             .multilineTextAlignment(.leading)
             .padding(20)
@@ -40,10 +41,18 @@ struct VenueCard: View {
 
 struct VenueRow: View {
     @Environment(\.lang) private var lang
+    @Environment(\.dynamicTypeSize) private var textSize
     let venue: Venue
 
+    /// The largest text sizes need the full width, so the photo moves above.
+    private var layout: AnyLayout {
+        textSize.isAccessibilitySize
+            ? AnyLayout(VStackLayout(alignment: .leading, spacing: 12))
+            : AnyLayout(HStackLayout(spacing: 16))
+    }
+
     var body: some View {
-        HStack(spacing: 16) {
+        layout {
             Photo(path: venue.image)
                 .frame(width: 84, height: 84)
                 .clipShape(.rect(cornerRadius: 18, style: .continuous))
@@ -56,13 +65,15 @@ struct VenueRow: View {
                     .foregroundStyle(.textSecondary)
             }
             .multilineTextAlignment(.leading)
-            Spacer(minLength: 0)
-            Image(systemName: "chevron.right")
-                .font(.footnote.weight(.semibold))
-                .foregroundStyle(.textSecondary)
-                .accessibilityHidden(true)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            if !textSize.isAccessibilitySize {
+                Image(systemName: "chevron.right")
+                    .font(.footnote.weight(.semibold))
+                    .foregroundStyle(.textSecondary)
+                    .accessibilityHidden(true)
+            }
         }
-        .padding(12)
+        .padding(textSize.isAccessibilitySize ? 20 : 12)
         .card()
         .accessibilityElement(children: .combine)
     }

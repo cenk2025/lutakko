@@ -102,4 +102,18 @@ enum Site {
     static let url = URL(string: "https://lutakko.info/")!
     static let content = URL(string: "https://lutakko.info/app-content.json")!
     static let email = "info@lutakko.info"
+
+    /// Both languages live on one page, English further down at `#en`.
+    static func support(_ lang: Lang) -> URL { page("tuki", lang) }
+    static func privacy(_ lang: Lang) -> URL { page("tietosuoja", lang) }
+
+    private static func page(_ path: String, _ lang: Lang) -> URL {
+        URL(string: "\(path)/" + (lang == .en ? "#en" : ""), relativeTo: url)!.absoluteURL
+    }
+
+    /// "1.0.0 (1)", asked for in support mail.
+    static var appVersion: String {
+        let info = Bundle.main.infoDictionary
+        return "\(info?["CFBundleShortVersionString"] ?? "") (\(info?["CFBundleVersion"] ?? ""))"
+    }
 }

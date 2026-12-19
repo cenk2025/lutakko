@@ -19,5 +19,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: v.kind === 'event' ? 0.9 : 0.8,
   }));
 
-  return [root, ...venues];
+  const info: MetadataRoute.Sitemap = ['tuki', 'tietosuoja'].map((path) => ({
+    url: `${SITE_URL}/${path}/`,
+    lastModified: now,
+    changeFrequency: 'yearly',
+    priority: 0.3,
+  }));
+
+  return [root, ...venues, ...info];
 }
