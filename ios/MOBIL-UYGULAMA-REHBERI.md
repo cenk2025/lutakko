@@ -133,7 +133,7 @@ Yalnızca varsa:
 | VoiceOver ile kullanım | ⏳ | Apple'ın otomatik denetimi yapıldı, sesle gezilmedi |
 | **Logo hakkı** | 🧑 açık | "L" şeklinin kaynağı doğrulanmadı. Ret ya da telif sorunu çıkarabilir |
 | **"Virallinen" ifadesi** | 🧑 açık | Site kendini limanın *resmî* sitesi olarak tanıtıyor. Yetkin yoksa değiştirilmeli. Mağaza metninde bu iddia yok |
-| **Sitedeki uutiskirje formu** | 🧑 açık | "Tilauksesi on rekisteröity" diyor ama adresi kaydetmiyor. Uygulamada yok, sitede düzeltilmeli |
+| Sitedeki uutiskirje formu | ✅ düzeltildi | Adresi artık kaydediyor. Uygulamada yok |
 | **Gerçek iPhone testi** | 🧑 açık | TestFlight ile |
 | **App Store Connect kaydı ve formlar** | 🧑 açık | Cevaplar hazır |
 | **Trader durumu** | 🧑 kontrol et | VoonGo için girildiyse Lutakko'da da geçerli mi bak |

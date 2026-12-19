@@ -49,13 +49,13 @@ export default function PrivacyPage() {
             <li><strong>Tekniset tiedot:</strong> palvelimien lokitiedot, kuten IP-osoite ja selaimen tyyppi.</li>
           </ul>
           <p>
-            Uutiskirje ei ole vielä käytössä, eikä sivuston lomake tallenna siihen kirjoitettua osoitetta. Jos osoitteesi on
-            tallennettu aiemmin, poistamme sen pyynnöstä.
+            Jos tilaat uutiskirjeen, tallennamme sähköpostiosoitteesi, kielesi ja tilausajan. Tiliä ei tarvita.
           </p>
 
           <h2>4. Käyttötarkoitus ja peruste</h2>
           <ul>
             <li><strong>Tili, profiili ja varaukset:</strong> palvelun tarjoaminen sinulle (sopimus).</li>
+            <li><strong>Uutiskirje:</strong> kirjeen lähettäminen sinulle (suostumus). Voit perua suostumuksen milloin vain kirjoittamalla osoitteeseen {mail}.</li>
             <li><strong>Lokitiedot ja bottien torjunta:</strong> sivuston turvallisuus (oikeutettu etu).</li>
           </ul>
           <p>Emme myy tietojasi emmekä käytä niitä mainonnan kohdentamiseen.</p>
@@ -75,7 +75,7 @@ export default function PrivacyPage() {
           <h2>6. Säilytysaika</h2>
           <p>
             Tilin, profiilin ja varausten tiedot säilyvät, kunnes pyydät niiden poistamista. Poistamme ne viimeistään kuukauden
-            kuluessa pyynnöstä. Varmuuskopiot ja lokit poistuvat palveluntarjoajien omien aikataulujen mukaan.
+            kuluessa pyynnöstä. Uutiskirjeen tilaustiedot säilyvät, kunnes perut tilauksen. Varmuuskopiot ja lokit poistuvat palveluntarjoajien omien aikataulujen mukaan.
           </p>
 
           <h2>7. Evästeet ja selaimen tallennustila</h2>
@@ -126,13 +126,14 @@ export default function PrivacyPage() {
             <li><strong>Technical data:</strong> server logs such as IP address and browser type.</li>
           </ul>
           <p>
-            The newsletter is not in use yet, and the form on the website does not store the address you type. If your address
-            was stored earlier, we delete it on request.
+            If you subscribe to the newsletter, we store your email address, language and the time you subscribed. No account is
+            needed.
           </p>
 
           <h2>4. Purpose and legal basis</h2>
           <ul>
             <li><strong>Account, profile and bookings:</strong> providing the service to you (contract).</li>
+            <li><strong>Newsletter:</strong> sending it to you (consent). You can withdraw your consent at any time by writing to {mail}.</li>
             <li><strong>Logs and bot protection:</strong> keeping the website secure (legitimate interest).</li>
           </ul>
           <p>We do not sell your data or use it to target advertising.</p>
@@ -152,7 +153,7 @@ export default function PrivacyPage() {
           <h2>6. Retention</h2>
           <p>
             Account, profile and booking data is kept until you ask us to delete it. We delete it within one month of your
-            request. Backups and logs expire on the providers’ own schedules.
+            request. Newsletter details are kept until you unsubscribe. Backups and logs expire on the providers’ own schedules.
           </p>
 
           <h2>7. Cookies and browser storage</h2>
