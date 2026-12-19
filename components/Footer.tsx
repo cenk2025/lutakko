@@ -2,10 +2,10 @@
 
 import { FormEvent, useState } from 'react';
 import Link from 'next/link';
-import { motion } from 'framer-motion';
 import { useLang } from '@/context/LanguageContext';
 import { CATEGORIES, FOOTER_LINKS, NAV_LINKS, SITE_META } from '@/data/content';
 import BrandLogo from '@/components/BrandLogo';
+import { subscribe } from '@/lib/newsletter';
 
 export default function Footer() {
   const { lang } = useLang();
@@ -13,14 +13,15 @@ export default function Footer() {
   const meta = SITE_META[lang];
 
   const [email, setEmail] = useState('');
-  const [submitted, setSubmitted] = useState(false);
+  const [status, setStatus] = useState<'idle' | 'sending' | 'done' | 'error'>('idle');
 
-  const onSubmit = (e: FormEvent<HTMLFormElement>) => {
+  const onSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    if (!email.includes('@')) return;
-    setSubmitted(true);
-    setEmail('');
-    setTimeout(() => setSubmitted(false), 4000);
+    if (status === 'sending') return;
+    setStatus('sending');
+    const ok = await subscribe(email, lang).catch(() => false);
+    setStatus(ok ? 'done' : 'error');
+    if (ok) setEmail('');
   };
 
   return (
@@ -154,27 +155,45 @@ export default function Footer() {
               <input
                 type="email"
                 required
+                maxLength={254}
+                autoComplete="email"
+                aria-label={lang === 'fi' ? 'Sähköpostiosoite' : 'Email address'}
                 value={email}
-                onChange={(e) => setEmail(e.target.value)}
+                onChange={(e) => {
+                  setEmail(e.target.value);
+                  setStatus('idle');
+                }}
                 placeholder={f.newsletter.placeholder}
-                className="w-full bg-transparent px-3 py-2 text-sm text-white placeholder-white/40 focus:outline-none"
+                className="w-full min-w-0 bg-transparent px-3 py-2 text-sm text-white placeholder-white/40 focus:outline-none"
               />
               <button
                 type="submit"
-                className="rounded-xl bg-white px-4 py-2 text-xs font-semibold uppercase tracking-[0.28em] text-black transition-transform hover:scale-[1.02]"
+                disabled={status === 'sending'}
+                className="min-h-[44px] rounded-xl bg-white disabled:opacity-60 px-4 py-2 text-xs font-semibold uppercase tracking-[0.28em] text-black transition-transform hover:scale-[1.02]"
               >
                 {f.newsletter.button}
               </button>
             </form>
 
-            <motion.p
-              initial={false}
-              animate={{ opacity: submitted ? 1 : 0, y: submitted ? 0 : -4 }}
-              transition={{ duration: 0.4 }}
-              className="mt-3 text-xs text-emerald-300"
-            >
-              {lang === 'fi' ? 'Kiitos! Tilauksesi on rekisteröity.' : 'Thanks! You are on the list.'}
-            </motion.p>
+            <p role="status" className={`mt-3 text-sm ${status === 'error' ? 'text-[#ff5a7f]' : 'text-emerald-300'}`}>
+              {status === 'done' && (lang === 'fi' ? 'Kiitos! Olet nyt postituslistalla.' : 'Thanks! You are on the list.')}
+              {status === 'error' &&
+                (lang === 'fi'
+                  ? 'Tilaus ei onnistunut. Yritä hetken päästä uudelleen.'
+                  : 'That did not work. Please try again in a moment.')}
+            </p>
+            <p className="mt-2 text-sm text-white/65">
+              {lang === 'fi'
+                ? 'Voit perua tilauksen milloin vain: '
+                : 'You can unsubscribe at any time: '}
+              <a className="text-white/85 underline underline-offset-4" href="mailto:info@lutakko.info">
+                info@lutakko.info
+              </a>
+              .{' '}
+              <Link className="text-white/85 underline underline-offset-4" href={lang === 'fi' ? '/tietosuoja/' : '/tietosuoja/#en'}>
+                {lang === 'fi' ? 'Tietosuojaseloste' : 'Privacy policy'}
+              </Link>
+            </p>
 
             <div className="mt-6 flex items-center gap-3">
               <SocialLink href="https://instagram.com" label="Instagram"><InstagramGlyph /></SocialLink>
