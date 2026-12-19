@@ -1,6 +1,6 @@
 import Image from 'next/image';
 
-/** Lutakko.info brand mark (public/logo.png, transparent background). */
+/** Lutakko.info brand mark (public/logo.png, rendered from public/logo.svg). */
 export default function BrandLogo({ size = 40, className = '' }: { size?: number; className?: string }) {
   return (
     <Image
