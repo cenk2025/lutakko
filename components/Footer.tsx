@@ -18,8 +18,9 @@ export default function Footer() {
   const onSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     if (status === 'sending') return;
+    const website = String(new FormData(e.currentTarget).get('website') ?? '');
     setStatus('sending');
-    const ok = await subscribe(email, lang).catch(() => false);
+    const ok = await subscribe(email, lang, website).catch(() => false);
     setStatus(ok ? 'done' : 'error');
     if (ok) setEmail('');
   };
@@ -173,10 +174,11 @@ export default function Footer() {
               >
                 {f.newsletter.button}
               </button>
+              <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" className="absolute -left-[9999px] h-px w-px opacity-0" />
             </form>
 
             <p role="status" className={`mt-3 text-sm ${status === 'error' ? 'text-[#ff5a7f]' : 'text-emerald-300'}`}>
-              {status === 'done' && (lang === 'fi' ? 'Kiitos! Olet nyt postituslistalla.' : 'Thanks! You are on the list.')}
+              {status === 'done' && (lang === 'fi' ? 'Melkein valmista! Vahvista tilaus sähköpostiisi lähetetystä linkistä.' : 'Almost done! Confirm with the link we sent to your email.')}
               {status === 'error' &&
                 (lang === 'fi'
                   ? 'Tilaus ei onnistunut. Yritä hetken päästä uudelleen.'
@@ -184,12 +186,8 @@ export default function Footer() {
             </p>
             <p className="mt-2 text-sm text-white/65">
               {lang === 'fi'
-                ? 'Voit perua tilauksen milloin vain: '
-                : 'You can unsubscribe at any time: '}
-              <a className="text-white/85 underline underline-offset-4" href="mailto:info@lutakko.info">
-                info@lutakko.info
-              </a>
-              .{' '}
+                ? 'Voit perua tilauksen milloin vain jokaisen kirjeen linkistä.'
+                : 'You can unsubscribe at any time from the link in every issue.'}{' '}
               <Link className="text-white/85 underline underline-offset-4" href={lang === 'fi' ? '/tietosuoja/' : '/tietosuoja/#en'}>
                 {lang === 'fi' ? 'Tietosuojaseloste' : 'Privacy policy'}
               </Link>

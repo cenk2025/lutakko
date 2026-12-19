@@ -49,13 +49,13 @@ export default function PrivacyPage() {
             <li><strong>Tekniset tiedot:</strong> palvelimien lokitiedot, kuten IP-osoite ja selaimen tyyppi.</li>
           </ul>
           <p>
-            Jos tilaat uutiskirjeen, tallennamme sähköpostiosoitteesi, kielesi ja tilausajan. Tiliä ei tarvita.
+            Jos tilaat uutiskirjeen, lähetämme sinulle vahvistuslinkin valitsemallasi kielellä. Lisäämme osoitteesi postituslistalle vasta, kun avaat linkin. Tallennamme silloin sähköpostiosoitteesi ja tilausajan. Tiliä ei tarvita.
           </p>
 
           <h2>4. Käyttötarkoitus ja peruste</h2>
           <ul>
             <li><strong>Tili, profiili ja varaukset:</strong> palvelun tarjoaminen sinulle (sopimus).</li>
-            <li><strong>Uutiskirje:</strong> kirjeen lähettäminen sinulle (suostumus). Voit perua suostumuksen milloin vain kirjoittamalla osoitteeseen {mail}.</li>
+            <li><strong>Uutiskirje:</strong> kirjeen lähettäminen sinulle (suostumus). Voit perua suostumuksen milloin vain jokaisen kirjeen linkistä tai kirjoittamalla osoitteeseen {mail}.</li>
             <li><strong>Lokitiedot ja bottien torjunta:</strong> sivuston turvallisuus (oikeutettu etu).</li>
           </ul>
           <p>Emme myy tietojasi emmekä käytä niitä mainonnan kohdentamiseen.</p>
@@ -65,7 +65,8 @@ export default function PrivacyPage() {
             <li><strong>Supabase:</strong> tietokanta ja kirjautuminen. Tietokanta on EU:ssa (Pariisi).</li>
             <li><strong>Vercel:</strong> sivuston ylläpito ja jakelu.</li>
             <li><strong>Cloudflare Turnstile:</strong> bottien tunnistus kirjautumisikkunassa.</li>
-            <li><strong>Zoner:</strong> sähköpostien lähetys.</li>
+            <li><strong>Resend (Yhdysvallat):</strong> uutiskirjeen vahvistusviestit, postituslista ja lähetys. Tilaus kulkee voon.fi-palvelimemme kautta.</li>
+            <li><strong>Zoner:</strong> muiden sähköpostien lähetys.</li>
           </ul>
           <p>
             Osa palveluntarjoajista on yhdysvaltalaisia. Jos tietoja siirtyy EU- ja ETA-alueen ulkopuolelle, siirto perustuu
@@ -126,14 +127,15 @@ export default function PrivacyPage() {
             <li><strong>Technical data:</strong> server logs such as IP address and browser type.</li>
           </ul>
           <p>
-            If you subscribe to the newsletter, we store your email address, language and the time you subscribed. No account is
+            If you subscribe to the newsletter, we email you a confirmation link in the language you chose. We add your address to the
+            mailing list only after you open the link, and then store your email address and the time you subscribed. No account is
             needed.
           </p>
 
           <h2>4. Purpose and legal basis</h2>
           <ul>
             <li><strong>Account, profile and bookings:</strong> providing the service to you (contract).</li>
-            <li><strong>Newsletter:</strong> sending it to you (consent). You can withdraw your consent at any time by writing to {mail}.</li>
+            <li><strong>Newsletter:</strong> sending it to you (consent). You can withdraw your consent at any time from the link in every issue or by writing to {mail}.</li>
             <li><strong>Logs and bot protection:</strong> keeping the website secure (legitimate interest).</li>
           </ul>
           <p>We do not sell your data or use it to target advertising.</p>
@@ -143,7 +145,8 @@ export default function PrivacyPage() {
             <li><strong>Supabase:</strong> database and sign-in. The database is in the EU (Paris).</li>
             <li><strong>Vercel:</strong> website hosting and delivery.</li>
             <li><strong>Cloudflare Turnstile:</strong> bot detection in the sign-in window.</li>
-            <li><strong>Zoner:</strong> sending email.</li>
+            <li><strong>Resend (United States):</strong> newsletter confirmation emails, mailing list and sending. Sign-ups pass through our voon.fi server.</li>
+            <li><strong>Zoner:</strong> sending other email.</li>
           </ul>
           <p>
             Some of these providers are based in the United States. If data is transferred outside the EU and EEA, the transfer
