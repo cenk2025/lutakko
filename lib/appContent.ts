@@ -27,7 +27,6 @@ const HIDDEN = new Set(['saunalautta']);
 const FALLBACK_IMAGE: Record<string, string> = {
   suomipop: 'festivals-culture/gallery-1',
   olutsatama: 'festivals-culture/hero',
-  'kansainvaliset-suurmarkkinat': 'business-majoitus/innova-2',
   'finlandia-marathon': 'food-sauna/gallery-3',
   'musta-magia': 'marina-recreation/hero',
   morton: 'marina-recreation/gallery-3',

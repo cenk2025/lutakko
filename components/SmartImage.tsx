@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 
 interface Props {
   src: string;
@@ -34,6 +34,12 @@ export default function SmartImage({
 }: Props) {
   const [loaded, setLoaded] = useState(false);
   const [errored, setErrored] = useState(false);
+  const img = useRef<HTMLImageElement>(null);
+
+  // A photo that arrives before React hydrates never fires onLoad here.
+  useEffect(() => {
+    if (img.current?.complete && img.current.naturalWidth > 0) setLoaded(true);
+  }, [src]);
 
   const fallback = `linear-gradient(135deg, rgba(${fallbackRgb.join(',')},0.35), rgba(${fallbackRgb.join(',')},0.05)), radial-gradient(circle at 30% 30%, rgba(255,255,255,0.12), transparent 60%)`;
 
@@ -49,6 +55,7 @@ export default function SmartImage({
       {!errored && (
         // eslint-disable-next-line @next/next/no-img-element
         <img
+          ref={img}
           src={src}
           alt={alt}
           loading={loading}

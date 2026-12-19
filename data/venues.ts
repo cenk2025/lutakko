@@ -797,7 +797,7 @@ VENUES.push(
     category: 'festivals-culture',
     themeColor: '#fbbf24',
     themeRgb: [251, 191, 36],
-    image: null,
+    image: '/images/featured/festivals-culture/suurmarkkinat.jpg',
     url: 'https://www.eurooppamarkkinat.fi/jyvaskyla/',
     email: 'tmk@markkina.net',
     phone: '+358 20 749 8700',
