@@ -243,7 +243,7 @@ export const EVENT_DATES: Record<string, EventMeta> = {
   },
   'secto-rally': {
     startISO: '2027-07-29', endISO: '2027-08-01',
-    organizer: { name: 'Secto Rally Finland', url: 'https://sectorallyfinland.fi/' },
+    organizer: { name: 'AKK Sports Oy', url: 'https://sectorallyfinland.fi/' },
     performer: { type: 'Organization', name: 'FIA World Rally Championship' },
   },
   'finlandia-marathon': {

@@ -200,23 +200,56 @@ export const VENUES: VenueEntry[] = [
     url: 'https://sectorallyfinland.fi/',
     email: null,
     phone: null,
-    address: 'Servicepark · Paviljonki, Lutakonaukio 1, Jyväskylä',
+    address: 'Lutakonaukio 12, 40100 Jyväskylä',
     facts: [
       { fi: { label: 'Päivämäärät', value: '29.7.–1.8.2027' }, en: { label: 'Dates', value: '29 Jul – 1 Aug 2027' } },
-      { fi: { label: 'Servicepark', value: 'Paviljonki, Lutakonaukio' }, en: { label: 'Service Park', value: 'Paviljonki, Lutakonaukio' } },
+      { fi: { label: 'Kilpailukeskus ja huoltoparkki', value: 'Paviljonki, Jyväskylä' }, en: { label: 'Rally HQ and service park', value: 'Paviljonki, Jyväskylä' } },
+      { fi: { label: 'Liput', value: 'sectorallyfinland.coregoshop.com' }, en: { label: 'Tickets', value: 'sectorallyfinland.coregoshop.com' } },
       { fi: { label: 'Sarja', value: 'WRC — FIA World Rally Championship' }, en: { label: 'Series', value: 'WRC — FIA World Rally Championship' } },
     ],
+    seo: {
+      title: 'Secto Rally Finland 2027 Jyväskylä: päivät, liput, majoitus',
+      description:
+        'Suomen MM-ralli Secto Rally Finland ajetaan Jyväskylässä 29.7.–1.8.2027. Katso rallipassien hinnat, huoltoparkki, reitin julkistus ja majoitus.',
+    },
+    stay: true,
+    // Source: sectorallyfinland.fi (/liputukk, news 8 Oct 2026), checked 19 Dec 2026.
+    // Update after the route reveal in February 2027.
+    faq: {
+      fi: [
+        { q: 'Milloin Secto Rally Finland 2027 ajetaan?', a: 'Suomen MM-ralli ajetaan Jyväskylässä ja sen lähialueilla 29.7.–1.8.2027. Se on rallin MM-sarjan kauden kymmenes osakilpailu.' },
+        { q: 'Missä rallin huoltoparkki ja kilpailukeskus ovat?', a: 'Kilpailukeskus ja huoltoparkki ovat Jyväskylän Paviljongilla Lutakossa, lyhyen kävelymatkan päässä satamasta ja keskustasta. Virallinen lippupiste on osoitteessa Piippukatu 2.' },
+        { q: 'Paljonko liput Secto Rally Finlandiin maksavat?', a: 'Vuoden 2027 rallipassi maksoi joulukuussa 2026 ennakkohintaan 110 euroa, Bikers’ Pass 120 euroa ja 12–17-vuotiaiden Rookie Pass 75 euroa. Ennakkohinnat ovat voimassa helmikuun reitinjulkistukseen asti. Passit myy virallinen lippukauppa, Lutakko.info ei myy lippuja.' },
+        { q: 'Milloin erikoiskokeiden liput tulevat myyntiin?', a: 'Yksittäisten erikoiskokeiden liput tulevat myyntiin helmikuussa 2027 reitinjulkistuksen jälkeen. Sähköiset liput tulevat myyntiin viralliseen sovellukseen kevään 2027 aikana.' },
+        { q: 'Pääsevätkö lapset ralliin ilmaiseksi?', a: 'Alle 12-vuotiaat pääsevät vanhempien seurassa maksutta kaikille erikoiskokeille sekä Paviljongin kilpailukeskuksen ja huoltoparkin tapahtumiin.' },
+        { q: 'Miten erikoiskokeille pääsee Jyväskylästä?', a: 'Järjestäjä tarjoaa päivittäisiä maksullisia yleisökuljetuksia suosituimmille erikoiskokeille. Kohteet, lähtöpaikat ja aikataulut julkaistaan helmikuussa 2027 reitinjulkistuksen yhteydessä.' },
+        { q: 'Missä rallin aikana voi yöpyä?', a: 'Huoltoparkkia lähin hotelli on Solo Sokos Hotel Paviljonki. Keskustassa ovat muun muassa Original Sokos Hotel Alexandra, Scandic Jyväskylä City, Scandic Jyväskylä Station, Hotel Verso, Hotelli Yöpuu ja GreenStar. Järjestäjän kumppani Elämysmatkat myy myös matkapaketteja, joihin kuuluu majoitus.' },
+        { q: 'Paljonko majoitus Jyväskylässä maksaa heinäkuussa?', a: 'Heinäkuussa 2026 hotellihuone maksoi Jyväskylässä keskimäärin noin 139 euroa yöltä (Tilastokeskus) ja Airbnb-kohde noin 142 euroa yöltä (AirROI). Ralliviikonloppuna hinnat voivat olla selvästi korkeampia.' },
+        { q: 'Missä huoltoparkin lähellä voi syödä?', a: 'Lutakossa ovat muun muassa Saunaravintola Sataman Viilu, Konttiravintola Morton ja Trattoria Aukio. Tarkista aukioloajat ravintolasta.' },
+      ],
+      en: [
+        { q: 'When is Secto Rally Finland 2027?', a: 'Finland’s round of the World Rally Championship runs 29 July – 1 August 2027 in and around Jyväskylä. It is the tenth round of the season.' },
+        { q: 'Where are the service park and rally HQ?', a: 'The rally HQ and service park are at Jyväskylä Paviljonki in Lutakko, a short walk from the harbour and the city centre. The official ticket office is at Piippukatu 2.' },
+        { q: 'How much are tickets for Secto Rally Finland?', a: 'In December 2026 the early-bird price of a 2027 Rally Pass was €110, the Bikers’ Pass €120 and the Rookie Pass for ages 12–17 €75. Early-bird prices run until the route reveal in February. Passes are sold by the official ticket shop; Lutakko.info does not sell tickets.' },
+        { q: 'When do special stage tickets go on sale?', a: 'Tickets for individual stages go on sale in February 2027 after the route reveal. Digital tickets will be available in the official app during spring 2027.' },
+        { q: 'Do children get in free?', a: 'Under-12s accompanied by their parents get free entry to all special stages and to the rally HQ and service park events at Paviljonki.' },
+        { q: 'How do I get to the stages from Jyväskylä?', a: 'The organiser runs daily paid spectator buses to the most popular stages. Destinations, departure points and timetables will be published with the route reveal in February 2027.' },
+        { q: 'Where can I stay during the rally?', a: 'The hotel nearest the service park is Solo Sokos Hotel Paviljonki. City-centre options include Original Sokos Hotel Alexandra, Scandic Jyväskylä City, Scandic Jyväskylä Station, Hotel Verso, Hotelli Yöpuu and GreenStar. The organiser’s partner Elämysmatkat also sells packages that include accommodation.' },
+        { q: 'How much does accommodation in Jyväskylä cost in July?', a: 'In July 2026 a hotel room in Jyväskylä cost about €139 per night on average (Statistics Finland) and an Airbnb about €142 per night (AirROI). Prices can be clearly higher on the rally weekend.' },
+        { q: 'Where can I eat near the service park?', a: 'Lutakko has the sauna restaurant Sataman Viilu, container restaurant Morton and Trattoria Aukio. Check opening hours with the restaurant.' },
+      ],
+    },
     fi: {
       hero: {
-        eyebrow: 'Tapahtuma · Elo',
+        eyebrow: 'Tapahtuma · Heinä–elokuu',
         title: 'Secto Rally Finland 2027',
-        subtitle: 'Maailmanmestaruus-rallin yksi legendaarisin osakilpailu — Servicepark muutaman askeleen päässä satamasta.',
+        subtitle: 'Suomen MM-ralli on yksi WRC-sarjan legendaarisimmista osakilpailuista — huoltoparkki on muutaman askeleen päässä satamasta.',
       },
       about:
-        'Secto Rally Finland on Suomen suurin yleisötapahtuma ja yksi WRC-sarjan klassisimmista osakilpailuista. Vuonna 2027 ralli järjestetään 29.7.–1.8., ja Servicepark sijoittuu jälleen Paviljongille, kävelymatkan päähän Lutakon satamasta.',
+        'Secto Rally Finland eli Suomen MM-ralli on Suomen suurin yleisötapahtuma ja yksi WRC-sarjan klassisimmista osakilpailuista. Vuonna 2027 ralli järjestetään 29.7.–1.8., ja kilpailukeskus ja huoltoparkki ovat jälleen Paviljongilla, kävelymatkan päähän Lutakon satamasta.',
       highlights: [
         '29.7.–1.8.2027 Jyväskylässä',
-        'Servicepark Paviljongin pihalla — WRC-tallit lähellä',
+        'Kilpailukeskus ja huoltoparkki Paviljongilla, kävelymatkan päässä satamasta',
         'WRC-sarjan klassikko — kymmeniä tuhansia kansainvälisiä kävijöitä',
         'Lutakon ravintolat, sauna ja sataman terassit ovat ralliyleisön ydinkortteli',
         'Lipunmyynti ja ohjelma: sectorallyfinland.fi',
@@ -226,7 +259,7 @@ export const VENUES: VenueEntry[] = [
     },
     en: {
       hero: {
-        eyebrow: 'Event · Aug',
+        eyebrow: 'Event · Jul–Aug',
         title: 'Secto Rally Finland 2027',
         subtitle: 'One of the most legendary rounds of the World Rally Championship — Service Park steps from the harbour.',
       },

@@ -35,7 +35,7 @@ export const HOTELS: { name: string; address: string; note: Text; url: string }[
   {
     name: 'Solo Sokos Hotel Paviljonki',
     address: 'Lutakonaukio 10',
-    note: { fi: 'Lutakossa, festivaalialueen vieressä', en: 'In Lutakko, next to the festival area' },
+    note: { fi: 'Lutakossa, Paviljongin vieressä', en: 'In Lutakko, next to Paviljonki' },
     url: 'https://www.sokoshotels.fi/hotellit/jyvaskyla/solo-sokos-hotel-paviljonki',
   },
   {

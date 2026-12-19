@@ -30,8 +30,8 @@ export default function StaySection({ lang }: { lang: Lang }) {
       </dl>
       <p className="mt-4 max-w-3xl text-sm font-light leading-relaxed text-white/75 sm:text-base">
         {fi
-          ? 'Luvut ovat koko kuukauden keskiarvoja. Festivaaliviikonloppuna hinnat voivat olla selvästi korkeampia, joten varaa ajoissa ja tarkista ajantasainen hinta majoituspaikasta.'
-          : 'These are averages for the whole month. Prices can be clearly higher on the festival weekend, so book early and check the current price with the provider.'}
+          ? 'Luvut ovat koko kuukauden keskiarvoja. Tapahtumaviikonloppuna hinnat voivat olla selvästi korkeampia, joten varaa ajoissa ja tarkista ajantasainen hinta majoituspaikasta.'
+          : 'These are averages for the whole month. Prices can be clearly higher on an event weekend, so book early and check the current price with the provider.'}
       </p>
 
       <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
