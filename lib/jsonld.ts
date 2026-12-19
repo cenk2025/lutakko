@@ -8,7 +8,7 @@
  */
 
 import type { VenueEntry } from '@/data/venues';
-import { FAQ } from '@/data/faq';
+import type { FaqItem } from '@/data/faq';
 
 export const SITE_URL = 'https://lutakko.info';
 
@@ -72,13 +72,13 @@ export function lutakkoPlaceLd() {
 
 /* --------------------------------- FAQ --------------------------------- */
 
-export function faqLd(lang: 'fi' | 'en' = 'fi') {
+export function faqLd(items: FaqItem[], path = '/', lang: 'fi' | 'en' = 'fi') {
   return {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    '@id': `${SITE_URL}/#faq`,
+    '@id': `${SITE_URL}${path}#faq`,
     inLanguage: lang,
-    mainEntity: FAQ[lang].map((item) => ({
+    mainEntity: items.map((item) => ({
       '@type': 'Question',
       name: item.q,
       acceptedAnswer: { '@type': 'Answer', text: item.a },
@@ -219,7 +219,9 @@ export function eventLd(venue: VenueEntry, lang: 'fi' | 'en', meta: EventMeta = 
       priceCurrency: 'EUR',
       availability: 'https://schema.org/InStock',
     },
-    performer: meta.performer
+    performer: venue.lineup
+      ? venue.lineup.map((name) => ({ '@type': 'MusicGroup', name }))
+      : meta.performer
       ? { '@type': meta.performer.type, name: meta.performer.name }
       : { '@type': 'PerformingGroup', name: t.hero.title },
     organizer: meta.organizer
@@ -237,12 +239,11 @@ export const EVENT_DATES: Record<string, EventMeta> = {
   olutsatama:          { }, // 2027 dates not announced yet
   suomipop: {
     startISO: '2027-07-15', endISO: '2027-07-17',
-    organizer: { name: 'SuomiPop Festivaali', url: 'https://suomipopfestivaali.fi/jyvaskyla/' },
-    performer: { type: 'PerformingGroup', name: 'SuomiPop Festivaali 2027 -artistit' },
+    organizer: { name: 'Nelonen Media Live', url: 'https://suomipopfestivaali.fi/jyvaskyla/' },
   },
   'secto-rally': {
     startISO: '2027-07-29', endISO: '2027-08-01',
-    organizer: { name: 'Secto Rally Finland', url: 'https://sectorallyfinland.fi/' },
+    organizer: { name: 'AKK Sports Oy', url: 'https://sectorallyfinland.fi/' },
     performer: { type: 'Organization', name: 'FIA World Rally Championship' },
   },
   'finlandia-marathon': {

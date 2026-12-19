@@ -1,4 +1,5 @@
 import type { Lang } from './content';
+import type { FaqItem } from './faq';
 
 export type VenueKind = 'venue' | 'event';
 
@@ -28,6 +29,13 @@ export interface VenueEntry {
   phone: string | null;
   address: string | null;
   facts: VenueFact[];
+  /** Search-result title/description (Finnish). Falls back to the hero copy. */
+  seo?: { title: string; description: string };
+  /** Announced artists. Shown on the page and emitted as Event performers. */
+  lineup?: string[];
+  /** Show the accommodation section (data/accommodation.ts). */
+  stay?: boolean;
+  faq?: Record<Lang, FaqItem[]>;
   fi: VenueCopy;
   en: VenueCopy;
 }
@@ -101,26 +109,63 @@ export const VENUES: VenueEntry[] = [
     url: 'https://suomipopfestivaali.fi/jyvaskyla/',
     email: null,
     phone: null,
-    address: 'Lutakko, Jyväskylä',
+    address: 'Lutakonaukio 1, 40100 Jyväskylä',
     facts: [
       { fi: { label: 'Päivämäärät', value: '15.–17.7.2027' }, en: { label: 'Dates', value: '15–17 Jul 2027' } },
       { fi: { label: 'Liput', value: 'suomipopfestivaali.fi/jyvaskyla/liput' }, en: { label: 'Tickets', value: 'suomipopfestivaali.fi/jyvaskyla/liput' } },
-      { fi: { label: 'Sijainti', value: 'Lutakon rantakortteli' }, en: { label: 'Location', value: 'Lutakko waterfront block' } },
+      { fi: { label: 'Sijainti', value: 'Lutakonaukio, Jyväskylä' }, en: { label: 'Location', value: 'Lutakonaukio square, Jyväskylä' } },
+      { fi: { label: 'Ikäraja', value: 'K-18' }, en: { label: 'Age limit', value: '18+' } },
     ],
+    seo: {
+      title: 'Suomipop Festivaali Jyväskylä 2027: esiintyjät ja liput',
+      description:
+        'Suomipop Festivaali 15.–17.7.2027 Lutakonaukiolla Jyväskylässä. Katso esiintyjät (mm. Zen Café, Tehosekoitin, Erika Vikman), liput, pysäköinti ja majoitus.',
+    },
+    // Source: suomipopfestivaali.fi/jyvaskyla/ohjelma (checked 19 Dec 2026).
+    lineup: [
+      'Zen Café', 'Tehosekoitin', 'Ahti', 'Arttu Wiskari', 'Elastinen',
+      'Erika Vikman', 'Minttu', 'Nelli Matula', 'Uniklubi', 'Vesterinen Yhtyeineen',
+    ],
+    stay: true,
+    // Source: suomipopfestivaali.fi/jyvaskyla/info (checked 19 Dec 2026).
+    faq: {
+      fi: [
+        { q: 'Milloin ja missä Suomipop Festivaali Jyväskylä 2027 järjestetään?', a: 'Suomipop Festivaali järjestetään 15.–17.7.2027 Lutakonaukiolla Jyväskylässä. Lähin osoite on Lutakonaukio 1, 40100 Jyväskylä, noin 600 metriä keskustasta.' },
+        { q: 'Ketkä esiintyvät Suomipopissa 2027?', a: 'Tähän mennessä on julkistettu Zen Café, Tehosekoitin, Ahti, Arttu Wiskari, Elastinen, Erika Vikman, Minttu, Nelli Matula, Uniklubi ja Vesterinen Yhtyeineen. Lisää artisteja julkistetaan alkuvuodesta 2027.' },
+        { q: 'Mistä Suomipopin liput ostetaan?', a: 'Viralliset lipunmyyjät ovat Tiketti ja Lippu.fi. Myynnissä on 1, 2 ja 3 päivän lippuja, ja VIP-liput tulevat myyntiin myöhemmin. Lutakko.info ei myy lippuja.' },
+        { q: 'Mikä on Suomipopin ikäraja?', a: 'Tapahtuman ikäraja on 18 vuotta. Alle 18-vuotiaat eivät pääse alueelle edes huoltajan kanssa, joten ota mukaan voimassa oleva henkilöllisyystodistus.' },
+        { q: 'Missä Suomipopin aikana voi pysäköidä?', a: 'Festivaalilla ei ole omaa pysäköintialuetta. Lähimmät parkkihallit ovat P-Paviljonki 1 ja P-Paviljonki 2. Uno Savolankadun kadunvarsipaikat sekä Fortunakujan ja Satamapuiston P-alueet eivät ole käytössä tapahtuman aikana.' },
+        { q: 'Miten festivaalille pääsee junalla tai bussilla?', a: 'Lutakonaukio on Jyväskylän matkakeskuksen tuntumassa, ja perille pääsee kävellen Paviljonki-opasteita seuraamalla. Lähimmät paikallisbussit pysähtyvät Schaumannin puistotiellä noin 200 metrin päässä sekä Satamakadulla.' },
+        { q: 'Missä Suomipopin aikana voi yöpyä?', a: 'Lähin hotelli on Solo Sokos Hotel Paviljonki Lutakonaukiolla. Keskustassa ovat muun muassa Original Sokos Hotel Alexandra, Scandic Jyväskylä City, Scandic Jyväskylä Station, Hotel Verso, Hotelli Yöpuu ja GreenStar. Asuntoja ja huoneita löytyy myös Airbnb:stä.' },
+        { q: 'Paljonko majoitus Jyväskylässä maksaa heinäkuussa?', a: 'Heinäkuussa 2026 hotellihuone maksoi Jyväskylässä keskimäärin noin 139 euroa yöltä (Tilastokeskus) ja Airbnb-kohde noin 142 euroa yöltä (AirROI). Festivaaliviikonloppuna hinnat voivat olla selvästi korkeampia.' },
+        { q: 'Missä festivaalin lähellä voi syödä?', a: 'Lutakossa ovat muun muassa Saunaravintola Sataman Viilu, Konttiravintola Morton ja Trattoria Aukio. Tarkista aukioloajat ravintolasta.' },
+      ],
+      en: [
+        { q: 'When and where is Suomipop Festival Jyväskylä 2027?', a: 'Suomipop Festival takes place 15–17 July 2027 on Lutakonaukio square in Jyväskylä. The nearest address is Lutakonaukio 1, 40100 Jyväskylä, about 600 metres from the city centre.' },
+        { q: 'Who is playing at Suomipop 2027?', a: 'Announced so far: Zen Café, Tehosekoitin, Ahti, Arttu Wiskari, Elastinen, Erika Vikman, Minttu, Nelli Matula, Uniklubi and Vesterinen Yhtyeineen. More artists will be announced in early 2027.' },
+        { q: 'Where can I buy Suomipop tickets?', a: 'The official sellers are Tiketti and Lippu.fi. 1, 2 and 3-day tickets are on sale, and VIP tickets will follow later. Lutakko.info does not sell tickets.' },
+        { q: 'What is the age limit?', a: 'The age limit is 18. Under-18s are not admitted even with a guardian, so bring a valid photo ID.' },
+        { q: 'Where can I park during Suomipop?', a: 'The festival has no parking area of its own. The nearest car parks are P-Paviljonki 1 and P-Paviljonki 2. Street parking on Uno Savolankatu and the Fortunakuja and Satamapuisto parking areas are closed during the event.' },
+        { q: 'How do I get there by train or bus?', a: 'Lutakonaukio is right by the Jyväskylä travel centre; walk and follow the Paviljonki signs. The nearest local buses stop on Schaumannin puistotie, about 200 metres away, and on Satamakatu.' },
+        { q: 'Where can I stay during Suomipop?', a: 'The nearest hotel is Solo Sokos Hotel Paviljonki on Lutakonaukio. City-centre options include Original Sokos Hotel Alexandra, Scandic Jyväskylä City, Scandic Jyväskylä Station, Hotel Verso, Hotelli Yöpuu and GreenStar. Homes and rooms are also available on Airbnb.' },
+        { q: 'How much does accommodation in Jyväskylä cost in July?', a: 'In July 2026 a hotel room in Jyväskylä cost about €139 per night on average (Statistics Finland) and an Airbnb about €142 per night (AirROI). Prices can be clearly higher on the festival weekend.' },
+        { q: 'Where can I eat nearby?', a: 'Lutakko has the sauna restaurant Sataman Viilu, container restaurant Morton and Trattoria Aukio. Check opening hours with the restaurant.' },
+      ],
+    },
     fi: {
       hero: {
         eyebrow: 'Tapahtuma · Heinäkuu',
-        title: 'SuomiPop Festival 2027',
+        title: 'Suomipop Festivaali Jyväskylä 2027',
         subtitle: 'Kolme päivää, kymmeniä artisteja, yksi rantanäkymä — Lutakko muuttuu Suomen suurimmaksi kesäsaliksi.',
       },
       about:
-        'SuomiPop Festival on yksi Suomen suurimmista kotimaisen popin festivaaleista. Heinäkuun puolivälin viikonloppu kokoaa Lutakon rantaan kymmenet artistit ja kymmenettuhannet kävijät — kaupungin keskusta kuuluu festivaalille kolmen päivän ajan.',
+        'Suomipop Festivaali on yksi Suomen suurimmista kotimaisen popin festivaaleista. Heinäkuun puolivälin viikonloppu kokoaa Lutakon rantaan kymmenet artistit ja kymmenettuhannet kävijät — kaupungin keskusta kuuluu festivaalille kolmen päivän ajan.',
       highlights: [
         '15.–17.7.2027 Jyväskylässä',
         'Liput: suomipopfestivaali.fi/jyvaskyla/liput',
         'Päälava rannalla — Pohjoismaiden komein järvinäkymä esiintyjien takana',
         'Aukion ympärillä street food + pop-up-baareja',
-        'Hotellit Lutakon kortteleissa: Solo Sokos Paviljonki, Original Sokos Alexandra',
+        'Hotellit: Solo Sokos Hotel Paviljonki Lutakossa, Original Sokos Hotel Alexandra keskustassa',
       ],
       pitch:
         'SuomiPop on Jyväskylän kesän näkyvin tapahtuma. Brändinäkyvyys festivaalisivulla — bännerit, mainospaikat, ja tapahtumakohtaiset paketit.',
@@ -128,7 +173,7 @@ export const VENUES: VenueEntry[] = [
     en: {
       hero: {
         eyebrow: 'Event · July',
-        title: 'SuomiPop Festival 2027',
+        title: 'Suomipop Festival Jyväskylä 2027',
         subtitle: 'Three days, dozens of artists, one lakefront view — Lutakko becomes Finland’s biggest open-air living room.',
       },
       about:
@@ -138,7 +183,7 @@ export const VENUES: VenueEntry[] = [
         'Tickets: suomipopfestivaali.fi/jyvaskyla/liput',
         'Lakefront mainstage with the Nordics’ most cinematic backdrop',
         'Street food + pop-up bars around the square',
-        'Hotels in the Lutakko block: Solo Sokos Paviljonki, Original Sokos Alexandra',
+        'Hotels: Solo Sokos Hotel Paviljonki in Lutakko, Original Sokos Hotel Alexandra in the city centre',
       ],
       pitch:
         'SuomiPop is the most visible event of Jyväskylä’s summer. On-page brand visibility — banners, ad slots, event-specific sponsor packages.',
@@ -155,23 +200,56 @@ export const VENUES: VenueEntry[] = [
     url: 'https://sectorallyfinland.fi/',
     email: null,
     phone: null,
-    address: 'Servicepark · Paviljonki, Lutakonaukio 1, Jyväskylä',
+    address: 'Lutakonaukio 12, 40100 Jyväskylä',
     facts: [
       { fi: { label: 'Päivämäärät', value: '29.7.–1.8.2027' }, en: { label: 'Dates', value: '29 Jul – 1 Aug 2027' } },
-      { fi: { label: 'Servicepark', value: 'Paviljonki, Lutakonaukio' }, en: { label: 'Service Park', value: 'Paviljonki, Lutakonaukio' } },
+      { fi: { label: 'Kilpailukeskus ja huoltoparkki', value: 'Paviljonki, Jyväskylä' }, en: { label: 'Rally HQ and service park', value: 'Paviljonki, Jyväskylä' } },
+      { fi: { label: 'Liput', value: 'sectorallyfinland.coregoshop.com' }, en: { label: 'Tickets', value: 'sectorallyfinland.coregoshop.com' } },
       { fi: { label: 'Sarja', value: 'WRC — FIA World Rally Championship' }, en: { label: 'Series', value: 'WRC — FIA World Rally Championship' } },
     ],
+    seo: {
+      title: 'Secto Rally Finland 2027 Jyväskylä: päivät, liput, majoitus',
+      description:
+        'Suomen MM-ralli Secto Rally Finland ajetaan Jyväskylässä 29.7.–1.8.2027. Katso rallipassien hinnat, huoltoparkki, reitin julkistus ja majoitus.',
+    },
+    stay: true,
+    // Source: sectorallyfinland.fi (/liputukk, news 8 Oct 2026), checked 19 Dec 2026.
+    // Update after the route reveal in February 2027.
+    faq: {
+      fi: [
+        { q: 'Milloin Secto Rally Finland 2027 ajetaan?', a: 'Suomen MM-ralli ajetaan Jyväskylässä ja sen lähialueilla 29.7.–1.8.2027. Se on rallin MM-sarjan kauden kymmenes osakilpailu.' },
+        { q: 'Missä rallin huoltoparkki ja kilpailukeskus ovat?', a: 'Kilpailukeskus ja huoltoparkki ovat Jyväskylän Paviljongilla Lutakossa, lyhyen kävelymatkan päässä satamasta ja keskustasta. Virallinen lippupiste on osoitteessa Piippukatu 2.' },
+        { q: 'Paljonko liput Secto Rally Finlandiin maksavat?', a: 'Vuoden 2027 rallipassi maksoi joulukuussa 2026 ennakkohintaan 110 euroa, Bikers’ Pass 120 euroa ja 12–17-vuotiaiden Rookie Pass 75 euroa. Ennakkohinnat ovat voimassa helmikuun reitinjulkistukseen asti. Passit myy virallinen lippukauppa, Lutakko.info ei myy lippuja.' },
+        { q: 'Milloin erikoiskokeiden liput tulevat myyntiin?', a: 'Yksittäisten erikoiskokeiden liput tulevat myyntiin helmikuussa 2027 reitinjulkistuksen jälkeen. Sähköiset liput tulevat myyntiin viralliseen sovellukseen kevään 2027 aikana.' },
+        { q: 'Pääsevätkö lapset ralliin ilmaiseksi?', a: 'Alle 12-vuotiaat pääsevät vanhempien seurassa maksutta kaikille erikoiskokeille sekä Paviljongin kilpailukeskuksen ja huoltoparkin tapahtumiin.' },
+        { q: 'Miten erikoiskokeille pääsee Jyväskylästä?', a: 'Järjestäjä tarjoaa päivittäisiä maksullisia yleisökuljetuksia suosituimmille erikoiskokeille. Kohteet, lähtöpaikat ja aikataulut julkaistaan helmikuussa 2027 reitinjulkistuksen yhteydessä.' },
+        { q: 'Missä rallin aikana voi yöpyä?', a: 'Huoltoparkkia lähin hotelli on Solo Sokos Hotel Paviljonki. Keskustassa ovat muun muassa Original Sokos Hotel Alexandra, Scandic Jyväskylä City, Scandic Jyväskylä Station, Hotel Verso, Hotelli Yöpuu ja GreenStar. Järjestäjän kumppani Elämysmatkat myy myös matkapaketteja, joihin kuuluu majoitus.' },
+        { q: 'Paljonko majoitus Jyväskylässä maksaa heinäkuussa?', a: 'Heinäkuussa 2026 hotellihuone maksoi Jyväskylässä keskimäärin noin 139 euroa yöltä (Tilastokeskus) ja Airbnb-kohde noin 142 euroa yöltä (AirROI). Ralliviikonloppuna hinnat voivat olla selvästi korkeampia.' },
+        { q: 'Missä huoltoparkin lähellä voi syödä?', a: 'Lutakossa ovat muun muassa Saunaravintola Sataman Viilu, Konttiravintola Morton ja Trattoria Aukio. Tarkista aukioloajat ravintolasta.' },
+      ],
+      en: [
+        { q: 'When is Secto Rally Finland 2027?', a: 'Finland’s round of the World Rally Championship runs 29 July – 1 August 2027 in and around Jyväskylä. It is the tenth round of the season.' },
+        { q: 'Where are the service park and rally HQ?', a: 'The rally HQ and service park are at Jyväskylä Paviljonki in Lutakko, a short walk from the harbour and the city centre. The official ticket office is at Piippukatu 2.' },
+        { q: 'How much are tickets for Secto Rally Finland?', a: 'In December 2026 the early-bird price of a 2027 Rally Pass was €110, the Bikers’ Pass €120 and the Rookie Pass for ages 12–17 €75. Early-bird prices run until the route reveal in February. Passes are sold by the official ticket shop; Lutakko.info does not sell tickets.' },
+        { q: 'When do special stage tickets go on sale?', a: 'Tickets for individual stages go on sale in February 2027 after the route reveal. Digital tickets will be available in the official app during spring 2027.' },
+        { q: 'Do children get in free?', a: 'Under-12s accompanied by their parents get free entry to all special stages and to the rally HQ and service park events at Paviljonki.' },
+        { q: 'How do I get to the stages from Jyväskylä?', a: 'The organiser runs daily paid spectator buses to the most popular stages. Destinations, departure points and timetables will be published with the route reveal in February 2027.' },
+        { q: 'Where can I stay during the rally?', a: 'The hotel nearest the service park is Solo Sokos Hotel Paviljonki. City-centre options include Original Sokos Hotel Alexandra, Scandic Jyväskylä City, Scandic Jyväskylä Station, Hotel Verso, Hotelli Yöpuu and GreenStar. The organiser’s partner Elämysmatkat also sells packages that include accommodation.' },
+        { q: 'How much does accommodation in Jyväskylä cost in July?', a: 'In July 2026 a hotel room in Jyväskylä cost about €139 per night on average (Statistics Finland) and an Airbnb about €142 per night (AirROI). Prices can be clearly higher on the rally weekend.' },
+        { q: 'Where can I eat near the service park?', a: 'Lutakko has the sauna restaurant Sataman Viilu, container restaurant Morton and Trattoria Aukio. Check opening hours with the restaurant.' },
+      ],
+    },
     fi: {
       hero: {
-        eyebrow: 'Tapahtuma · Elo',
+        eyebrow: 'Tapahtuma · Heinä–elokuu',
         title: 'Secto Rally Finland 2027',
-        subtitle: 'Maailmanmestaruus-rallin yksi legendaarisin osakilpailu — Servicepark muutaman askeleen päässä satamasta.',
+        subtitle: 'Suomen MM-ralli on yksi WRC-sarjan legendaarisimmista osakilpailuista — huoltoparkki on muutaman askeleen päässä satamasta.',
       },
       about:
-        'Secto Rally Finland on Suomen suurin yleisötapahtuma ja yksi WRC-sarjan klassisimmista osakilpailuista. Vuonna 2027 ralli järjestetään 29.7.–1.8., ja Servicepark sijoittuu jälleen Paviljongille, kävelymatkan päähän Lutakon satamasta.',
+        'Secto Rally Finland eli Suomen MM-ralli on Suomen suurin yleisötapahtuma ja yksi WRC-sarjan klassisimmista osakilpailuista. Vuonna 2027 ralli järjestetään 29.7.–1.8., ja kilpailukeskus ja huoltoparkki ovat jälleen Paviljongilla, kävelymatkan päähän Lutakon satamasta.',
       highlights: [
         '29.7.–1.8.2027 Jyväskylässä',
-        'Servicepark Paviljongin pihalla — WRC-tallit lähellä',
+        'Kilpailukeskus ja huoltoparkki Paviljongilla, kävelymatkan päässä satamasta',
         'WRC-sarjan klassikko — kymmeniä tuhansia kansainvälisiä kävijöitä',
         'Lutakon ravintolat, sauna ja sataman terassit ovat ralliyleisön ydinkortteli',
         'Lipunmyynti ja ohjelma: sectorallyfinland.fi',
@@ -181,7 +259,7 @@ export const VENUES: VenueEntry[] = [
     },
     en: {
       hero: {
-        eyebrow: 'Event · Aug',
+        eyebrow: 'Event · Jul–Aug',
         title: 'Secto Rally Finland 2027',
         subtitle: 'One of the most legendary rounds of the World Rally Championship — Service Park steps from the harbour.',
       },
