@@ -9,6 +9,7 @@ import CategorySection from '@/components/CategorySection';
 import CategoryDeck from '@/components/CategoryDeck';
 import HeroBannerAd from '@/components/ads/HeroBannerAd';
 import FaqSection from '@/components/FaqSection';
+import NewsletterNotice from '@/components/NewsletterNotice';
 import { CATEGORIES } from '@/data/content';
 
 export default function HomePage() {
@@ -87,6 +88,7 @@ export default function HomePage() {
   return (
     <main className="relative">
       <Navbar activeCategory={activeCategory} onNavigate={jumpTo} />
+      <NewsletterNotice />
 
       {/* Cross-fading themed backdrop */}
       <AnimatePresence mode="wait">

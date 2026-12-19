@@ -1,17 +1,16 @@
 import type { Lang } from '@/data/content';
-import { supabase } from '@/lib/supabase';
 
-const ALREADY_SUBSCRIBED = '23505'; // Postgres unique_violation on email_lc
+// VOON IQ runs the newsletter for both sites (repo cenk2025/vooniq, app/api/newsletter).
+// It emails a confirmation link, and adds the address to the Lutakko list in Resend
+// only after the link is clicked. Issues are sent from voon.fi/uutiskirje-admin.html.
+const SUBSCRIBE_URL = 'https://voon.fi/api/newsletter/subscribe';
 
-/**
- * Adds an address to `newsletter_subscribers`. Visitors may only insert, so
- * nothing is read back. A repeat sign-up counts as success: telling the
- * visitor otherwise would reveal who is on the list.
- */
-export async function subscribe(email: string, lang: Lang): Promise<boolean> {
-  if (!supabase) return false;
-  const { error } = await supabase
-    .from('newsletter_subscribers')
-    .insert({ email: email.trim(), lang, source: 'footer' });
-  return !error || error.code === ALREADY_SUBSCRIBED;
+/** `website` is the honeypot field: people leave it empty, bots fill it in. */
+export async function subscribe(email: string, lang: Lang, website: string): Promise<boolean> {
+  const response = await fetch(SUBSCRIBE_URL, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ list: 'lutakko', email: email.trim(), locale: lang, consent: true, website }),
+  });
+  return response.ok;
 }
