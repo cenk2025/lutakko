@@ -464,6 +464,14 @@ export const CATEGORIES: Category[] = [
           src: '/images/featured/food-sauna/gallery-3.jpg',
           alt: { fi: 'Rantaterassi aurinkoisena päivänä', en: 'Lakefront café terrace on a sunny day' },
         },
+        {
+          src: '/images/featured/food-sauna/viilu-yolla.jpg',
+          alt: { fi: 'Sataman Viilu ja Kuokkalan silta yöllä', en: 'Sataman Viilu and the Kuokkala bridge at night' },
+        },
+        {
+          src: '/images/featured/food-sauna/viilu-yksityiskohta.jpg',
+          alt: { fi: 'Viilun puuarkkitehtuuria', en: 'Timber architecture at Viilu' },
+        },
       ],
     },
     fi: {
@@ -707,6 +715,26 @@ export const CATEGORIES: Category[] = [
         {
           src: '/images/featured/marina-recreation/gallery-3.jpg',
           alt: { fi: 'Rantapromenadi ja näköalaterassi', en: 'Promenade and observation terrace' },
+        },
+        {
+          src: '/images/featured/marina-recreation/satama-auringonlasku.jpg',
+          alt: { fi: 'Auringonlasku satamassa kevättalvella', en: 'Late-winter sunset at the harbour' },
+        },
+        {
+          src: '/images/featured/marina-recreation/veneet-talvella.jpg',
+          alt: { fi: 'Laivat talvisatamassa', en: 'Boats in the winter harbour' },
+        },
+        {
+          src: '/images/featured/marina-recreation/paijanne-laiva.jpg',
+          alt: { fi: 'Päijänne-laiva jäiden keskellä', en: 'The Päijänne moored in the ice' },
+        },
+        {
+          src: '/images/featured/marina-recreation/laituri-talvella.jpg',
+          alt: { fi: 'Laituri talviaamuna', en: 'The pier on a winter morning' },
+        },
+        {
+          src: '/images/featured/marina-recreation/jyvaskyla-kyltti.jpg',
+          alt: { fi: 'Jyväskylä-kyltti lumessa', en: 'The Jyväskylä sign in the snow' },
         },
       ],
     },
