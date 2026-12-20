@@ -173,7 +173,11 @@ export const FEATURE_VENUE_SLUGS: Record<string, string> = {
   'Ravintolalaiva Kavaljeeri II':   'kavaljeeri',
   'Restaurant ship Kavaljeeri II':  'kavaljeeri',
 
+  'K-Supermarket Lutakko':          'k-supermarket-lutakko',
+
   // Culture & Sports
+  'Alvar Aallon vene':              'alvar-aalto-vene',
+  'Alvar Aalto’s boat':             'alvar-aalto-vene',
   'Tanssisali Lutakko':             'tanssisali-lutakko',
   'Reserved Gym':                   'reserved-gym',
   'Reserved Gym (Innova 4)':        'reserved-gym',
@@ -243,6 +247,7 @@ export const NAV_MENU: NavMenuGroup[] = [
       { slug: 'ravintola-cube',    fi: 'Ravintola Cube',     en: 'Ravintola Cube' },
       { slug: 'lutakon-teeleidi',  fi: 'Lutakon Teeleidi',   en: 'Lutakon Teeleidi' },
       { slug: 'kavaljeeri',        fi: 'Kavaljeeri II',      en: 'Kavaljeeri II' },
+      { slug: 'k-supermarket-lutakko', fi: 'K-Supermarket',   en: 'K-Supermarket' },
     ],
   },
   {
@@ -251,6 +256,7 @@ export const NAV_MENU: NavMenuGroup[] = [
     en: 'Culture & sports',
     items: [
       { slug: 'tanssisali-lutakko', fi: 'Tanssisali Lutakko', en: 'Tanssisali Lutakko' },
+      { slug: 'alvar-aalto-vene',   fi: 'Alvar Aallon vene',  en: 'Alvar Aalto’s boat' },
       { slug: 'reserved-gym',       fi: 'Reserved Gym',       en: 'Reserved Gym' },
       { slug: 'finlandia-marathon', fi: 'Finlandia Marathon', en: 'Finlandia Marathon' },
     ],
@@ -300,16 +306,28 @@ export const CATEGORIES: Category[] = [
       },
       gallery: [
         {
+          src: '/images/featured/festivals-culture/suurmarkkinat-sveitsi.jpg',
+          alt: { fi: 'Sveitsiläisiä juustoja Suurmarkkinoilla', en: 'Swiss cheeses at the Grand Markets' },
+        },
+        {
+          src: '/images/featured/festivals-culture/suurmarkkinat-pizza.jpg',
+          alt: { fi: 'Pizzaa Suurmarkkinoilla', en: 'Pizza at the Grand Markets' },
+        },
+        {
+          src: '/images/featured/festivals-culture/suurmarkkinat-kojut.jpg',
+          alt: { fi: 'Markkinakojuja Lutakonaukiolla', en: 'Market stalls on Lutakonaukio' },
+        },
+        {
           src: '/images/featured/festivals-culture/gallery-1.jpg',
-          alt: { fi: 'Lutakonaukio lavan edessä', en: 'Lutakonaukio crowd in front of the stage' },
+          alt: { fi: 'Auringonlasku Lutakonaukiolla', en: 'Sunset over Lutakonaukio' },
         },
         {
-          src: '/images/featured/festivals-culture/gallery-2.jpg',
-          alt: { fi: 'Yöllinen aukio valoissa', en: 'The square lit up at night' },
+          src: '/images/featured/festivals-culture/lutakonaukio-veistokset.jpg',
+          alt: { fi: 'Veistokset Lutakonaukiolla', en: 'Sculptures on Lutakonaukio' },
         },
         {
-          src: '/images/featured/festivals-culture/gallery-3.jpg',
-          alt: { fi: 'Sataman valoshow', en: 'Harbour light show' },
+          src: '/images/featured/festivals-culture/lutakonaukio-3.jpg',
+          alt: { fi: 'Lutakonaukio 3, vanha tiilirakennus', en: 'Lutakonaukio 3, the old brick building' },
         },
       ],
     },
@@ -453,7 +471,7 @@ export const CATEGORIES: Category[] = [
           alt: { fi: 'Viilun terassi ja löylyhuone', en: 'Viilu terrace and sauna pavilion' },
         },
         {
-          src: '/images/featured/food-sauna/gallery-2.jpg',
+          src: '/images/featured/food-sauna/gaia.jpg',
           alt: { fi: 'Ravintolalaiva Gaia satamassa', en: 'Restaurant ship Gaia at the marina' },
         },
         {
@@ -499,7 +517,7 @@ export const CATEGORIES: Category[] = [
         title: 'Lutakon gastronominen reitti',
         desc: 'Yhdellä kävelyllä reitti vie pop-up-bistroista savusaunaan ja iltabaariin – tämä on kortteli, jota tehdään hitaasti.',
         bulletPoints: [
-          'Saunaravintola Sataman Viilu · Alvar Aalto -museon naapurissa · satamanviilu.fi',
+          'Saunaravintola Sataman Viilu · Alvar Aallon veneen naapurissa · satamanviilu.fi',
           'Konttiravintola Morton — "Se alkuperäinen Konttiravintola" satamassa, kesäkaudella auki · morton.fi',
           'M/S Musta Magia — Limanda-ravintolalaiva 200 hengelle, karaokea perjantaisin ja lauantaisin, sunnuntain livemusiikki · mustamagia.fi',
           'Ravintolalaivat Gaia ja Siipirataslaiva Vellamo — kelluvaa à la cartea järven äärellä',
@@ -573,6 +591,11 @@ export const CATEGORIES: Category[] = [
           description: 'Satamakatu 8, laituri 3 — ravintolalaiva, jossa on aurinkoterassi ja uudistetut sisätilat. Avoinna kesäkaudella. 044 746 3712',
         },
         {
+          icon: 'food',
+          title: 'K-Supermarket Lutakko',
+          description: 'Lutakonaukio 1 — ruokakauppa aukion laidalla. Avoinna ma–pe 7–22, la 8–22, su 11–22. 044 775 0754',
+        },
+        {
           icon: 'sauna',
           title: 'Julkinen rantasauna',
           description: 'Avantouintia talvella, palju ja pesäkivisauna ympäri vuoden – vain muutaman askeleen päässä Viilusta.',
@@ -605,7 +628,7 @@ export const CATEGORIES: Category[] = [
         title: 'The gastronomic route through Lutakko',
         desc: 'One walk takes you from pop-up bistros to smoke-sauna to a late-night bar – this is a district built to be lingered in.',
         bulletPoints: [
-          'Sauna restaurant Sataman Viilu · neighbour to the Alvar Aalto museum · satamanviilu.fi',
+          'Sauna restaurant Sataman Viilu · next to Alvar Aalto’s boat · satamanviilu.fi',
           'Konttiravintola Morton — "the original container restaurant" right at the harbour, open through the summer season · morton.fi',
           'M/S Musta Magia — the Limanda restaurant ship at the harbour, 200-seat capacity, karaoke on Fridays & Saturdays and live music on Sundays · mustamagia.fi',
           'Restaurant ship Gaia and the paddle-wheeler Vellamo — floating à la carte by the lake',
@@ -679,6 +702,11 @@ export const CATEGORIES: Category[] = [
           description: 'Satamakatu 8, pier 3 — a restaurant ship with a sun terrace and renovated indoor seating. Open in summer. 044 746 3712',
         },
         {
+          icon: 'food',
+          title: 'K-Supermarket Lutakko',
+          description: 'Lutakonaukio 1 — grocery store on the edge of the square. Open Mon–Fri 7–22, Sat 8–22, Sun 11–22. 044 775 0754',
+        },
+        {
           icon: 'sauna',
           title: 'Public lakefront sauna',
           description: 'Ice swimming in winter, hot tub and wood sauna year-round — steps from Viilu.',
@@ -713,8 +741,24 @@ export const CATEGORIES: Category[] = [
           alt: { fi: 'Lutakko talvella', en: 'Lutakko in winter' },
         },
         {
-          src: '/images/featured/marina-recreation/gallery-3.jpg',
-          alt: { fi: 'Rantapromenadi ja näköalaterassi', en: 'Promenade and observation terrace' },
+          src: '/images/featured/marina-recreation/aalto-vene.jpg',
+          alt: { fi: 'Alvar Aallon vene lasipaviljongissaan', en: 'Alvar Aalto’s boat in its glass shelter' },
+        },
+        {
+          src: '/images/featured/marina-recreation/vellamo-ilta.jpg',
+          alt: { fi: 'Siipirataslaiva Vellamo illalla', en: 'The paddle-wheeler Vellamo in the evening' },
+        },
+        {
+          src: '/images/featured/marina-recreation/rhea.jpg',
+          alt: { fi: 'M/S Rhea satamassa', en: 'M/S Rhea at the harbour' },
+        },
+        {
+          src: '/images/featured/marina-recreation/suomi-laiva.jpg',
+          alt: { fi: 'Suomi-laiva laiturissa', en: 'The Suomi at the quay' },
+        },
+        {
+          src: '/images/featured/marina-recreation/vellamo-talviyo.jpg',
+          alt: { fi: 'Vellamo tähtitaivaan alla', en: 'Vellamo under a starry sky' },
         },
         {
           src: '/images/featured/marina-recreation/satama-auringonlasku.jpg',
@@ -801,6 +845,11 @@ export const CATEGORIES: Category[] = [
         },
         {
           icon: 'viilu',
+          title: 'Alvar Aallon vene',
+          description: 'Aallon itselleen suunnittelema vene Nemo propheta in patria (1954–55) on esillä omassa lasipaviljongissaan Sataman Viilun vieressä. Paikalla on myös Alvar Aalto -museon pienoisnäyttely.',
+        },
+        {
+          icon: 'viilu',
           title: 'Arkkitehtuurin polku',
           description: 'Satamassa pysyvä Alvar Aalto -venenäyttely; arkkitehtuurin reitti vie Aalto-museolle ja Saunaravintola Sataman Viilun puuarkkitehtuuriin.',
         },
@@ -867,6 +916,11 @@ export const CATEGORIES: Category[] = [
           icon: 'sports',
           title: 'Beach volley & Gr8 Wake',
           description: 'Shoreline courts and the Gr8 Wake water-sports centre (wakeboard, SUP, water park) — all within walking distance of one another.',
+        },
+        {
+          icon: 'viilu',
+          title: 'Alvar Aalto’s boat',
+          description: 'Nemo propheta in patria (1954–55), the boat Aalto designed for himself, is on show in its own glass shelter next to Sataman Viilu, with a miniature exhibition by the Alvar Aalto Museum.',
         },
         {
           icon: 'viilu',

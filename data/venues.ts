@@ -293,7 +293,7 @@ export const VENUES: VenueEntry[] = [
     address: 'Lutakon satama, Jyväskylä',
     facts: [
       { fi: { label: 'Tyyppi', value: 'Saunaravintola' }, en: { label: 'Type', value: 'Sauna restaurant' } },
-      { fi: { label: 'Sijainti', value: 'Lutakon satama, Alvar Aalto -museon naapurissa' }, en: { label: 'Location', value: 'Lutakon Satama, next to the Alvar Aalto Museum' } },
+      { fi: { label: 'Sijainti', value: 'Lutakon satama, Alvar Aallon veneen naapurissa' }, en: { label: 'Location', value: 'Lutakon Satama, next to Alvar Aalto’s boat' } },
       { fi: { label: 'Erikoisuus', value: 'Puuarkkitehtuuri, 270° järvinäköala' }, en: { label: 'Highlight', value: 'Timber pavilion, 270° lake view' } },
     ],
     fi: {
@@ -303,7 +303,7 @@ export const VENUES: VenueEntry[] = [
         subtitle: 'Veden ylle kelluva puuarkkitehtuuri — sauna on osa illallista.',
       },
       about:
-        'Sataman Viilu on Lutakon satamassa toimiva saunaravintola, jonka puinen paviljonki kohoaa veden ylle Alvar Aalto -museon naapurissa. Saunaravintolassa yhdistyvät pohjoismainen makumaailma, 270° järvinäköala ja jatkuvat löylyt.',
+        'Sataman Viilu on Lutakon satamassa toimiva saunaravintola, jonka puinen paviljonki kohoaa veden ylle Alvar Aallon veneen naapurissa. Saunaravintolassa yhdistyvät pohjoismainen makumaailma, 270° järvinäköala ja jatkuvat löylyt.',
       highlights: [
         'Saaristolaisen makuinen menu, illallinen järven äärellä',
         'Yksityiset löylyt ja sauna-ravintolapaketit',
@@ -320,7 +320,7 @@ export const VENUES: VenueEntry[] = [
         subtitle: 'A timber pavilion hovering above the lake — sauna is part of dinner.',
       },
       about:
-        'Sataman Viilu is the harbour’s sauna restaurant, a wooden pavilion that hovers over the lake right next to the Alvar Aalto Museum. The venue combines Nordic flavours, a 270° lake view and continuous löyly.',
+        'Sataman Viilu is the harbour’s sauna restaurant, a wooden pavilion that hovers over the lake right next to Alvar Aalto’s boat. The venue combines Nordic flavours, a 270° lake view and continuous löyly.',
       highlights: [
         'Archipelago-inspired menu, dinner by the lake',
         'Private löyly and sauna-dinner packages',
@@ -390,7 +390,7 @@ export const VENUES: VenueEntry[] = [
     category: 'food-sauna',
     themeColor: '#22d3ee',
     themeRgb: [34, 211, 238],
-    image: '/images/featured/food-sauna/gallery-2.jpg',
+    image: '/images/featured/food-sauna/gaia.jpg',
     url: null,
     email: null,
     phone: null,
@@ -703,7 +703,7 @@ VENUES.push(
     category: 'food-sauna',
     themeColor: '#a3e635',
     themeRgb: [163, 230, 53],
-    image: null,
+    image: '/images/featured/food-sauna/hiisi.jpg',
     url: 'https://hiisi.beer/en/taproom/',
     email: 'taproom@hiisi.beer',
     phone: '+358 50 339 9416',
@@ -797,7 +797,7 @@ VENUES.push(
     category: 'festivals-culture',
     themeColor: '#fbbf24',
     themeRgb: [251, 191, 36],
-    image: '/images/featured/festivals-culture/suurmarkkinat.jpg',
+    image: '/images/featured/festivals-culture/suurmarkkinat-sveitsi.jpg',
     url: 'https://www.eurooppamarkkinat.fi/jyvaskyla/',
     email: 'tmk@markkina.net',
     phone: '+358 20 749 8700',
@@ -1176,6 +1176,128 @@ VENUES.push(
       ],
       pitch:
         'Restaurant ship Kavaljeeri II — its own page on Lutakko.info and visibility in the Dine & Sauna section. Claim the page and keep the details up to date.',
+    },
+  },
+
+  {
+    slug: 'alvar-aalto-vene',
+    kind: 'venue',
+    category: 'marina-recreation',
+    themeColor: '#fb923c',
+    themeRgb: [251, 146, 60],
+    image: '/images/featured/marina-recreation/aalto-vene.jpg',
+    url: 'https://visitjyvaskyla.fi/kohteet/alvaraalto-aallon-vene/',
+    email: null,
+    phone: null,
+    address: 'Satamankärki, Lutakon satama, 40100 Jyväskylä',
+    facts: [
+      { fi: { label: 'Vene', value: 'Nemo propheta in patria, 1954–1955' }, en: { label: 'Boat', value: 'Nemo propheta in patria, 1954–1955' } },
+      { fi: { label: 'Suunnittelija', value: 'Alvar Aalto' }, en: { label: 'Designer', value: 'Alvar Aalto' } },
+      { fi: { label: 'Mitat', value: 'Pituus 10 m, leveys 2,5 m' }, en: { label: 'Size', value: '10 m long, 2.5 m wide' } },
+      { fi: { label: 'Sijainti', value: 'Saunaravintola Sataman Viilun vieressä' }, en: { label: 'Location', value: 'Next to Sauna restaurant Sataman Viilu' } },
+      { fi: { label: 'Esteettömyys', value: 'Pääsy pyörätuolilla' }, en: { label: 'Accessibility', value: 'Wheelchair accessible' } },
+    ],
+    seo: {
+      title: 'Alvar Aallon vene Lutakon satamassa, Jyväskylä',
+      description: 'Alvar Aallon suunnittelema vene Nemo propheta in patria on esillä Lutakon satamassa Sataman Viilun vieressä. Veneen tarina ja lyhyt esittely Aallosta.',
+    },
+    faq: {
+      fi: [
+        { q: 'Kuka oli Alvar Aalto?', a: 'Alvar Aalto (1898–1976) on yksi kansainvälisesti tunnetuimmista suomalaisista arkkitehdeista ja muotoilijoista. Hän syntyi Kuortaneella, muutti viisivuotiaana Jyväskylään, kävi täällä koulunsa ja perusti kaupunkiin ensimmäisen arkkitehtitoimistonsa vuonna 1923. Hän suunnitteli rakennuksiinsa usein myös huonekalut ja valaisimet.' },
+        { q: 'Mitä veneen nimi tarkoittaa?', a: 'Nemo propheta in patria on latinaa ja tarkoittaa, ettei kukaan ole profeetta omalla maallaan.' },
+        { q: 'Mitä muita Aallon kohteita Jyväskylässä on?', a: 'Säynätsalon kunnantalo, Muuratsalon koetalo ja Jyväskylän yliopiston Aalto-kampus kuuluvat Aallon arkkitehtuurin 13 kohteeseen, jotka hyväksyttiin Unescon maailmanperintöluetteloon heinäkuussa 2026. Kaupungissa on myös Alvar Aalto -museo.' },
+      ],
+      en: [
+        { q: 'Who was Alvar Aalto?', a: 'Alvar Aalto (1898–1976) is one of the internationally best-known Finnish architects and designers. Born in Kuortane, he moved to Jyväskylä at the age of five, went to school here and founded his first architecture office in the city in 1923. He often designed the furniture and lighting for his buildings too.' },
+        { q: 'What does the boat’s name mean?', a: 'Nemo propheta in patria is Latin for “nobody is a prophet in their own land”.' },
+        { q: 'What other Aalto sites are there in Jyväskylä?', a: 'Säynätsalo Town Hall, Muuratsalo Experimental House and the University of Jyväskylä’s Aalto Campus are among the 13 Aalto sites inscribed on the UNESCO World Heritage List in July 2026. The city also has the Alvar Aalto Museum.' },
+      ],
+    },
+    fi: {
+      hero: {
+        eyebrow: 'Näyttely · Arkkitehtuuri',
+        title: 'Alvar Aallon vene',
+        subtitle: 'Nemo propheta in patria omassa lasipaviljongissaan sataman kärjessä.',
+      },
+      about:
+        'Alvar Aalto suunnitteli veneen matkoihin, joita hän teki vaimonsa Elissa Aallon kanssa kesäpaikkaansa Muuratsalon koetalolle. Puuveneen rakensivat Säynätsalossa vuosina 1954–1955 veneenveistäjä Lauri Kosola ja kirvesmies Väinö Jokinen. Nyt kunnostettu vene on pysyvästi esillä sille rakennetussa suojassa, ja sen yhteydessä on Alvar Aalto -museon pienoisnäyttely. Aalto (1898–1976) on yksi maailman tunnetuimmista suomalaisista arkkitehdeista. Hän kasvoi Jyväskylässä ja perusti tänne ensimmäisen toimistonsa vuonna 1923.',
+      highlights: [
+        'Mustaksi maalatut kyljet, mahonkiset kannet ja messinkihelat',
+        'Veneellä tehtiin myös ostosmatkoja ja kestittiin vieraita',
+        'Alvar Aalto -museon pienoisnäyttely veneen yhteydessä',
+        'Venesuojan pääsuunnittelija on arkkitehti Tapani Tommila, Sweco',
+      ],
+      pitch:
+        'Alvar Aallon vene — näkyvyyttä Lutakon arkkitehtuurikohteen yhteydessä Kulttuuri & liikunta -osiossa.',
+    },
+    en: {
+      hero: {
+        eyebrow: 'Exhibition · Architecture',
+        title: 'Alvar Aalto’s boat',
+        subtitle: 'Nemo propheta in patria in its own glass shelter at the tip of the harbour.',
+      },
+      about:
+        'Alvar Aalto designed the boat for trips with his wife Elissa Aalto to their summer home, Muuratsalo Experimental House. Boatwright Lauri Kosola and woodworker Väinö Jokinen built it in Säynätsalo in 1954–1955. Now restored, the wooden boat is on permanent display in a shelter made for it, together with a miniature exhibition by the Alvar Aalto Museum. Aalto (1898–1976) is one of the world’s best-known Finnish architects. He grew up in Jyväskylä and founded his first office here in 1923.',
+      highlights: [
+        'Black-painted sides, mahogany covers and brass fittings',
+        'Also used for shopping trips and for hosting guests',
+        'Miniature exhibition by the Alvar Aalto Museum',
+        'Boat shelter by Sweco, main designer architect Tapani Tommila',
+      ],
+      pitch:
+        'Alvar Aalto’s boat — visibility alongside Lutakko’s architecture landmark in the Culture & sports section.',
+    },
+  },
+  {
+    slug: 'k-supermarket-lutakko',
+    kind: 'venue',
+    category: 'food-sauna',
+    themeColor: '#fb923c',
+    themeRgb: [251, 146, 60],
+    image: '/images/featured/food-sauna/k-supermarket.jpg',
+    url: 'https://www.k-ruoka.fi/kauppa/k-supermarket-lutakko',
+    email: null,
+    phone: '044 775 0754',
+    address: 'Lutakonaukio 1, 40100 Jyväskylä',
+    facts: [
+      { fi: { label: 'Tyyppi', value: 'Ruokakauppa' }, en: { label: 'Type', value: 'Grocery store' } },
+      { fi: { label: 'Aukiolot', value: 'Ma–pe 7–22, la 8–22, su 11–22' }, en: { label: 'Hours', value: 'Mon–Fri 7–22, Sat 8–22, Sun 11–22' } },
+      { fi: { label: 'Palvelut', value: 'Postin ja Matkahuollon paketit, Veikkaus, salaattibaari, parkkihalli' }, en: { label: 'Services', value: 'Posti and Matkahuolto parcels, Veikkaus, salad bar, parking garage' } },
+      { fi: { label: 'Sijainti', value: 'Innova 4, Lutakonaukion laidalla' }, en: { label: 'Location', value: 'Innova 4, on the edge of Lutakonaukio' } },
+    ],
+    fi: {
+      hero: {
+        eyebrow: 'Ruokakauppa',
+        title: 'K-Supermarket Lutakko',
+        subtitle: 'Ruokakauppa Lutakonaukion laidalla, avoinna joka päivä.',
+      },
+      about:
+        'K-Supermarket Lutakko on ruokakauppa Innova 4 -talon katutasossa, lyhyen kävelymatkan päässä satamasta ja Paviljongista. Täältä saa eväät rantaan, veneelle tai hotellihuoneeseen. Juhlapyhien poikkeusajat kannattaa tarkistaa kaupasta.',
+      highlights: [
+        'Avoinna ma–pe 7–22, la 8–22, su 11–22',
+        'Postin pakettiautomaatti ja Matkahuolto',
+        'Salaattibaari, sushia ja take away -kahvia',
+        'Osoite: Lutakonaukio 1, 40100 Jyväskylä',
+      ],
+      pitch:
+        'K-Supermarket Lutakko — oma sivu Lutakko.infossa ja näkyvyys Ruoka & Sauna -osiossa. Ota sivu haltuun ja pidä tiedot ajan tasalla.',
+    },
+    en: {
+      hero: {
+        eyebrow: 'Grocery store',
+        title: 'K-Supermarket Lutakko',
+        subtitle: 'A grocery store on the edge of Lutakonaukio, open every day.',
+      },
+      about:
+        'K-Supermarket Lutakko is a grocery store on the ground floor of the Innova 4 building, a short walk from the harbour and Paviljonki. Pick up food for the shore, the boat or your hotel room. Check with the store for public holiday hours.',
+      highlights: [
+        'Open Mon–Fri 7–22, Sat 8–22, Sun 11–22',
+        'Posti parcel locker and Matkahuolto',
+        'Salad bar, sushi and takeaway coffee',
+        'Address: Lutakonaukio 1, 40100 Jyväskylä',
+      ],
+      pitch:
+        'K-Supermarket Lutakko — its own page on Lutakko.info and visibility in the Dine & Sauna section. Claim the page and keep the details up to date.',
     },
   },
 
