@@ -26,7 +26,6 @@ const HIDDEN = new Set(['saunalautta']);
 /** Location photos for entries without a photo of their own. */
 const FALLBACK_IMAGE: Record<string, string> = {
   suomipop: 'festivals-culture/gallery-1',
-  olutsatama: 'festivals-culture/hero',
   'finlandia-marathon': 'food-sauna/gallery-3',
   'musta-magia': 'marina-recreation/hero',
   morton: 'marina-recreation/gallery-3',
@@ -36,8 +35,7 @@ const FALLBACK_IMAGE: Record<string, string> = {
   fiilu: 'business-majoitus/innova-1',
   'ravintola-cube': 'festivals-culture/hero',
   'lutakon-teeleidi': 'marina-recreation/gallery-3',
-  kavaljeeri: 'marina-recreation/gallery-1',
-  'reserved-gym': 'business-majoitus/innova-1',
+  'reserved-gym': 'business-majoitus/innova-4',
 };
 
 /** OpenStreetMap coordinates. Entries without a verified point get no map pin. */
