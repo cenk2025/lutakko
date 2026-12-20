@@ -23,7 +23,6 @@
 ### Landmarks at the harbour
 
 - **Permanent Alvar Aalto-designed boat** on display at the harbour
-- **Alvar Aalto Museum** adjacent to the harbour
 - **Kuokkalan silta** — landmark bridge arching across the lake
 - **Solo Sokos Hotel Paviljonki** + **Paviljonki** convention centre on the block
 - **Jyväskylän Rantaraitti** — 13 km accessible lakeside trail begins at the harbour
@@ -89,7 +88,7 @@
 ### Saunaravintola Sataman Viilu
 
 - **Type:** Sauna restaurant; timber pavilion over the lake
-- **Location:** Next to the Alvar Aalto Museum
+- **Location:** Next to Alvar Aalto’s boat
 - **Concept:** Archipelago-inspired Nordic menu, 270° lake view, continuous löyly
 - **Official site:** https://satamanviilu.fi/
 - **Detail page:** https://lutakko.info/venues/viilu/
@@ -207,6 +206,15 @@
 - A unified booking hub is in pilot development on Lutakko.info
 - **Detail page:** https://lutakko.info/venues/saunalautta/
 
+### K-Supermarket Lutakko
+
+- **Type:** Grocery store
+- **Hours:** Mon–Fri 7–22, Sat 8–22, Sun 11–22
+- **Services:** Posti and Matkahuolto parcels, Veikkaus, salad bar, parking garage
+- **Address:** Lutakonaukio 1, 40100 Jyväskylä
+- **Phone:** 044 775 0754
+- **Detail page:** https://lutakko.info/venues/k-supermarket-lutakko/
+
 ### Cruise ships at the harbour
 
 - **M/S Rhea, M/S Hilja, Päijänne-Risteilyt Hilden** — Päijänne cruises to Lahti, Jämsä, Suolahti, Laukaa, Viitasaari
@@ -233,6 +241,17 @@
 - **History:** https://www.jelmu.net/historia
 - **Wikipedia:** https://fi.wikipedia.org/wiki/Tanssisali_Lutakko
 - **Detail page:** https://lutakko.info/venues/tanssisali-lutakko/
+
+---
+
+### Alvar Aalto’s boat (Nemo propheta in patria)
+
+- **Type:** Permanent display in a glass shelter, with a miniature exhibition by the Alvar Aalto Museum
+- **Designer:** Alvar Aalto; built in Säynätsalo 1954–1955 by Lauri Kosola and Väinö Jokinen
+- **Size:** 10 m long, 2.5 m wide
+- **Location:** Lutakko harbour, next to Sataman Viilu
+- **More:** https://visitjyvaskyla.fi/en/attractions/alvaraalto-boat/
+- **Detail page:** https://lutakko.info/venues/alvar-aalto-vene/
 
 ---
 

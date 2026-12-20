@@ -149,6 +149,7 @@ export function localBusinessLd(
     | 'LocalBusiness'
     | 'Restaurant'
     | 'BarOrPub'
+    | 'GroceryStore'
     | 'CafeOrCoffeeShop'
     | 'HealthAndBeautyBusiness'
     | 'NightClub'
@@ -269,6 +270,8 @@ const VENUE_TYPE_MAP: Record<string, Parameters<typeof localBusinessLd>[2]> = {
   'ravintola-cube':   'Restaurant',
   'lutakon-teeleidi': 'CafeOrCoffeeShop',
   kavaljeeri:         'Restaurant',
+  'k-supermarket-lutakko': 'GroceryStore',
+  'alvar-aalto-vene': 'TouristAttraction',
   saunalautta:        'HealthAndBeautyBusiness',
   'tanssisali-lutakko': 'NightClub',
   paviljonki:         'ConventionCenter',
