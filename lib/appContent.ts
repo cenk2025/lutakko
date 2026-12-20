@@ -61,22 +61,6 @@ const COORDINATES: Record<string, [number, number]> = {
   'innova-1': [62.241009, 25.7572899],
 };
 
-/** Event dates that are not in EVENT_DATES (which drives the web's JSON-LD). */
-const EXTRA_DATES: Record<string, { startISO: string; endISO: string }> = {
-  'kansainvaliset-suurmarkkinat': { startISO: '2027-06-10', endISO: '2027-06-13' },
-};
-
-/** The web page is still a placeholder; the app states only what is known. */
-const COPY_OVERRIDE: Record<string, { subtitle: Text; about: Text }> = {
-  'finlandia-marathon': {
-    subtitle: { fi: 'Jyväskylän maratonklassikko syyskuussa.', en: 'Jyväskylä’s marathon classic in September.' },
-    about: {
-      fi: 'Finlandia Marathon juostaan Jyväskylässä 17.–18.9.2027. Reitit ja aikataulut löydät tapahtuman omalta sivustolta.',
-      en: 'The Finlandia Marathon takes place in Jyväskylä on 17–18 September 2027. See the event’s own website for routes and schedules.',
-    },
-  },
-};
-
 const COMMERCE_LABEL = /^(liput|varau)/i;
 const COMMERCE_LINE = /^(liput|lipunmyynti|varau|pöytävarau|tickets|booking|reservation|table reservation)/i;
 const TICKET_QUESTION = /lippu|liput|lipun|ticket|rallipass/i;
@@ -89,23 +73,22 @@ function groupOf(v: VenueEntry): string {
 }
 
 function appVenue(v: VenueEntry) {
-  const override = COPY_OVERRIDE[v.slug];
-  const dates = EVENT_DATES[v.slug]?.startISO ? EVENT_DATES[v.slug] : EXTRA_DATES[v.slug];
+  const dates = EVENT_DATES[v.slug];
   const at = COORDINATES[v.slug];
   const fallback = FALLBACK_IMAGE[v.slug];
   const faq = (v.faq?.fi ?? []).map((item, i) => ({
     q: { fi: item.q, en: v.faq!.en[i].q },
     a: { fi: item.a, en: v.faq!.en[i].a },
   }));
-  const highlights = (lang: Lang) => (override ? [] : v[lang].highlights.filter((h) => !COMMERCE_LINE.test(h)));
+  const highlights = (lang: Lang) => v[lang].highlights.filter((h) => !COMMERCE_LINE.test(h));
 
   return {
     slug: v.slug,
     group: groupOf(v),
     title: both(v, (c) => c.hero.title),
     eyebrow: both(v, (c) => c.hero.eyebrow),
-    subtitle: override?.subtitle ?? both(v, (c) => c.hero.subtitle),
-    about: override?.about ?? both(v, (c) => c.about),
+    subtitle: both(v, (c) => c.hero.subtitle),
+    about: both(v, (c) => c.about),
     highlights: { fi: highlights('fi'), en: highlights('en') },
     image: v.image ?? (fallback ? `/images/featured/${fallback}.jpg` : '/images/featured/marina-recreation/hero.jpg'),
     url: v.url,

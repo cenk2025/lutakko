@@ -239,6 +239,12 @@ export function eventLd(venue: VenueEntry, lang: 'fi' | 'en', meta: EventMeta = 
  *  An event without a startDate is not emitted as schema.org/Event (Google
  *  treats a missing startDate as a critical error). */
 export const EVENT_DATES: Record<string, EventMeta> = {
+  'kansainvaliset-suurmarkkinat': {
+    startISO: '2027-06-10', endISO: '2027-06-13',
+    organizer: { name: 'TMK Tori- ja markkinakaupan palvelukeskus Oy', url: 'https://www.eurooppamarkkinat.fi/' },
+    performer: { type: 'Organization', name: 'Kansainväliset Suurmarkkinat' },
+    free: true,
+  },
   olutsatama: {
     startISO: '2027-06-17', endISO: '2027-06-19',
     organizer: { name: 'OlutSatama', url: 'https://www.olutsatama.fi/' },
@@ -254,7 +260,7 @@ export const EVENT_DATES: Record<string, EventMeta> = {
   },
   'finlandia-marathon': {
     startISO: '2027-09-17', endISO: '2027-09-18',
-    organizer: { name: 'Finlandia-maraton', url: 'https://finlandiamarathon.fi/' },
+    organizer: { name: 'Keski-Suomen Liikunta ry', url: 'https://finlandiamarathon.fi/' },
     performer: { type: 'PerformingGroup', name: 'Finlandia-maratonin juoksijat' },
   },
   // 'little-italy' is left out until the organiser confirms its 2027 dates.
