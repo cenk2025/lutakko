@@ -145,6 +145,62 @@
 - **Official site:** https://hiisi.beer/
 - **Detail page:** https://lutakko.info/venues/hiisi/
 
+### Lutakko Ravintola
+
+- **Type:** Pizzeria and restaurant
+- **Lunch:** Buffet on weekdays 10:30–14:00, €12.50
+- **Services:** Dine-in, takeaway and home delivery
+- **Location:** Former Schauman plywood factory
+- **Address:** Schaumanin puistotie 10, 40100 Jyväskylä
+- **Phone:** 014 610 068
+- **Official site:** https://lutakkoravintola.fi/
+- **Detail page:** https://lutakko.info/venues/lutakko-ravintola/
+
+### Fiilu
+
+- **Type:** Lunch restaurant in Innova 1
+- **Lunch:** Weekdays 10:45–13:00, €13.00
+- **Students:** Student lunch from €3.10
+- **Address:** Piippukatu 11, 40100 Jyväskylä
+- **Email:** fiilu@compass-group.fi
+- **Official site:** https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/jyvaskyla/fiilu/
+- **Detail page:** https://lutakko.info/venues/fiilu/
+
+### Ravintola Cube
+
+- **Type:** Lunch restaurant and café on Jamk’s Lutakko campus
+- **Lunch:** Mon–Thu 10:30–17:00, Fri 10:30–16:00
+- **Hours:** Mon–Thu 7:45–17:00, Fri 7:45–16:00
+- **Address:** Piippukatu 2, 40100 Jyväskylä
+- **Phone:** 0207 600 160
+- **Email:** cube@juvenes.fi
+- **Official site:** https://juvenes.fi/en/restaurant-cube/
+- **Detail page:** https://lutakko.info/venues/ravintola-cube/
+
+### Lutakon Teeleidi
+
+- **Type:** Tea room and tea shop
+- **Hours:** Tue–Fri 11–19, Sat 12–17
+- **Building:** Over 100-year-old home of the Schauman factory manager
+- **Private events:** Flyygeli-Sali hall for about 35 guests
+- **Address:** Schaumanin puistotie 2, 40100 Jyväskylä
+- **Phone:** 010 336 0670
+- **Email:** info@teeleidi.fi
+- **Official site:** https://teeleidi.fi/lutakon-teeleidi
+- **Detail page:** https://lutakko.info/venues/lutakon-teeleidi/
+
+### Restaurant ship Kavaljeeri II
+
+- **Type:** Restaurant ship and sun terrace
+- **Location:** Lutakko harbour, pier 3
+- **Season:** Summer season, hours depend on the weather
+- **Groups:** Private events, 040 353 2100
+- **Address:** Satamakatu 8, 40100 Jyväskylä
+- **Phone:** 044 746 3712
+- **Email:** info.kavaljeeri@gmail.com
+- **Official site:** https://kavaljeeri.fi/
+- **Detail page:** https://lutakko.info/venues/kavaljeeri/
+
 ### Saunalautat (sauna rafts)
 
 - Lutakko hosts multiple sauna-raft operators
@@ -156,7 +212,7 @@
 - **M/S Rhea, M/S Hilja, Päijänne-Risteilyt Hilden** — Päijänne cruises to Lahti, Jämsä, Suolahti, Laukaa, Viitasaari
 - **M/S Löyly, SS Kippari, Saunalautta Eden, M/S Flamia** — sauna boats. M/S Flamia is reportedly the world's first igloo-sauna boat.
 - **Siipirataslaiva Vellamo** — paddle-wheel restaurant ship
-- **Kavaljeeri II** — additional restaurant ship
+- **Kavaljeeri II** — restaurant ship (own listing above)
 
 ### Other restaurants on Lutakonaukio
 

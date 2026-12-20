@@ -910,6 +910,274 @@ VENUES.push(
         'Konttiravintola Waves — dedicated page on Lutakko.info, menus and a sponsored card in the Food section.',
     },
   },
+  {
+    slug: 'lutakko-ravintola',
+    kind: 'venue',
+    category: 'food-sauna',
+    themeColor: '#fb923c',
+    themeRgb: [251, 146, 60],
+    image: null,
+    url: 'https://lutakkoravintola.fi/',
+    email: null,
+    phone: '014 610 068',
+    address: 'Schaumanin puistotie 10, 40100 Jyväskylä',
+    facts: [
+      { fi: { label: 'Tyyppi', value: 'Pizzeria ja ravintola' }, en: { label: 'Type', value: 'Pizzeria and restaurant' } },
+      { fi: { label: 'Lounas', value: 'Buffet arkisin 10:30–14:00, 12,50 €' }, en: { label: 'Lunch', value: 'Buffet on weekdays 10:30–14:00, €12.50' } },
+      { fi: { label: 'Palvelut', value: 'Ravintola, nouto ja kotiinkuljetus' }, en: { label: 'Services', value: 'Dine-in, takeaway and home delivery' } },
+      { fi: { label: 'Sijainti', value: 'Entinen Schaumanin vaneritehdas' }, en: { label: 'Location', value: 'Former Schauman plywood factory' } },
+    ],
+    fi: {
+      hero: {
+        eyebrow: 'Pizzeria · Ravintola',
+        title: 'Lutakko Ravintola',
+        subtitle: 'Pizzaa, kebabia ja arkilounasta vanhassa vaneritehtaassa.',
+      },
+      about:
+        'Lutakko Ravintola toimii entisen Schaumanin vaneritehtaan tiloissa, jotka rakennettiin 1920-luvulla. Listalla on pizzoja, kebabeja, pihvejä, burgereita, pastoja ja salaatteja. Arkisin tarjolla on lounasbuffet, jossa on vaihtuva pääruoka, salaattipöytä, juomat ja pieni jälkiruoka.',
+      highlights: [
+        'Pizzat, kebabit, pihvit, burgerit, pastat ja salaatit',
+        'Lounasbuffet arkisin 10:30–14:00, 12,50 €',
+        'Nouto ja kotiinkuljetus',
+        'Lyhyt kävelymatka Paviljongista ja satamasta',
+        'Osoite: Schaumanin puistotie 10, 40100 Jyväskylä',
+      ],
+      pitch:
+        'Lutakko Ravintola — oma sivu Lutakko.infossa ja näkyvyys Ruoka & Sauna -osiossa. Ota sivu haltuun ja pidä tiedot ajan tasalla.',
+    },
+    en: {
+      hero: {
+        eyebrow: 'Pizzeria · Restaurant',
+        title: 'Lutakko Ravintola',
+        subtitle: 'Pizza, kebab and weekday lunch in an old plywood factory.',
+      },
+      about:
+        'Lutakko Ravintola is housed in the former Schauman plywood factory, built in the 1920s. The menu covers pizzas, kebabs, steaks, burgers, pasta and salads. On weekdays there is a lunch buffet with a changing main course, a salad table, drinks and a small dessert.',
+      highlights: [
+        'Pizzas, kebabs, steaks, burgers, pasta and salads',
+        'Lunch buffet on weekdays 10:30–14:00, €12.50',
+        'Takeaway and home delivery',
+        'A short walk from Paviljonki and the harbour',
+        'Address: Schaumanin puistotie 10, 40100 Jyväskylä',
+      ],
+      pitch:
+        'Lutakko Ravintola — its own page on Lutakko.info and visibility in the Dine & Sauna section. Claim the page and keep the details up to date.',
+    },
+  },
+  {
+    slug: 'fiilu',
+    kind: 'venue',
+    category: 'food-sauna',
+    themeColor: '#a3e635',
+    themeRgb: [163, 230, 53],
+    image: null,
+    url: 'https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/jyvaskyla/fiilu/',
+    email: 'fiilu@compass-group.fi',
+    phone: null,
+    address: 'Piippukatu 11, 40100 Jyväskylä',
+    facts: [
+      { fi: { label: 'Tyyppi', value: 'Lounasravintola Innova 1:ssä' }, en: { label: 'Type', value: 'Lunch restaurant in Innova 1' } },
+      { fi: { label: 'Lounas', value: 'Arkisin 10:45–13:00, 13,00 €' }, en: { label: 'Lunch', value: 'Weekdays 10:45–13:00, €13.00' } },
+      { fi: { label: 'Opiskelijat', value: 'Opiskelijalounas alkaen 3,10 €' }, en: { label: 'Students', value: 'Student lunch from €3.10' } },
+      { fi: { label: 'Joulutauko', value: 'Suljettu 21.–27.12.2026, normaalit ajat 11.1.2027 alkaen' }, en: { label: 'Christmas break', value: 'Closed 21–27 December 2026, normal hours from 11 January 2027' } },
+    ],
+    fi: {
+      hero: {
+        eyebrow: 'Lounasravintola',
+        title: 'Fiilu',
+        subtitle: 'Arkilounasta Innova 1:ssä, myös vegaanisena.',
+      },
+      about:
+        'Fiilu on Compass Groupin lounasravintola Innova 1 -talossa Piippukadulla. Lounaalla on tarjolla useita vaihtoehtoja, myös kasvis- tai vegaaniruokaa, ja lista vaihtuu päivittäin. Päivän ruokalista on ravintolan omilla sivuilla.',
+      highlights: [
+        'Lounas arkisin 10:45–13:00, 13,00 €',
+        'Opiskelijalounas alkaen 3,10 €',
+        'Kasvis- tai vegaanivaihtoehto',
+        'Päivittäin vaihtuva lista',
+        'Osoite: Piippukatu 11, 40100 Jyväskylä',
+      ],
+      pitch:
+        'Fiilu — oma sivu Lutakko.infossa ja näkyvyys Ruoka & Sauna -osiossa. Ota sivu haltuun ja pidä tiedot ajan tasalla.',
+    },
+    en: {
+      hero: {
+        eyebrow: 'Lunch restaurant',
+        title: 'Fiilu',
+        subtitle: 'Weekday lunch in Innova 1, with vegan options.',
+      },
+      about:
+        'Fiilu is a Compass Group lunch restaurant in the Innova 1 building on Piippukatu. Lunch comes with several options, including vegetarian or vegan food, and the menu changes daily. The menu of the day is on the restaurant’s own website.',
+      highlights: [
+        'Lunch on weekdays 10:45–13:00, €13.00',
+        'Student lunch from €3.10',
+        'Vegetarian or vegan option',
+        'Menu changes daily',
+        'Address: Piippukatu 11, 40100 Jyväskylä',
+      ],
+      pitch:
+        'Fiilu — its own page on Lutakko.info and visibility in the Dine & Sauna section. Claim the page and keep the details up to date.',
+    },
+  },
+  {
+    slug: 'ravintola-cube',
+    kind: 'venue',
+    category: 'food-sauna',
+    themeColor: '#22d3ee',
+    themeRgb: [34, 211, 238],
+    image: null,
+    url: 'https://juvenes.fi/en/restaurant-cube/',
+    email: 'cube@juvenes.fi',
+    phone: '0207 600 160',
+    address: 'Piippukatu 2, 40100 Jyväskylä',
+    facts: [
+      { fi: { label: 'Tyyppi', value: 'Lounasravintola ja kahvila Jamkin Lutakon kampuksella' }, en: { label: 'Type', value: 'Lunch restaurant and café on Jamk’s Lutakko campus' } },
+      { fi: { label: 'Lounas', value: 'Ma–to 10:30–17:00, pe 10:30–16:00' }, en: { label: 'Lunch', value: 'Mon–Thu 10:30–17:00, Fri 10:30–16:00' } },
+      { fi: { label: 'Aukiolot', value: 'Ma–to 7:45–17:00, pe 7:45–16:00' }, en: { label: 'Hours', value: 'Mon–Thu 7:45–17:00, Fri 7:45–16:00' } },
+      { fi: { label: 'Joulutauko', value: 'Suljettu 21.12.2026–3.1.2027, poikkeusajat 4.–8.1.2027' }, en: { label: 'Christmas break', value: 'Closed 21 December 2026 – 3 January 2027, special hours 4–8 January 2027' } },
+    ],
+    fi: {
+      hero: {
+        eyebrow: 'Lounasravintola · Kahvila',
+        title: 'Ravintola Cube',
+        subtitle: 'Lounasta ja kahvia Jamkin Lutakon kampuksella, kaikille avoinna.',
+      },
+      about:
+        'Ravintola Cube on Juveneksen lounasravintola ja kahvila Jyväskylän ammattikorkeakoulun Lutakon kampuksella, Matkakeskuksen vieressä. Se palvelee opiskelijoiden lisäksi kaikkia lounas- ja kahvila-asiakkaita. Vegaaninen lounas on tarjolla joka päivä.',
+      highlights: [
+        'Aamiainen arkisin 7:45–10:00',
+        'Lounas ma–to 10:30–17:00, pe 10:30–16:00',
+        'Vegaaninen lounasvaihtoehto joka päivä',
+        'Opiskelijalounas 3,10 €',
+        'Osoite: Piippukatu 2, 40100 Jyväskylä',
+      ],
+      pitch:
+        'Ravintola Cube — oma sivu Lutakko.infossa ja näkyvyys Ruoka & Sauna -osiossa. Ota sivu haltuun ja pidä tiedot ajan tasalla.',
+    },
+    en: {
+      hero: {
+        eyebrow: 'Lunch restaurant · Café',
+        title: 'Ravintola Cube',
+        subtitle: 'Lunch and coffee on Jamk’s Lutakko campus, open to everyone.',
+      },
+      about:
+        'Ravintola Cube is a Juvenes lunch restaurant and café on the Lutakko campus of Jamk University of Applied Sciences, next to the Travel Centre. It serves all lunch and café customers, not only students. A vegan lunch is available every day.',
+      highlights: [
+        'Breakfast on weekdays 7:45–10:00',
+        'Lunch Mon–Thu 10:30–17:00, Fri 10:30–16:00',
+        'Vegan lunch option every day',
+        'Student lunch €3.10',
+        'Address: Piippukatu 2, 40100 Jyväskylä',
+      ],
+      pitch:
+        'Ravintola Cube — its own page on Lutakko.info and visibility in the Dine & Sauna section. Claim the page and keep the details up to date.',
+    },
+  },
+  {
+    slug: 'lutakon-teeleidi',
+    kind: 'venue',
+    category: 'food-sauna',
+    themeColor: '#f472b6',
+    themeRgb: [244, 114, 182],
+    image: null,
+    url: 'https://teeleidi.fi/lutakon-teeleidi',
+    email: 'info@teeleidi.fi',
+    phone: '010 336 0670',
+    address: 'Schaumanin puistotie 2, 40100 Jyväskylä',
+    facts: [
+      { fi: { label: 'Tyyppi', value: 'Teekahvila ja teekauppa' }, en: { label: 'Type', value: 'Tea room and tea shop' } },
+      { fi: { label: 'Aukiolot', value: 'Ti–pe 11–19, la 12–17' }, en: { label: 'Hours', value: 'Tue–Fri 11–19, Sat 12–17' } },
+      { fi: { label: 'Rakennus', value: 'Schaumanin tehtaanjohtajan yli satavuotias asunto' }, en: { label: 'Building', value: 'Over 100-year-old home of the Schauman factory manager' } },
+      { fi: { label: 'Juhlatila', value: 'Flyygeli-Sali noin 35 hengelle' }, en: { label: 'Private events', value: 'Flyygeli-Sali hall for about 35 guests' } },
+    ],
+    fi: {
+      hero: {
+        eyebrow: 'Teekahvila',
+        title: 'Lutakon Teeleidi',
+        subtitle: 'Teetä ja oman keittiön herkkuja yli satavuotiaassa talossa.',
+      },
+      about:
+        'Lutakon Teeleidi on teekahvila ja teekauppa talossa, joka oli aikanaan Schaumanin tehtaanjohtajan asunto. Rakennuksen on suunnitellut Yrjö Blomstedt. Tarjolla on laaja teevalikoima ja oman keittiön herkkuja, ja yläkerrassa on juhlatila ryhmille.',
+      highlights: [
+        'Laaja teevalikoima ja teekauppa',
+        'Oman keittiön herkut',
+        'Juhlatila noin 35 hengelle ja pienempiä kabinetteja',
+        'Saunatilat enintään 20 hengen ryhmille',
+        'Osoite: Schaumanin puistotie 2, 40100 Jyväskylä',
+      ],
+      pitch:
+        'Lutakon Teeleidi — oma sivu Lutakko.infossa ja näkyvyys Ruoka & Sauna -osiossa. Ota sivu haltuun ja pidä tiedot ajan tasalla.',
+    },
+    en: {
+      hero: {
+        eyebrow: 'Tea room',
+        title: 'Lutakon Teeleidi',
+        subtitle: 'Tea and homemade treats in a house over a century old.',
+      },
+      about:
+        'Lutakon Teeleidi is a tea room and tea shop in a house that was once the home of the Schauman factory manager, designed by Yrjö Blomstedt. It offers a wide range of teas and treats from its own kitchen, and there is a function room upstairs for groups.',
+      highlights: [
+        'Wide range of teas and a tea shop',
+        'Treats from its own kitchen',
+        'Function room for about 35 guests and smaller private rooms',
+        'Sauna facilities for groups of up to 20',
+        'Address: Schaumanin puistotie 2, 40100 Jyväskylä',
+      ],
+      pitch:
+        'Lutakon Teeleidi — its own page on Lutakko.info and visibility in the Dine & Sauna section. Claim the page and keep the details up to date.',
+    },
+  },
+  {
+    slug: 'kavaljeeri',
+    kind: 'venue',
+    category: 'food-sauna',
+    themeColor: '#fbbf24',
+    themeRgb: [251, 191, 36],
+    image: null,
+    url: 'https://kavaljeeri.fi/',
+    email: 'info.kavaljeeri@gmail.com',
+    phone: '044 746 3712',
+    address: 'Satamakatu 8, 40100 Jyväskylä',
+    facts: [
+      { fi: { label: 'Tyyppi', value: 'Ravintolalaiva ja aurinkoterassi' }, en: { label: 'Type', value: 'Restaurant ship and sun terrace' } },
+      { fi: { label: 'Sijainti', value: 'Lutakon satama, laituri 3' }, en: { label: 'Location', value: 'Lutakko harbour, pier 3' } },
+      { fi: { label: 'Kausi', value: 'Kesäkausi, aukiolot sään mukaan' }, en: { label: 'Season', value: 'Summer season, hours depend on the weather' } },
+      { fi: { label: 'Ryhmät', value: 'Yksityistilaisuudet, 040 353 2100' }, en: { label: 'Groups', value: 'Private events, 040 353 2100' } },
+    ],
+    fi: {
+      hero: {
+        eyebrow: 'Ravintolalaiva',
+        title: 'Ravintolalaiva Kavaljeeri II',
+        subtitle: 'Ruokaa, juomia ja aurinkoterassi sataman laiturissa 3.',
+      },
+      about:
+        'Ravintolalaiva Kavaljeeri II on Lutakon satamassa laiturissa 3. Laivalla on aurinkoterassi ja uudistetut sisätilat, joten syömään pääsee myös sateella. Ajankohtaiset aukioloajat ja ohjelma löytyvät laivan omilta sivuilta ja somesta.',
+      highlights: [
+        'Aurinkoterassi satamassa',
+        'Ruokaa ja juomia, sisätilat myös sadepäiville',
+        'Yksityistilaisuudet ryhmille',
+        'Sijainti: Satamakatu 8, laituri 3',
+      ],
+      pitch:
+        'Ravintolalaiva Kavaljeeri II — oma sivu Lutakko.infossa ja näkyvyys Ruoka & Sauna -osiossa. Ota sivu haltuun ja pidä tiedot ajan tasalla.',
+    },
+    en: {
+      hero: {
+        eyebrow: 'Restaurant ship',
+        title: 'Restaurant ship Kavaljeeri II',
+        subtitle: 'Food, drinks and a sun terrace at pier 3 in the harbour.',
+      },
+      about:
+        'The restaurant ship Kavaljeeri II is moored at pier 3 in Lutakko harbour. It has a sun terrace and renovated indoor seating, so you can eat on board in the rain too. Current opening hours and events are on the ship’s own website and social media.',
+      highlights: [
+        'Sun terrace in the harbour',
+        'Food and drinks, with indoor seating for rainy days',
+        'Private events for groups',
+        'Location: Satamakatu 8, pier 3',
+      ],
+      pitch:
+        'Restaurant ship Kavaljeeri II — its own page on Lutakko.info and visibility in the Dine & Sauna section. Claim the page and keep the details up to date.',
+    },
+  },
 
   /* -------- Reserved Gym -------- */
   {

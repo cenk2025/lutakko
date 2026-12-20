@@ -32,6 +32,11 @@ const FALLBACK_IMAGE: Record<string, string> = {
   morton: 'marina-recreation/gallery-3',
   waves: 'marina-recreation/gallery-1',
   hiisi: 'festivals-culture/tanssisali-lutakko',
+  'lutakko-ravintola': 'festivals-culture/gallery-1',
+  fiilu: 'business-majoitus/innova-1',
+  'ravintola-cube': 'festivals-culture/hero',
+  'lutakon-teeleidi': 'marina-recreation/gallery-3',
+  kavaljeeri: 'marina-recreation/gallery-1',
   'reserved-gym': 'business-majoitus/innova-1',
 };
 
@@ -43,6 +48,11 @@ const COORDINATES: Record<string, [number, number]> = {
   morton: [62.2379444, 25.7509943],
   'tanssisali-lutakko': [62.239272, 25.7546243],
   hiisi: [62.239272, 25.7546243],
+  'lutakko-ravintola': [62.2416785, 25.7614058],
+  fiilu: [62.2408683, 25.7577592],
+  'ravintola-cube': [62.2415535, 25.7592533],
+  'lutakon-teeleidi': [62.2429596, 25.760433],
+  kavaljeeri: [62.2368837, 25.7544541],
   'trattoria-aukio': [62.2393999, 25.7570621],
   'solo-sokos-hotel-paviljonki': [62.2393999, 25.7570621],
   paviljonki: [62.2393531, 25.7588205],

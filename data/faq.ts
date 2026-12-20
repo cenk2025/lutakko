@@ -25,7 +25,7 @@ export const FAQ: Record<'fi' | 'en', FaqItem[]> = {
     },
     {
       q: 'Missä Lutakossa voi syödä?',
-      a: 'Lutakossa ovat muun muassa Saunaravintola Sataman Viilu, ravintolalaiva M/S Musta Magia, Konttiravintola Morton, Ravintolalaiva Gaia, Jyväskylän Sataman Kahvila vuoden 1919 puurakennuksessa sekä HIISI-panimon taproom.',
+      a: 'Lutakossa ovat muun muassa Saunaravintola Sataman Viilu, ravintolalaiva M/S Musta Magia, Konttiravintola Morton, Ravintolalaiva Gaia, Jyväskylän Sataman Kahvila vuoden 1919 puurakennuksessa sekä HIISI-panimon taproom. Arkilounasta saa Lutakko Ravintolasta, Fiilusta ja Ravintola Cubesta.',
     },
     {
       q: 'Voiko Lutakossa saunoa?',
@@ -55,7 +55,7 @@ export const FAQ: Record<'fi' | 'en', FaqItem[]> = {
     },
     {
       q: 'Where can I eat in Lutakko?',
-      a: 'Lutakko has Saunaravintola Sataman Viilu, the restaurant ship M/S Musta Magia, Konttiravintola Morton, Ravintolalaiva Gaia, Jyväskylän Sataman Kahvila in a 1919 timber building, and the HIISI brewery taproom, among others.',
+      a: 'Lutakko has Saunaravintola Sataman Viilu, the restaurant ship M/S Musta Magia, Konttiravintola Morton, Ravintolalaiva Gaia, Jyväskylän Sataman Kahvila in a 1919 timber building, and the HIISI brewery taproom, among others. Lutakko Ravintola, Fiilu and Ravintola Cube serve lunch on weekdays.',
     },
     {
       q: 'Can I go to the sauna in Lutakko?',
