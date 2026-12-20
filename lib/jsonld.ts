@@ -186,6 +186,8 @@ interface EventMeta {
   organizer?: { name: string; url: string };
   /** Who appears at the event. Google recommends `performer` for Event rich results. */
   performer?: { type: 'PerformingGroup' | 'Organization' | 'Person'; name: string };
+  /** Free entry for everyone. */
+  free?: boolean;
 }
 
 /** Fallback when a venue has no own photo: Google wants an `image` on every Event. */
@@ -228,7 +230,7 @@ export function eventLd(venue: VenueEntry, lang: 'fi' | 'en', meta: EventMeta = 
     organizer: meta.organizer
       ? { '@type': 'Organization', name: meta.organizer.name, url: meta.organizer.url }
       : { '@type': 'Organization', name: t.hero.title, url: officialUrl },
-    isAccessibleForFree: false,
+    isAccessibleForFree: meta.free ?? false,
   };
 }
 
@@ -237,7 +239,10 @@ export function eventLd(venue: VenueEntry, lang: 'fi' | 'en', meta: EventMeta = 
  *  An event without a startDate is not emitted as schema.org/Event (Google
  *  treats a missing startDate as a critical error). */
 export const EVENT_DATES: Record<string, EventMeta> = {
-  olutsatama:          { }, // 2027 dates not announced yet
+  olutsatama: {
+    startISO: '2027-06-17', endISO: '2027-06-19',
+    organizer: { name: 'OlutSatama', url: 'https://www.olutsatama.fi/' },
+  },
   suomipop: {
     startISO: '2027-07-15', endISO: '2027-07-17',
     organizer: { name: 'Nelonen Media Live', url: 'https://suomipopfestivaali.fi/jyvaskyla/' },
@@ -251,6 +256,17 @@ export const EVENT_DATES: Record<string, EventMeta> = {
     startISO: '2027-09-17', endISO: '2027-09-18',
     organizer: { name: 'Finlandia-maraton', url: 'https://finlandiamarathon.fi/' },
     performer: { type: 'PerformingGroup', name: 'Finlandia-maratonin juoksijat' },
+  },
+  // 'little-italy' is left out until the organiser confirms its 2027 dates.
+  'vauhti-kiihtyy': {
+    startISO: '2027-08-27', endISO: '2027-08-28',
+    organizer: { name: 'Rauhala Events Oy', url: 'https://vauhtikiihtyyfestival.fi/' },
+  },
+  wemmi: {
+    startISO: '2027-09-18', endISO: '2027-09-19',
+    organizer: { name: 'ProAgria Tapahtumat Oy', url: 'https://www.wemmi.fi/' },
+    performer: { type: 'Organization', name: 'Wemmi-sadonkorjuumarkkinat' },
+    free: true,
   },
 };
 

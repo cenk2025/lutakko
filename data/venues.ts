@@ -56,23 +56,24 @@ export const VENUES: VenueEntry[] = [
     phone: null,
     address: 'Lutakonaukio, Jyväskylä',
     facts: [
-      { fi: { label: 'Päivämäärät', value: 'Kesäkuu 2027 (päivät vahvistuvat)' }, en: { label: 'Dates', value: 'June 2027 (dates TBA)' } },
+      { fi: { label: 'Päivämäärät', value: '17.–19.6.2027' }, en: { label: 'Dates', value: '17–19 Jun 2027' } },
       { fi: { label: 'Sijainti', value: 'Lutakonaukio, Satamakatu 3' }, en: { label: 'Location', value: 'Lutakonaukio square, Satamakatu 3' } },
-      { fi: { label: 'Panimot', value: '200+ panimoa, 49 000+ kävijää (2016–2025)' }, en: { label: 'Breweries', value: '200+ breweries, 49,000+ visitors since 2016' } },
+      { fi: { label: 'Panimot', value: '200+ panimoa, 55 000+ kävijää (2016–2026)' }, en: { label: 'Breweries', value: '200+ breweries, 55,000+ visitors (2016–2026)' } },
       { fi: { label: 'Sisäänkäynti', value: 'Lutakonaukion puolelta, Sokos Hotel Paviljongin vieressä' }, en: { label: 'Entrance', value: 'Lutakonaukio side, next to Sokos Hotel Paviljonki' } },
     ],
     fi: {
       hero: {
         eyebrow: 'Tapahtuma · Kesäkuu',
         title: 'OlutSatama 2027',
-        subtitle: '"Suomen paras olut-tapahtuma" Lutakonaukiolla — vuoden 2027 päivämäärät julkaistaan myöhemmin.',
+        subtitle: '"Suomen paras olut-tapahtuma" Lutakonaukiolla 17.–19.6.2027.',
       },
       about:
-        'OlutSatama on Jyväskylän kesän odotetuin olut- ja ruokatapahtuma. Yli 200 panimon kattaus kerääntyy Lutakonaukiolle, ja kolme festivaalipäivää sisältävät myös ruokapisteitä sekä lavaohjelmaa. Vuonna 2026 tapahtuma järjestettiin jo kymmenettä kertaa.',
+        'OlutSatama on Jyväskylän kesän odotetuin olut- ja ruokatapahtuma. Yli 200 panimon kattaus kerääntyy Lutakonaukiolle, ja kolme festivaalipäivää sisältävät myös ruokapisteitä sekä lavaohjelmaa. Vuonna 2027 tapahtuma järjestetään jo 11. kertaa.',
       highlights: [
-        'Vuoden 2027 päivämäärät vahvistuvat myöhemmin — seuraa olutsatama.fi',
+        'To 17.6. klo 17–23 (vapaa pääsy) · Pe 18.6. klo 15–01 · La 19.6. klo 14–01',
+        'Ikäraja K-18',
         '200+ panimoa, ruokapisteet, lavaohjelma',
-        '49 000+ kävijää vuodesta 2016',
+        '55 000+ kävijää vuosina 2016–2026',
         'Liput: olutsatama.fi',
         'Yhteistyökumppanit: Aito Elämys, Teerenpeli, Harvestian, Maukka, WorkPower',
       ],
@@ -83,14 +84,15 @@ export const VENUES: VenueEntry[] = [
       hero: {
         eyebrow: 'Event · June',
         title: 'OlutSatama 2027',
-        subtitle: '“Finland’s best beer event” on Lutakonaukio square — 2027 dates to be announced.',
+        subtitle: '“Finland’s best beer event” on Lutakonaukio square, 17–19 June 2027.',
       },
       about:
-        'OlutSatama is Jyväskylä’s most anticipated summer beer-and-food festival. Over 200 breweries take over Lutakonaukio, and the three-day programme adds food vendors and live stage acts. The 2026 edition was its tenth.',
+        'OlutSatama is Jyväskylä’s most anticipated summer beer-and-food festival. Over 200 breweries take over Lutakonaukio, and the three-day programme adds food vendors and live stage acts. The 2027 edition is its 11th.',
       highlights: [
-        '2027 dates to be announced — follow olutsatama.fi',
+        'Thu 17 Jun 17:00–23:00 (free entry) · Fri 18 Jun 15:00–01:00 · Sat 19 Jun 14:00–01:00',
+        'Age limit 18+',
         '200+ breweries, food stalls, on-stage programme',
-        '49,000+ visitors since 2016',
+        '55,000+ visitors in 2016–2026',
         'Tickets: olutsatama.fi',
         'Partners: Aito Elämys, Teerenpeli, Harvestian, Maukka, WorkPower',
       ],
@@ -849,6 +851,171 @@ VENUES.push(
       ],
       pitch:
         'The Grand Markets pull thousands of visitors to Lutakonaukio over four days — strong brand and sponsor visibility for the early-summer audience.',
+    },
+  },
+
+  // Source: littleitaly.fi and jyvaskyla.fi events 2027 (checked 20 Dec 2026).
+  {
+    slug: 'little-italy',
+    kind: 'event',
+    category: 'festivals-culture',
+    themeColor: '#fb7185',
+    themeRgb: [251, 113, 133],
+    image: '/images/featured/festivals-culture/lutakonaukio-3.jpg',
+    url: 'https://www.littleitaly.fi/',
+    email: null,
+    phone: null,
+    address: 'Lutakonaukio, 40100 Jyväskylä',
+    facts: [
+      { fi: { label: 'Päivämäärät', value: '12.–14.8.2027 (alustava)' }, en: { label: 'Dates', value: '12–14 Aug 2027 (preliminary)' } },
+      { fi: { label: 'Sijainti', value: 'Lutakonaukio (paikka vahvistetaan)' }, en: { label: 'Location', value: 'Lutakonaukio square (venue to be confirmed)' } },
+      { fi: { label: 'Sisäänpääsy', value: 'Maksuton' }, en: { label: 'Entry', value: 'Free' } },
+    ],
+    fi: {
+      hero: {
+        eyebrow: 'Tapahtuma · Elokuu',
+        title: 'Little Italy Festival 2027',
+        subtitle: 'Italialaista ruokaa ja musiikkia Lutakossa elokuussa. Alustava ajankohta on 12.–14.8.2027.',
+      },
+      about:
+        'Little Italy Festival kiertää Suomen kaupunkeja italialaisen ruoan, elävän musiikin ja pitkän yhteisen pöydän kanssa. Elokuussa 2026 festivaali järjestettiin Lutakonaukiolla. Vuoden 2027 ajankohta Jyväskylässä on alustavasti 12.–14.8., ja järjestäjä vahvistaa päivät ja paikan myöhemmin.',
+      highlights: [
+        'Alustava ajankohta 12.–14.8.2027, järjestäjä vahvistaa myöhemmin',
+        'Italialaista ruokaa ja elävää musiikkia',
+        'Maksuton sisäänpääsy',
+        'Ajantasaiset tiedot: littleitaly.fi',
+      ],
+      pitch:
+        'Little Italy tuo ruoan ystävät Lutakonaukiolle elokuussa. Kysy näkyvyydestä tapahtumasivulla.',
+    },
+    en: {
+      hero: {
+        eyebrow: 'Event · August',
+        title: 'Little Italy Festival 2027',
+        subtitle: 'Italian food and music in Lutakko in August. Preliminary dates are 12–14 August 2027.',
+      },
+      about:
+        'Little Italy Festival tours Finnish cities with Italian food, live music and one long shared table. In August 2026 the festival was held on Lutakonaukio square. The 2027 dates in Jyväskylä are preliminarily 12–14 August, and the organiser will confirm the dates and venue later.',
+      highlights: [
+        'Preliminary dates 12–14 August 2027, to be confirmed by the organiser',
+        'Italian food and live music',
+        'Free entry',
+        'Latest information: littleitaly.fi',
+      ],
+      pitch:
+        'Little Italy brings food lovers to Lutakonaukio in August. Ask about visibility on the event page.',
+    },
+  },
+
+  // Source: vauhtikiihtyyfestival.fi/jyvaskyla-2027 (checked 20 Dec 2026).
+  {
+    slug: 'vauhti-kiihtyy',
+    kind: 'event',
+    category: 'festivals-culture',
+    themeColor: '#fb7185',
+    themeRgb: [251, 113, 133],
+    image: '/images/featured/festivals-culture/gallery-1.jpg',
+    url: 'https://vauhtikiihtyyfestival.fi/jyvaskyla-2027/',
+    email: 'info@vauhtikiihtyyfestivaali.fi',
+    phone: null,
+    address: 'Lutakonaukio, 40100 Jyväskylä',
+    facts: [
+      { fi: { label: 'Päivämäärät', value: '27.–28.8.2027' }, en: { label: 'Dates', value: '27–28 Aug 2027' } },
+      { fi: { label: 'Sijainti', value: 'Lutakonaukio, Jyväskylä' }, en: { label: 'Location', value: 'Lutakonaukio square, Jyväskylä' } },
+      { fi: { label: 'Ikäraja', value: 'K-18' }, en: { label: 'Age limit', value: '18+' } },
+      { fi: { label: 'Liput', value: 'vauhtikiihtyyfestival.fi' }, en: { label: 'Tickets', value: 'vauhtikiihtyyfestival.fi' } },
+      { fi: { label: 'Järjestäjä', value: 'Rauhala Events Oy' }, en: { label: 'Organizer', value: 'Rauhala Events Oy' } },
+    ],
+    fi: {
+      hero: {
+        eyebrow: 'Tapahtuma · Elokuu',
+        title: 'Vauhti Kiihtyy! Jyväskylä 2027',
+        subtitle: 'Kaksipäiväinen musiikkifestivaali Lutakonaukiolla 27.–28.8.2027.',
+      },
+      about:
+        'Vauhti Kiihtyy! on musiikkifestivaali, joka kiertää Suomen kaupunkeja. Jyväskylässä se järjestetään Lutakonaukiolla perjantaista lauantaihin 27.–28.8.2027. Vuoden 2027 esiintyjät julkistetaan myöhemmin.',
+      highlights: [
+        'Pe–la 27.–28.8.2027 Lutakonaukiolla',
+        'Esiintyjät julkistetaan myöhemmin',
+        'Ikäraja K-18',
+        'Liput: vauhtikiihtyyfestival.fi',
+      ],
+      pitch:
+        'Vauhti Kiihtyy! päättää Lutakonaukion festivaalikesän. Kysy näkyvyydestä tapahtumasivulla.',
+    },
+    en: {
+      hero: {
+        eyebrow: 'Event · August',
+        title: 'Vauhti Kiihtyy! Jyväskylä 2027',
+        subtitle: 'A two-day music festival on Lutakonaukio square, 27–28 August 2027.',
+      },
+      about:
+        'Vauhti Kiihtyy! is a music festival that tours Finnish cities. In Jyväskylä it takes place on Lutakonaukio square from Friday to Saturday, 27–28 August 2027. The 2027 line-up will be announced later.',
+      highlights: [
+        'Fri–Sat 27–28 August 2027 on Lutakonaukio',
+        'Line-up to be announced',
+        'Age limit 18+',
+        'Tickets: vauhtikiihtyyfestival.fi',
+      ],
+      pitch:
+        'Vauhti Kiihtyy! closes the festival summer on Lutakonaukio. Ask about visibility on the event page.',
+    },
+  },
+
+  // Source: wemmi.fi (checked 20 Dec 2026).
+  {
+    slug: 'wemmi',
+    kind: 'event',
+    category: 'festivals-culture',
+    themeColor: '#fbbf24',
+    themeRgb: [251, 191, 36],
+    image: '/images/featured/business-majoitus/paviljonki.jpg',
+    url: 'https://www.wemmi.fi/',
+    email: null,
+    phone: null,
+    address: 'Lutakonaukio 12, 40100 Jyväskylä',
+    facts: [
+      { fi: { label: 'Päivämäärät', value: '18.–19.9.2027' }, en: { label: 'Dates', value: '18–19 Sep 2027' } },
+      { fi: { label: 'Aukiolot', value: 'La 10–17 · Su 10–16' }, en: { label: 'Hours', value: 'Sat 10:00–17:00 · Sun 10:00–16:00' } },
+      { fi: { label: 'Sijainti', value: 'Jyväskylän Paviljonki, sisä- ja ulkoalueet' }, en: { label: 'Location', value: 'Jyväskylän Paviljonki, indoors and outdoors' } },
+      { fi: { label: 'Sisäänpääsy', value: 'Maksuton' }, en: { label: 'Entry', value: 'Free' } },
+      { fi: { label: 'Järjestäjä', value: 'ProAgria Tapahtumat Oy' }, en: { label: 'Organizer', value: 'ProAgria Tapahtumat Oy' } },
+    ],
+    fi: {
+      hero: {
+        eyebrow: 'Tapahtuma · Syyskuu',
+        title: 'Wemmi-markkinat 2027',
+        subtitle: 'Syksyn satoa, kotimaista ruokaa ja käsitöitä Paviljongilla 18.–19.9.2027.',
+      },
+      about:
+        'Wemmi-sadonkorjuumarkkinat kokoavat kotimaisen ruoan ja käsityöt Jyväskylän Paviljongille. Myynnissä on luomu- ja lähiruokaa, syksyn satoa järvistä, pelloilta ja puutarhoista sekä kotimaisia kädentaidon tuotteita. Markkina-alue on katutasossa, joten liikkuminen onnistuu myös lastenvaunuilla ja apuvälineillä.',
+      highlights: [
+        'La 18.9. klo 10–17 · Su 19.9. klo 10–16',
+        'Kotimaista luomu- ja lähiruokaa sekä syksyn satoa',
+        'Kotimaisia käsitöitä, ruoka-annoksia ja kahvilatuotteita',
+        'Maksuton sisäänpääsy',
+        'Koirat ovat tervetulleita ulkoalueelle, mutta eivät sisätiloihin',
+      ],
+      pitch:
+        'Wemmi tuo ruoan ja käsitöiden ystävät Paviljongille syyskuussa. Kysy näkyvyydestä tapahtumasivulla.',
+    },
+    en: {
+      hero: {
+        eyebrow: 'Event · September',
+        title: 'Wemmi Harvest Market 2027',
+        subtitle: 'Autumn harvest, Finnish food and crafts at Paviljonki, 18–19 September 2027.',
+      },
+      about:
+        'The Wemmi harvest market gathers Finnish food and crafts at Jyväskylän Paviljonki. Stalls sell organic and local food, the autumn harvest from lakes, fields and gardens, and Finnish handicrafts. The market is all at street level, so it is easy to get around with a pram or mobility aid.',
+      highlights: [
+        'Sat 18 Sep 10:00–17:00 · Sun 19 Sep 10:00–16:00',
+        'Finnish organic and local food and the autumn harvest',
+        'Finnish crafts, meals and café products',
+        'Free entry',
+        'Dogs are welcome outdoors but not inside Paviljonki',
+      ],
+      pitch:
+        'Wemmi brings food and craft lovers to Paviljonki in September. Ask about visibility on the event page.',
     },
   },
 

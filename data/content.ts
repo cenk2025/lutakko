@@ -154,6 +154,10 @@ export const FEATURE_VENUE_SLUGS: Record<string, string> = {
   'OlutSatama':                     'olutsatama',
   'SuomiPop Festival':              'suomipop',
   'Secto Rally Finland':            'secto-rally',
+  'Little Italy Festival':          'little-italy',
+  'Vauhti Kiihtyy!':                'vauhti-kiihtyy',
+  'Wemmi-markkinat':                'wemmi',
+  'Wemmi Harvest Market':           'wemmi',
 
   // Food & Sauna
   'Saunaravintola Sataman Viilu':   'viilu',
@@ -227,6 +231,9 @@ export const NAV_MENU: NavMenuGroup[] = [
       { slug: 'olutsatama',                   fi: 'OlutSatama',                   en: 'OlutSatama' },
       { slug: 'suomipop',                     fi: 'SuomiPop',                     en: 'SuomiPop' },
       { slug: 'secto-rally',                  fi: 'Ralli',                        en: 'Rally' },
+      { slug: 'little-italy',                 fi: 'Little Italy',                 en: 'Little Italy' },
+      { slug: 'vauhti-kiihtyy',               fi: 'Vauhti Kiihtyy!',              en: 'Vauhti Kiihtyy!' },
+      { slug: 'wemmi',                        fi: 'Wemmi-markkinat',              en: 'Wemmi Harvest Market' },
     ],
   },
   {
@@ -357,9 +364,12 @@ export const CATEGORIES: Category[] = [
         desc: 'Tanssisali Lutakko, Paviljonki ja avoimet aukiot — tapahtumakortteli rakennettiin musiikille ja yhteisille hetkille.',
         bulletPoints: [
           'Kansainväliset Suurmarkkinat 10.–13.6.2027 Lutakonaukiolla · yli 30 maan myyjät, kansainvälinen ruoka, käsityöt, lasten karnevaali · maksuton sisäänpääsy · eurooppamarkkinat.fi/jyvaskyla',
-          'OlutSatama kesäkuussa 2027 (päivät vahvistuvat) Lutakonaukiolla · "Suomen paras olut-tapahtuma", 200+ panimoa · olutsatama.fi',
+          'OlutSatama 17.–19.6.2027 Lutakonaukiolla · "Suomen paras olut-tapahtuma", 200+ panimoa · olutsatama.fi',
           'SuomiPop Festival 15.–17.7.2027 Jyväskylässä · liput suomipopfestivaali.fi/jyvaskyla/liput',
           'Secto Rally Finland 29.7.–1.8.2027 Jyväskylässä · Servicepark Paviljongilla · sectorallyfinland.fi',
+          'Little Italy Festival alustavasti 12.–14.8.2027 · italialaista ruokaa ja musiikkia · maksuton sisäänpääsy · littleitaly.fi',
+          'Vauhti Kiihtyy! 27.–28.8.2027 Lutakonaukiolla · K-18 · vauhtikiihtyyfestival.fi',
+          'Wemmi-sadonkorjuumarkkinat 18.–19.9.2027 Paviljongilla · kotimaista ruokaa ja käsitöitä · maksuton sisäänpääsy · wemmi.fi',
           'Finlandia Marathon 17.–18.9.2027 · Jyväskylän marathon-klassikko (osallistujat täyttävät Lutakon palvelut tapahtumaviikonloppuna) · finlandiamarathon.fi',
           'Talvitapahtumat: jääbaari ja valoinstallaatiot rantapromenadilla',
         ],
@@ -373,7 +383,7 @@ export const CATEGORIES: Category[] = [
         {
           icon: 'food',
           title: 'OlutSatama',
-          description: '"Suomen paras olut-tapahtuma" Lutakonaukiolla kesäkuussa 2027 — yli 200 panimoa, ruokapisteitä ja keikkoja. 49 000+ kävijää vuodesta 2016. olutsatama.fi',
+          description: '"Suomen paras olut-tapahtuma" Lutakonaukiolla 17.–19.6.2027 — yli 200 panimoa, ruokapisteitä ja keikkoja. 55 000+ kävijää vuosina 2016–2026. olutsatama.fi',
         },
         {
           icon: 'stage',
@@ -384,6 +394,21 @@ export const CATEGORIES: Category[] = [
           icon: 'rally',
           title: 'Secto Rally Finland',
           description: 'WRC-osakilpailu 29.7.–1.8.2027, Servicepark Paviljongilla — pääset lähelle koneita, joiden ääni täyttää koko kaupungin. sectorallyfinland.fi',
+        },
+        {
+          icon: 'food',
+          title: 'Little Italy Festival',
+          description: 'Italialaista ruokaa ja musiikkia elokuussa, alustavasti 12.–14.8.2027. Maksuton sisäänpääsy. littleitaly.fi',
+        },
+        {
+          icon: 'stage',
+          title: 'Vauhti Kiihtyy!',
+          description: 'Kaksipäiväinen musiikkifestivaali Lutakonaukiolla 27.–28.8.2027. Ikäraja K-18. vauhtikiihtyyfestival.fi',
+        },
+        {
+          icon: 'food',
+          title: 'Wemmi-markkinat',
+          description: 'Syksyn satoa, kotimaista ruokaa ja käsitöitä Paviljongilla 18.–19.9.2027. Maksuton sisäänpääsy. wemmi.fi',
         },
       ],
       cta: { label: 'Tapahtumakalenteri', href: '/dashboard/#calendar' },
@@ -414,9 +439,12 @@ export const CATEGORIES: Category[] = [
         desc: 'Tanssisali Lutakko, Paviljonki and open squares — this district was built for music and gatherings.',
         bulletPoints: [
           'International Grand Markets — 10–13 Jun 2027 on Lutakonaukio · vendors from 30+ countries, international food, crafts, children’s carnival · free entry · eurooppamarkkinat.fi/jyvaskyla',
-          'OlutSatama — June 2027 (dates TBA) on Lutakonaukio · "Finland’s best beer event", 200+ breweries · olutsatama.fi',
+          'OlutSatama — 17–19 Jun 2027 on Lutakonaukio · "Finland’s best beer event", 200+ breweries · olutsatama.fi',
           'SuomiPop Festival — 15–17 Jul 2027 in Jyväskylä · tickets at suomipopfestivaali.fi/jyvaskyla/liput',
           'Secto Rally Finland — 29 Jul – 1 Aug 2027 in Jyväskylä · Service Park at Paviljonki · sectorallyfinland.fi',
+          'Little Italy Festival — preliminarily 12–14 Aug 2027 · Italian food and music · free entry · littleitaly.fi',
+          'Vauhti Kiihtyy! — 27–28 Aug 2027 on Lutakonaukio · 18+ · vauhtikiihtyyfestival.fi',
+          'Wemmi Harvest Market — 18–19 Sep 2027 at Paviljonki · Finnish food and crafts · free entry · wemmi.fi',
           'Finlandia Marathon — 17–18 Sep 2027 · Jyväskylä’s marathon classic — participants fill Lutakko’s venues during race weekend · finlandiamarathon.fi',
           'Winter events: ice bar and light installations along the promenade',
         ],
@@ -430,7 +458,7 @@ export const CATEGORIES: Category[] = [
         {
           icon: 'food',
           title: 'OlutSatama',
-          description: '"Finland’s best beer event" on Lutakonaukio in June 2027 — 200+ breweries, food stalls and live gigs. 49,000+ visitors since 2016. olutsatama.fi',
+          description: '"Finland’s best beer event" on Lutakonaukio 17–19 Jun 2027 — 200+ breweries, food stalls and live gigs. 55,000+ visitors in 2016–2026. olutsatama.fi',
         },
         {
           icon: 'stage',
@@ -441,6 +469,21 @@ export const CATEGORIES: Category[] = [
           icon: 'rally',
           title: 'Secto Rally Finland',
           description: 'WRC round 29 Jul – 1 Aug 2027, Service Park at Paviljonki — walk right up to the machines roaring through the city. sectorallyfinland.fi',
+        },
+        {
+          icon: 'food',
+          title: 'Little Italy Festival',
+          description: 'Italian food and music in August, preliminarily 12–14 Aug 2027. Free entry. littleitaly.fi',
+        },
+        {
+          icon: 'stage',
+          title: 'Vauhti Kiihtyy!',
+          description: 'A two-day music festival on Lutakonaukio 27–28 Aug 2027. Age limit 18+. vauhtikiihtyyfestival.fi',
+        },
+        {
+          icon: 'food',
+          title: 'Wemmi Harvest Market',
+          description: 'Autumn harvest, Finnish food and crafts at Paviljonki 18–19 Sep 2027. Free entry. wemmi.fi',
         },
       ],
       cta: { label: 'Event calendar', href: '/dashboard/#calendar' },
@@ -809,6 +852,9 @@ export const CATEGORIES: Category[] = [
         bulletPoints: [
           'Tanssisali Lutakko · Jelmu ry:n legendaarinen rock-klubi vanhassa Lutakon teollisuusrakennuksessa · jelmu.net',
           'Reserved Gym · Yksityinen kuntosali Lutakonaukio 1:ssä, tuntivaraus (ei kuukausimaksua) · reservedgym.fi',
+          'Little Italy Festival alustavasti 12.–14.8.2027 · italialaista ruokaa ja musiikkia · maksuton sisäänpääsy · littleitaly.fi',
+          'Vauhti Kiihtyy! 27.–28.8.2027 Lutakonaukiolla · K-18 · vauhtikiihtyyfestival.fi',
+          'Wemmi-sadonkorjuumarkkinat 18.–19.9.2027 Paviljongilla · kotimaista ruokaa ja käsitöitä · maksuton sisäänpääsy · wemmi.fi',
           'Finlandia Marathon 17.–18.9.2027 · Jyväskylän marathon-klassikko (osallistujat täyttävät Lutakon palvelut) · finlandiamarathon.fi',
           'Vierasvenesatama: 46 paikkaa, sähkö, vesi, polttoaine — Vuoden vierassatama 2017 -kunniamaininta',
           'Beach volley, ulkokuntosali, kuntoporras ja Gr8 Wake -vesiurheilukeskus (wakeboard, SUP, vesipuisto)',
@@ -883,6 +929,9 @@ export const CATEGORIES: Category[] = [
         bulletPoints: [
           'Tanssisali Lutakko · Jelmu’s legendary rock club in a heritage industrial building beside Lutakonaukio · jelmu.net',
           'Reserved Gym · private hourly-booked gym at Lutakonaukio 1 (no monthly fee) · reservedgym.fi',
+          'Little Italy Festival — preliminarily 12–14 Aug 2027 · Italian food and music · free entry · littleitaly.fi',
+          'Vauhti Kiihtyy! — 27–28 Aug 2027 on Lutakonaukio · 18+ · vauhtikiihtyyfestival.fi',
+          'Wemmi Harvest Market — 18–19 Sep 2027 at Paviljonki · Finnish food and crafts · free entry · wemmi.fi',
           'Finlandia Marathon — 17–18 Sep 2027 · Jyväskylä’s marathon classic — participants fill Lutakko’s venues during race weekend · finlandiamarathon.fi',
           'Guest marina: 46 berths with shore power, water, fuel and sauna access — 2017 Guest Harbour of the Year honourable mention',
           'Beach volleyball, outdoor gym, stairs run and Gr8 Wake water-sports centre (wakeboard, SUP, water park)',

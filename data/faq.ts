@@ -21,7 +21,7 @@ export const FAQ: Record<'fi' | 'en', FaqItem[]> = {
     },
     {
       q: 'Mitä tapahtumia Lutakossa on vuonna 2027?',
-      a: 'Vuoden 2027 suuret tapahtumat ovat OlutSatama (kesäkuu, päivät vahvistuvat), SuomiPop 15.–17.7., Secto Rally Finland 29.7.–1.8. huoltoalueena Paviljonki sekä Finlandia Marathon 17.–18.9.',
+      a: 'Vuoden 2027 suuret tapahtumat ovat Kansainväliset Suurmarkkinat 10.–13.6., OlutSatama 17.–19.6., SuomiPop 15.–17.7., Secto Rally Finland 29.7.–1.8. huoltoalueena Paviljonki, Vauhti Kiihtyy! 27.–28.8., Finlandia Marathon 17.–18.9. sekä Wemmi-sadonkorjuumarkkinat 18.–19.9. Little Italy Festival on alustavasti 12.–14.8.',
     },
     {
       q: 'Missä Lutakossa voi syödä?',
@@ -51,7 +51,7 @@ export const FAQ: Record<'fi' | 'en', FaqItem[]> = {
     },
     {
       q: 'What events are held in Lutakko in 2027?',
-      a: 'The major 2027 events are OlutSatama (June, dates to be announced), SuomiPop on 15–17 July, Secto Rally Finland on 29 July – 1 August with its service park at Paviljonki, and the Finlandia Marathon on 17–18 September.',
+      a: 'The major 2027 events are the International Grand Markets on 10–13 June, OlutSatama on 17–19 June, SuomiPop on 15–17 July, Secto Rally Finland on 29 July – 1 August with its service park at Paviljonki, Vauhti Kiihtyy! on 27–28 August, the Finlandia Marathon on 17–18 September and the Wemmi harvest market on 18–19 September. Little Italy Festival is preliminarily on 12–14 August.',
     },
     {
       q: 'Where can I eat in Lutakko?',
