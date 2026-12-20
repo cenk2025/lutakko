@@ -244,7 +244,7 @@ export default function Navbar({ activeCategory, onNavigate }: Props) {
               transition={{ duration: 0.3 }}
               className="mx-auto mt-3 max-w-7xl px-4 sm:px-6 md:hidden"
             >
-              <div className="rounded-2xl border border-white/10 bg-black/85 p-3 backdrop-blur-2xl">
+              <div className="max-h-[calc(100dvh-8rem)] overflow-y-auto rounded-2xl border border-white/10 bg-black/85 p-3 backdrop-blur-2xl">
                 {NAV_MENU.map((group) => (
                   <MobileGroup
                     key={group.key}
@@ -340,7 +340,7 @@ function DropdownTrigger({
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -8, scale: 0.97 }}
             transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
-            className="absolute left-1/2 top-full mt-3 w-72 -translate-x-1/2 overflow-hidden rounded-2xl border border-white/10 bg-[#080c14]/95 p-2 shadow-[0_30px_80px_-30px_rgba(0,0,0,0.9)] backdrop-blur-2xl"
+            className="absolute left-1/2 top-full mt-3 max-h-[calc(100vh-7rem)] w-72 -translate-x-1/2 overflow-y-auto rounded-2xl border border-white/10 bg-[#080c14]/95 p-2 shadow-[0_30px_80px_-30px_rgba(0,0,0,0.9)] backdrop-blur-2xl"
             role="menu"
           >
             <p className="px-3 pb-2 pt-1 text-[0.55rem] font-semibold uppercase tracking-[0.4em] text-white/45">

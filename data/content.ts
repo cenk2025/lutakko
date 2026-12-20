@@ -166,6 +166,12 @@ export const FEATURE_VENUE_SLUGS: Record<string, string> = {
   'Jyväskylä Harbour Café':         'sataman-kahvila',
   'Konttiravintola Waves':          'waves',
   'HIISI Taproom & Bottleshop':     'hiisi',
+  'Lutakko Ravintola':              'lutakko-ravintola',
+  'Fiilu':                          'fiilu',
+  'Ravintola Cube':                 'ravintola-cube',
+  'Lutakon Teeleidi':               'lutakon-teeleidi',
+  'Ravintolalaiva Kavaljeeri II':   'kavaljeeri',
+  'Restaurant ship Kavaljeeri II':  'kavaljeeri',
 
   // Culture & Sports
   'Tanssisali Lutakko':             'tanssisali-lutakko',
@@ -232,6 +238,11 @@ export const NAV_MENU: NavMenuGroup[] = [
       { slug: 'musta-magia',     fi: 'M/S Musta Magia', en: 'M/S Musta Magia' },
       { slug: 'hiisi',           fi: 'HIISI',           en: 'HIISI' },
       { slug: 'gaia',            fi: 'Gaia',            en: 'Gaia' },
+      { slug: 'lutakko-ravintola', fi: 'Lutakko Ravintola',  en: 'Lutakko Ravintola' },
+      { slug: 'fiilu',             fi: 'Fiilu',              en: 'Fiilu' },
+      { slug: 'ravintola-cube',    fi: 'Ravintola Cube',     en: 'Ravintola Cube' },
+      { slug: 'lutakon-teeleidi',  fi: 'Lutakon Teeleidi',   en: 'Lutakon Teeleidi' },
+      { slug: 'kavaljeeri',        fi: 'Kavaljeeri II',      en: 'Kavaljeeri II' },
     ],
   },
   {
@@ -529,6 +540,31 @@ export const CATEGORIES: Category[] = [
           description: 'Lutakonaukio 3 — pienpanimon ravintola, baari ja pullopuoti yhdessä. Arkilounas 15 € (ma–pe 10:30–15), à la carte iltaisin (GF & vegaani), bottleshop auki 21:00 saakka. taproom@hiisi.beer · hiisi.beer',
         },
         {
+          icon: 'food',
+          title: 'Lutakko Ravintola',
+          description: 'Schaumanin puistotie 10 — pizzaa, kebabia, burgereita ja pihvejä vanhassa vaneritehtaassa. Lounasbuffet arkisin 10:30–14 (12,50 €). 014 610 068',
+        },
+        {
+          icon: 'food',
+          title: 'Fiilu',
+          description: 'Piippukatu 11, Innova 1 — arkilounas 10:45–13 (13 €), päivittäin vaihtuva lista ja kasvisvaihtoehto. fiilu@compass-group.fi',
+        },
+        {
+          icon: 'food',
+          title: 'Ravintola Cube',
+          description: 'Piippukatu 2, Jamkin Lutakon kampus — lounas ma–to 10:30–17 ja pe 10:30–16, kahvila aamusta alkaen. Avoinna kaikille. 0207 600 160',
+        },
+        {
+          icon: 'food',
+          title: 'Lutakon Teeleidi',
+          description: 'Schaumanin puistotie 2 — teekahvila ja teekauppa tehtaanjohtajan vanhassa talossa. Avoinna ti–pe 11–19, la 12–17. 010 336 0670',
+        },
+        {
+          icon: 'food',
+          title: 'Ravintolalaiva Kavaljeeri II',
+          description: 'Satamakatu 8, laituri 3 — ravintolalaiva, jossa on aurinkoterassi ja uudistetut sisätilat. Avoinna kesäkaudella. 044 746 3712',
+        },
+        {
           icon: 'sauna',
           title: 'Julkinen rantasauna',
           description: 'Avantouintia talvella, palju ja pesäkivisauna ympäri vuoden – vain muutaman askeleen päässä Viilusta.',
@@ -608,6 +644,31 @@ export const CATEGORIES: Category[] = [
           icon: 'food',
           title: 'HIISI Taproom & Bottleshop',
           description: 'Lutakonaukio 3 — microbrewery restaurant, bar and bottle shop in one. Weekday lunch €15 (Mon–Fri 10:30–15), à la carte evenings (GF & vegan options), bottleshop open until 21:00. taproom@hiisi.beer · hiisi.beer',
+        },
+        {
+          icon: 'food',
+          title: 'Lutakko Ravintola',
+          description: 'Schaumanin puistotie 10 — pizza, kebab, burgers and steaks in an old plywood factory. Weekday lunch buffet 10:30–14:00 (€12.50). 014 610 068',
+        },
+        {
+          icon: 'food',
+          title: 'Fiilu',
+          description: 'Piippukatu 11, Innova 1 — weekday lunch 10:45–13:00 (€13), a menu that changes daily and a vegetarian option. fiilu@compass-group.fi',
+        },
+        {
+          icon: 'food',
+          title: 'Ravintola Cube',
+          description: 'Piippukatu 2, Jamk’s Lutakko campus — lunch Mon–Thu 10:30–17:00 and Fri 10:30–16:00, café from the morning. Open to everyone. 0207 600 160',
+        },
+        {
+          icon: 'food',
+          title: 'Lutakon Teeleidi',
+          description: 'Schaumanin puistotie 2 — tea room and tea shop in the factory manager’s old house. Open Tue–Fri 11–19, Sat 12–17. 010 336 0670',
+        },
+        {
+          icon: 'food',
+          title: 'Restaurant ship Kavaljeeri II',
+          description: 'Satamakatu 8, pier 3 — a restaurant ship with a sun terrace and renovated indoor seating. Open in summer. 044 746 3712',
         },
         {
           icon: 'sauna',
