@@ -55,6 +55,11 @@ export const VENUES: VenueEntry[] = [
     email: null,
     phone: null,
     address: 'Lutakonaukio, Jyväskylä',
+    seo: {
+      title: 'OlutSatama 2027 Jyväskylä: päivät, aukiolot ja liput',
+      description:
+        'OlutSatama 17.–19.6.2027 Lutakonaukiolla Jyväskylässä. Yli 200 panimoa, ruokaa ja ohjelmaa. Katso aukioloajat, ikäraja ja mistä liput ostetaan.',
+    },
     facts: [
       { fi: { label: 'Päivämäärät', value: '17.–19.6.2027' }, en: { label: 'Dates', value: '17–19 Jun 2027' } },
       { fi: { label: 'Sijainti', value: 'Lutakonaukio, Satamakatu 3' }, en: { label: 'Location', value: 'Lutakonaukio square, Satamakatu 3' } },
@@ -764,29 +769,71 @@ VENUES.push(
     themeRgb: [167, 139, 250],
     image: null,
     url: 'https://finlandiamarathon.fi/',
-    email: null,
+    email: 'fm@kesli.fi',
     phone: null,
-    address: 'Jyväskylä, Finland',
-    facts: [],
+    address: 'Lutakonaukio, 40100 Jyväskylä',
+    seo: {
+      title: 'Finlandia Marathon 2027 Jyväskylä: aikataulu ja matkat',
+      description:
+        'Finlandia Marathon juostaan Jyväskylässä 17.–18.9.2027. Katso aikataulu, matkat 5 kilometristä maratoniin, osallistumismaksut, pysäköinti ja lähtöpaikka.',
+    },
+    facts: [
+      { fi: { label: 'Päivämäärät', value: '17.–18.9.2027' }, en: { label: 'Dates', value: '17–18 Sep 2027' } },
+      { fi: { label: 'Lähtö', value: 'Lutakonaukio' }, en: { label: 'Start', value: 'Lutakonaukio square' } },
+      { fi: { label: 'Tapahtumakeskus', value: 'Jyväskylän Paviljonki' }, en: { label: 'Event centre', value: 'Jyväskylän Paviljonki' } },
+      { fi: { label: 'Matkat', value: 'Maraton, puolimaraton, 10 km, 5 km, maratonviesti' }, en: { label: 'Distances', value: 'Marathon, half marathon, 10 km, 5 km, marathon relay' } },
+      { fi: { label: 'Järjestäjät', value: 'Keski-Suomen Liikunta ja Jyväskylän Kenttäurheilijat' }, en: { label: 'Organizers', value: 'Keski-Suomen Liikunta and Jyväskylän Kenttäurheilijat' } },
+    ],
+    // Source: finlandiamarathon.fi/yleisohjeet and /hinnat (checked 20 Dec 2026).
+    faq: {
+      fi: [
+        { q: 'Milloin Finlandia Marathon 2027 juostaan?', a: 'Finlandia Marathon juostaan Jyväskylässä 17.–18.9.2027. Maraton starttaa lauantaina klo 12.00 ja puolimaraton klo 15.15. Perjantaina ovat Finlandia Vitonen ja Finlandiaviesti klo 17.30 sekä Valon Kymppi klo 20.00. Järjestäjä voi vielä tarkentaa aikataulua.' },
+        { q: 'Mistä Finlandia Marathon lähtee?', a: 'Kaikkien matkojen lähtö on Lutakonaukiolla. Reitti kulkee pääosin tasaista Jyväskylän Rantaraittia pitkin, ja tapahtumakeskus on Jyväskylän Paviljongissa.' },
+        { q: 'Paljonko osallistuminen maksaa?', a: 'Vuonna 2027 maraton maksaa 59–85 €, puolimaraton 54–80 €, Valon Kymppi 44–55 €, Finlandia Vitonen 27–37 € ja Finlandiaviesti 155–180 € joukkueelta. Hinta on edullisin, kun ilmoittaudut 31.5. mennessä. Ilmoittautuminen: finlandiamarathon.fi.' },
+        { q: 'Mistä juoksijanumeron saa?', a: 'Numerot jaetaan Jyväskylän Paviljongissa perjantaina 17.9. klo 14–20 ja lauantaina 18.9. klo 9–14.15. Sisäänkäynti on Uno Savolankadun puolelta. Myös toinen henkilö voi hakea numeron puolestasi.' },
+        { q: 'Missä maratonin aikana voi pysäköidä?', a: 'Lähimmät parkkihallit ovat P-Paviljonki 1 (Satamakatu 3) ja P-Paviljonki 2 (Uno Savolankatu 6). Ne voivat olla täynnä, joten auton voi jättää myös keskustaan ja kävellä Matkakeskuksen ylikulkusillan kautta.' },
+      ],
+      en: [
+        { q: 'When is the Finlandia Marathon 2027?', a: 'The Finlandia Marathon takes place in Jyväskylä on 17–18 September 2027. The marathon starts on Saturday at 12:00 and the half marathon at 15:15. On Friday the 5 km run and the marathon relay start at 17:30 and the 10 km Valon Kymppi at 20:00. The organiser may still adjust the schedule.' },
+        { q: 'Where does the Finlandia Marathon start?', a: 'All distances start on Lutakonaukio square. The route mostly follows the flat Rantaraitti lakeside trail, and the event centre is at Jyväskylän Paviljonki.' },
+        { q: 'How much does it cost to take part?', a: 'In 2027 the marathon costs €59–85, the half marathon €54–80, the 10 km Valon Kymppi €44–55, the 5 km run €27–37 and the marathon relay €155–180 per team. Prices are lowest if you register by 31 May. Registration: finlandiamarathon.fi.' },
+        { q: 'Where do I collect my race number?', a: 'Numbers are handed out at Jyväskylän Paviljonki on Friday 17 September 14:00–20:00 and Saturday 18 September 9:00–14:15. The entrance is on Uno Savolankatu. Someone else can collect your number for you.' },
+        { q: 'Where can I park during the marathon?', a: 'The nearest car parks are P-Paviljonki 1 (Satamakatu 3) and P-Paviljonki 2 (Uno Savolankatu 6). They may be full, so you can also park in the city centre and walk over the travel centre footbridge.' },
+      ],
+    },
     fi: {
       hero: {
-        eyebrow: 'Tapahtuma · Liikunta',
-        title: 'Finlandia Marathon',
-        subtitle: 'Jyväskylän marathon-klassikko — sisältö täydentyy pian.',
+        eyebrow: 'Tapahtuma · Syyskuu',
+        title: 'Finlandia Marathon 2027',
+        subtitle: 'Jyväskylän maratonklassikko 17.–18.9.2027. Lähtö Lutakonaukiolta.',
       },
-      about: 'Sisältö lisätään pian. Marathonin osallistujat täyttävät Lutakon palvelut tapahtumaviikonloppuna.',
-      highlights: ['Sisältö täydentyy pian'],
+      about:
+        'Finlandia Marathon on kaksipäiväinen juoksutapahtuma Jyväskylässä. Kaikki matkat lähtevät Lutakonaukiolta, ja reitti kulkee pääosin tasaista Jyväskylän Rantaraittia pitkin. Valittavana on maraton, puolimaraton, kymmenen ja viiden kilometrin juoksut sekä maratonviesti. Tapahtumakeskus on Jyväskylän Paviljongissa.',
+      highlights: [
+        'Pe 17.9. klo 17.30 Finlandia Vitonen ja Finlandiaviesti',
+        'Pe 17.9. klo 20.00 Valon Kymppi',
+        'La 18.9. klo 12.00 maraton',
+        'La 18.9. klo 15.15 puolimaraton',
+        'Ilmoittautuminen: finlandiamarathon.fi',
+      ],
       pitch:
-        'Finlandia Marathon — sponsoripaketit ja tapahtumakohtainen näkyvyys reittikorttilla ja huoltopisteillä.',
+        'Finlandia Marathon — sponsoripaketit ja tapahtumakohtainen näkyvyys reittikartalla ja huoltopisteillä.',
     },
     en: {
       hero: {
-        eyebrow: 'Event · Sport',
-        title: 'Finlandia Marathon',
-        subtitle: 'Jyväskylä’s marathon classic — content coming soon.',
+        eyebrow: 'Event · September',
+        title: 'Finlandia Marathon 2027',
+        subtitle: 'Jyväskylä’s marathon classic, 17–18 September 2027. Starts on Lutakonaukio square.',
       },
-      about: 'Content to follow. The marathon’s participants fill Lutakko’s venues during the event weekend.',
-      highlights: ['Content coming soon'],
+      about:
+        'The Finlandia Marathon is a two-day running event in Jyväskylä. All distances start on Lutakonaukio square, and the route mostly follows the flat Rantaraitti lakeside trail. You can choose the marathon, half marathon, 10 km, 5 km or the marathon relay. The event centre is at Jyväskylän Paviljonki.',
+      highlights: [
+        'Fri 17 Sep 17:30 Finlandia Vitonen (5 km) and marathon relay',
+        'Fri 17 Sep 20:00 Valon Kymppi (10 km)',
+        'Sat 18 Sep 12:00 marathon',
+        'Sat 18 Sep 15:15 half marathon',
+        'Registration: finlandiamarathon.fi',
+      ],
       pitch:
         'Finlandia Marathon — sponsor packages and event-specific visibility on the route map and aid stations.',
     },
@@ -804,6 +851,11 @@ VENUES.push(
     email: 'tmk@markkina.net',
     phone: '+358 20 749 8700',
     address: 'Lutakonaukio, 40100 Jyväskylä',
+    seo: {
+      title: 'Kansainväliset Suurmarkkinat Jyväskylä 10.–13.6.2027',
+      description:
+        'Kansainväliset Suurmarkkinat Lutakonaukiolla Jyväskylässä 10.–13.6.2027. Myyjiä yli 30 maasta, ruokaa ja käsitöitä. Aukioloajat ja maksuton sisäänpääsy.',
+    },
     facts: [
       { fi: { label: 'Päivämäärät', value: '10.–13.6.2027' }, en: { label: 'Dates', value: '10–13 Jun 2027' } },
       { fi: { label: 'Aukiolot', value: 'To–La 10–20 · Su 10–18' }, en: { label: 'Hours', value: 'Thu–Sat 10:00–20:00 · Sun 10:00–18:00' } },
@@ -866,6 +918,11 @@ VENUES.push(
     email: null,
     phone: null,
     address: 'Lutakonaukio, 40100 Jyväskylä',
+    seo: {
+      title: 'Little Italy Festival Jyväskylä 2027: ajankohta ja paikka',
+      description:
+        'Little Italy Festival tuo italialaisen ruoan ja musiikin Jyväskylään alustavasti 12.–14.8.2027. Maksuton sisäänpääsy. Katso, mitä ajankohdasta tiedetään.',
+    },
     facts: [
       { fi: { label: 'Päivämäärät', value: '12.–14.8.2027 (alustava)' }, en: { label: 'Dates', value: '12–14 Aug 2027 (preliminary)' } },
       { fi: { label: 'Sijainti', value: 'Lutakonaukio (paikka vahvistetaan)' }, en: { label: 'Location', value: 'Lutakonaukio square (venue to be confirmed)' } },
@@ -919,6 +976,11 @@ VENUES.push(
     email: 'info@vauhtikiihtyyfestivaali.fi',
     phone: null,
     address: 'Lutakonaukio, 40100 Jyväskylä',
+    seo: {
+      title: 'Vauhti Kiihtyy! Jyväskylä 27.–28.8.2027: liput ja tiedot',
+      description:
+        'Vauhti Kiihtyy! -festivaali Lutakonaukiolla Jyväskylässä 27.–28.8.2027. Katso päivät, ikäraja K-18, esiintyjätilanne ja mistä liput ostetaan.',
+    },
     facts: [
       { fi: { label: 'Päivämäärät', value: '27.–28.8.2027' }, en: { label: 'Dates', value: '27–28 Aug 2027' } },
       { fi: { label: 'Sijainti', value: 'Lutakonaukio, Jyväskylä' }, en: { label: 'Location', value: 'Lutakonaukio square, Jyväskylä' } },
@@ -974,6 +1036,11 @@ VENUES.push(
     email: null,
     phone: null,
     address: 'Lutakonaukio 12, 40100 Jyväskylä',
+    seo: {
+      title: 'Wemmi-sadonkorjuumarkkinat Jyväskylä 18.–19.9.2027',
+      description:
+        'Wemmi-sadonkorjuumarkkinat Jyväskylän Paviljongilla 18.–19.9.2027. Kotimaista ruokaa, syksyn satoa ja käsitöitä. Aukioloajat ja maksuton sisäänpääsy.',
+    },
     facts: [
       { fi: { label: 'Päivämäärät', value: '18.–19.9.2027' }, en: { label: 'Dates', value: '18–19 Sep 2027' } },
       { fi: { label: 'Aukiolot', value: 'La 10–17 · Su 10–16' }, en: { label: 'Hours', value: 'Sat 10:00–17:00 · Sun 10:00–16:00' } },
