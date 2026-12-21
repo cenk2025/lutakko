@@ -3,6 +3,7 @@ import { Plus_Jakarta_Sans } from 'next/font/google';
 import { LanguageProvider } from '@/context/LanguageContext';
 import { AuthProvider } from '@/context/AuthContext';
 import JsonLd from '@/components/seo/JsonLd';
+import { APP_STORE_ID } from '@/lib/app';
 import { lutakkoPlaceLd, organizationLd, websiteLd } from '@/lib/jsonld';
 import './globals.css';
 
@@ -129,6 +130,8 @@ export const metadata: Metadata = {
     shortcut: '/favicon.ico',
     apple: '/apple-touch-icon.png',
   },
+  // Safari on iPhone shows Apple's own "open in the App Store" banner.
+  itunes: { appId: APP_STORE_ID },
   category: 'travel',
   formatDetection: { telephone: true, email: true, address: true },
 };

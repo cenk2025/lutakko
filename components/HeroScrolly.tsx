@@ -3,6 +3,7 @@
 import { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import HarborCanvasScroll from './HarborCanvasScroll';
+import { AppPromoCard, AppPromoStage } from './AppPromo';
 import { HERO_SEQUENCE, HERO_TEXT, SITE_META } from '@/data/content';
 import { useLang } from '@/context/LanguageContext';
 
@@ -29,6 +30,9 @@ export default function HeroScrolly({ onAllLoaded }: HeroScrollyProps = {}) {
   // Four windowed fades, each with subtle y-translate.
   const op1 = useTransform(scrollYProgress, [0.00, 0.04, 0.20, 0.26], [1, 1, 1, 0]);
   const y1  = useTransform(scrollYProgress, [0.00, 0.26], [0, -60]);
+
+  // Faded-out links must not catch clicks meant for the later beats.
+  const appVisibility = useTransform(op1, (v) => (v < 0.05 ? 'hidden' : 'visible'));
 
   const op2 = useTransform(scrollYProgress, [0.24, 0.30, 0.46, 0.52], [0, 1, 1, 0]);
   const y2  = useTransform(scrollYProgress, [0.24, 0.52], [50, -40]);
@@ -78,13 +82,24 @@ export default function HeroScrolly({ onAllLoaded }: HeroScrollyProps = {}) {
                 style={{ opacity: op1, y: y1 }}
                 className="absolute inset-x-0 max-w-4xl"
               >
-                <h1 className="font-display text-[clamp(3.5rem,11vw,9.5rem)] font-extrabold leading-[0.9] tracking-tightest text-white">
+                <h1 className="font-display text-[clamp(3.5rem,11vw,9.5rem)] lg:text-[min(10.6vw,8.5rem)] font-extrabold leading-[0.9] tracking-tightest text-white">
                   <span className="block">{t.beat1.title.split(' ')[0]}</span>
                   <span className="block text-gradient">
                     {t.beat1.title.split(' ').slice(1).join(' ')}
                   </span>
                 </h1>
-                <p className="mt-6 max-w-xl text-base font-light text-white/90 sm:text-lg">{t.beat1.sub}</p>
+                <p className="mt-6 max-w-[17rem] text-base font-light text-white/90 sm:max-w-xl sm:text-lg lg:max-w-sm xl:max-w-lg">{t.beat1.sub}</p>
+                <motion.div style={{ visibility: appVisibility }} className="pointer-events-auto mt-8 lg:hidden">
+                  <AppPromoCard />
+                </motion.div>
+              </motion.div>
+
+              {/* Beat 1 — right: the iPhone app */}
+              <motion.div
+                style={{ opacity: op1, y: y1, visibility: appVisibility }}
+                className="pointer-events-auto absolute right-0 hidden lg:block"
+              >
+                <AppPromoStage />
               </motion.div>
 
               {/* Beat 2 — left, brand-style title (Lutakon white + rest gradient) */}

@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { useLang } from '@/context/LanguageContext';
 import { CATEGORIES, FOOTER_LINKS, NAV_LINKS, SITE_META } from '@/data/content';
 import BrandLogo from '@/components/BrandLogo';
+import { APP_STORE_URL } from '@/lib/app';
 import { subscribe } from '@/lib/newsletter';
 
 export default function Footer() {
@@ -192,6 +193,17 @@ export default function Footer() {
                 {lang === 'fi' ? 'Tietosuojaseloste' : 'Privacy policy'}
               </Link>
             </p>
+
+            <a
+              href={APP_STORE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-6 inline-flex min-h-[44px] items-center gap-3 rounded-full bg-white py-1.5 pl-2 pr-5 text-sm font-bold text-black transition-transform hover:scale-[1.02]"
+            >
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/apple-touch-icon.png" alt="" width={32} height={32} loading="lazy" className="h-8 w-8 rounded-full" />
+              {lang === 'fi' ? 'Lataa App Storesta' : 'Download on the App Store'}
+            </a>
 
             <div className="mt-6 flex items-center gap-3">
               <SocialLink href="https://instagram.com" label="Instagram"><InstagramGlyph /></SocialLink>
