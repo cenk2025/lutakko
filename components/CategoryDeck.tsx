@@ -64,10 +64,10 @@ export default function CategoryDeck({ activeCategory, onJump }: Props) {
 
       {/* Mobile sidebar dots */}
       <motion.nav
-        initial={{ x: 20, opacity: 0 }}
-        animate={{ x: 0, opacity: 1 }}
+        initial={{ x: 20, y: '-50%', opacity: 0 }}
+        animate={{ x: 0, y: '-50%', opacity: 1 }}
         transition={{ duration: 0.7, delay: 0.4, ease: [0.22, 1, 0.36, 1] }}
-        className="fixed right-3 top-1/2 z-40 -translate-y-1/2 md:hidden"
+        className="fixed right-3 top-1/2 z-40 md:hidden"
         aria-label="Section navigation (compact)"
       >
         <div className="flex flex-col items-center gap-2 rounded-full border border-white/10 bg-black/55 p-2 backdrop-blur-xl">
