@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { VENUES } from '@/data/venues';
+import { OFFICES_CHECKED } from '@/data/offices';
 import { SITE_URL } from '@/lib/jsonld';
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -26,5 +27,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.3,
   }));
 
-  return [root, ...venues, ...info];
+  const offices: MetadataRoute.Sitemap[number] = {
+    url: `${SITE_URL}/toimitilat/`,
+    lastModified: OFFICES_CHECKED,
+    changeFrequency: 'weekly',
+    priority: 0.8,
+  };
+
+  return [root, offices, ...venues, ...info];
 }

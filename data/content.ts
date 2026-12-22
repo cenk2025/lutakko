@@ -211,6 +211,8 @@ export const NAV_LINKS: Array<{ key: string; fi: string; en: string }> = [
 
 export interface NavMenuItem {
   slug: string;
+  /** For pages outside /venues/. */
+  href?: string;
   fi: string;
   en: string;
 }
@@ -273,6 +275,7 @@ export const NAV_MENU: NavMenuGroup[] = [
     fi: 'Business & Majoitus',
     en: 'Business & Accommodation',
     items: [
+      { slug: 'toimitilat', href: '/toimitilat/', fi: 'Vapaat toimitilat',       en: 'Offices to rent' },
       { slug: 'paviljonki',                fi: 'Jyväskylän Paviljonki',          en: 'Jyväskylän Paviljonki' },
       { slug: 'solo-sokos-hotel-paviljonki', fi: 'Solo Sokos Hotel Paviljonki',  en: 'Solo Sokos Hotel Paviljonki' },
       { slug: 'innova-1',                  fi: 'Innova 1 (Piippukatu 11)',       en: 'Innova 1 (Piippukatu 11)' },
@@ -1030,7 +1033,7 @@ export const CATEGORIES: Category[] = [
       section3: {
         title: 'Innova 1, 2 & 4 — Kielo Toimitilat',
         subtitle:
-          'Kolme sertifioitua toimistorakennusta Paviljongin ja hotellin ympärillä — BREEAM Very Good, LEED Platinum ja LEED Gold; vapaita 51–166 m² toimistoja.',
+          'Kolme sertifioitua toimistorakennusta Paviljongin ja hotellin ympärillä — BREEAM Very Good, LEED Platinum ja LEED Gold.',
       },
       details: {
         title: 'Tapahtumat, majoitus ja toimitilat Lutakossa',
@@ -1040,8 +1043,8 @@ export const CATEGORIES: Category[] = [
           'Solo Sokos Hotel Paviljonki · Lutakonaukio 10 · Sokoksen lippulaiva-hotelli, Green Key & Sustainable Travel Finland · sokoshotels.fi',
           'Trattoria Aukio · italialainen ravintola Solo Sokoksen yhteydessä · puu-uunissa paistetut pizzat, pasta, risotto · raflaamo.fi',
           'Innova 1 · Piippukatu 11 · BREEAM Very Good · kielotoimitilat.fi/property/piippukatu-11',
-          'Innova 2 · Lutakonaukio 7 · LEED Platinum · vapaina 112/163/166 m² · kielotoimitilat.fi/property/lutakonaukio-7',
-          'Innova 4 · Lutakonaukio 1 · LEED Gold · vapaina 51/69 m² · kielotoimitilat.fi/property/lutakonaukio-1',
+          'Innova 2 · Lutakonaukio 7 · LEED Platinum · kielotoimitilat.fi/property/lutakonaukio-7',
+          'Innova 4 · Lutakonaukio 1 · LEED Gold · kielotoimitilat.fi/property/lutakonaukio-1',
           'Toimitilojen vuokrauskanava: Minna Hämäläinen +358 40 564 8042 · minna.hamalainen@kielotoimitilat.fi',
           'Paviljongin tapahtumia 2027: Secto Rally Finland Servicepark 29.7.–1.8., messut ja kongressit ympäri vuoden, Jyväskylä Sinfonia',
         ],
@@ -1070,12 +1073,12 @@ export const CATEGORIES: Category[] = [
         {
           icon: 'viilu',
           title: 'Innova 2 (Lutakonaukio 7)',
-          description: 'LEED Platinum -kuusikerroksinen toimistorakennus Jyväsjärven rannassa. Vapaina nyt 112 m², 163 m² ja 166 m² yksiköt.',
+          description: 'LEED Platinum -kuusikerroksinen toimistorakennus Jyväsjärven rannassa.',
         },
         {
           icon: 'viilu',
           title: 'Innova 4 (Lutakonaukio 1)',
-          description: 'LEED Gold; 51 m² ja 69 m² toimistot vapaina. Samassa rakennuksessa Reserved Gym ja ruokakauppa; sauna järvinäkymin.',
+          description: 'LEED Gold. Samassa rakennuksessa Reserved Gym ja ruokakauppa; sauna järvinäkymin.',
         },
       ],
       cta: { label: 'Pyydä vuokratarjous', href: '#business-majoitus' },
@@ -1099,7 +1102,7 @@ export const CATEGORIES: Category[] = [
       section3: {
         title: 'Innova 1, 2 & 4 — Kielo Toimitilat',
         subtitle:
-          'Three certified office buildings around Paviljonki and the hotel — BREEAM Very Good, LEED Platinum and LEED Gold; available 51–166 m² offices.',
+          'Three certified office buildings around Paviljonki and the hotel — BREEAM Very Good, LEED Platinum and LEED Gold.',
       },
       details: {
         title: 'Events, accommodation and offices in Lutakko',
@@ -1109,8 +1112,8 @@ export const CATEGORIES: Category[] = [
           'Solo Sokos Hotel Paviljonki · Lutakonaukio 10 · Sokos flagship hotel, Green Key + Sustainable Travel Finland · sokoshotels.fi',
           'Trattoria Aukio · Italian restaurant inside Solo Sokos · wood-oven pizza, pasta, risotto · raflaamo.fi',
           'Innova 1 · Piippukatu 11 · BREEAM Very Good · kielotoimitilat.fi/property/piippukatu-11',
-          'Innova 2 · Lutakonaukio 7 · LEED Platinum · available 112/163/166 m² · kielotoimitilat.fi/property/lutakonaukio-7',
-          'Innova 4 · Lutakonaukio 1 · LEED Gold · available 51/69 m² · kielotoimitilat.fi/property/lutakonaukio-1',
+          'Innova 2 · Lutakonaukio 7 · LEED Platinum · kielotoimitilat.fi/property/lutakonaukio-7',
+          'Innova 4 · Lutakonaukio 1 · LEED Gold · kielotoimitilat.fi/property/lutakonaukio-1',
           'Office leasing channel: Minna Hämäläinen +358 40 564 8042 · minna.hamalainen@kielotoimitilat.fi',
           'Paviljonki events 2027: Secto Rally Finland Service Park 29 Jul – 1 Aug, trade fairs and congresses year-round, Jyväskylä Sinfonia',
         ],
@@ -1139,12 +1142,12 @@ export const CATEGORIES: Category[] = [
         {
           icon: 'viilu',
           title: 'Innova 2 (Lutakonaukio 7)',
-          description: 'LEED Platinum six-storey office building on the Jyväsjärvi shore. Available right now: 112 m², 163 m² and 166 m² units.',
+          description: 'LEED Platinum six-storey office building on the Jyväsjärvi shore.',
         },
         {
           icon: 'viilu',
           title: 'Innova 4 (Lutakonaukio 1)',
-          description: 'LEED Gold; 51 m² and 69 m² offices available. The building also houses Reserved Gym and a grocery store; lake-view sauna.',
+          description: 'LEED Gold. The building also houses Reserved Gym and a grocery store; lake-view sauna.',
         },
       ],
       cta: { label: 'Request a leasing offer', href: '#business-majoitus' },

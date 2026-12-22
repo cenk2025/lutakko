@@ -146,6 +146,27 @@ export default function FeatureGrid({ category }: Props) {
           </div>
         </div>
 
+        {category.id === 'business-majoitus' && (
+          <Link
+            href="/toimitilat/"
+            className="group mt-16 flex flex-col gap-5 rounded-3xl bg-white/[0.07] p-8 transition-colors hover:bg-white/[0.11] sm:flex-row sm:items-center sm:justify-between"
+          >
+            <span>
+              <span className="block font-display text-2xl font-bold text-white sm:text-3xl">
+                {lang === 'fi' ? 'Vapaat toimitilat Lutakossa.' : 'Offices to rent in Lutakko.'}
+              </span>
+              <span className="mt-2 block text-base text-white/75 sm:text-lg">
+                {lang === 'fi'
+                  ? 'Innova-talojen vuokrattavat toimistot yhdellä sivulla.'
+                  : 'Vacant offices in the Innova buildings on one page.'}
+              </span>
+            </span>
+            <span className="inline-flex min-h-[44px] shrink-0 items-center self-start rounded-full bg-white px-6 text-base font-semibold text-black sm:self-auto">
+              {lang === 'fi' ? 'Katso tilat' : 'See offices'}
+            </span>
+          </Link>
+        )}
+
         {/* CTA strip */}
         <motion.div
           initial={{ opacity: 0, y: 24 }}
