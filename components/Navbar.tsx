@@ -349,7 +349,7 @@ function DropdownTrigger({
             {group.items.map((item) => (
               <Link
                 key={item.slug}
-                href={`/venues/${item.slug}/`}
+                href={item.href ?? `/venues/${item.slug}/`}
                 onClick={onClose}
                 className="group/item flex items-center justify-between rounded-xl px-3 py-2.5 text-sm font-light text-white/85 transition-colors hover:bg-white/5 hover:text-white"
                 role="menuitem"
@@ -423,7 +423,7 @@ function MobileGroup({
               {group.items.map((item) => (
                 <Link
                   key={item.slug}
-                  href={`/venues/${item.slug}/`}
+                  href={item.href ?? `/venues/${item.slug}/`}
                   onClick={onItemClick}
                   className="flex items-center justify-between rounded-lg px-3 py-2.5 text-sm font-light text-white/85 hover:bg-white/5 hover:text-white"
                 >

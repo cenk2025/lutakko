@@ -8,6 +8,8 @@ import { VENUES, getVenue } from '@/data/venues';
 import SmartImage from '@/components/SmartImage';
 import FaqList from '@/components/FaqList';
 import StaySection from '@/components/StaySection';
+import OfficeUnits, { checkedDate, useOfficesStale } from '@/components/OfficeUnits';
+import { getOfficeBuilding } from '@/data/offices';
 import HeroBannerAd from '@/components/ads/HeroBannerAd';
 
 interface Props {
@@ -237,6 +239,8 @@ export default function VenuePageClient({ slug }: Props) {
 
       {venue.stay && <StaySection lang={lang} />}
 
+      <VacantOffices slug={venue.slug} />
+
       {venue.faq && (
         <section className="mx-auto mt-20 max-w-6xl px-6 sm:px-10 lg:px-14" aria-labelledby="faq-heading">
           <h2 id="faq-heading" className="font-display text-2xl font-extrabold text-white sm:text-3xl">
@@ -252,6 +256,33 @@ export default function VenuePageClient({ slug }: Props) {
       {/* Claim / partnership CTA */}
       <ClaimSection slug={venue.slug} pitch={t.pitch} themeRgb={venue.themeRgb} />
     </main>
+  );
+}
+
+/* ----- Vacant offices in this building ----- */
+function VacantOffices({ slug }: { slug: string }) {
+  const { lang } = useLang();
+  const stale = useOfficesStale();
+  const building = getOfficeBuilding(slug);
+  if (!building) return null;
+
+  return (
+    <section className="mx-auto mt-20 max-w-6xl px-6 sm:px-10 lg:px-14" aria-labelledby="offices-heading">
+      <h2 id="offices-heading" className="font-display text-2xl font-extrabold text-white sm:text-3xl">
+        {lang === 'fi' ? 'Vapaat toimitilat' : 'Offices to rent'}
+      </h2>
+      {!stale && (
+        <p className="mt-2 text-base text-white/65">
+          {lang === 'fi' ? 'Tiedot tarkistettu' : 'Last checked'} {checkedDate(lang)}
+        </p>
+      )}
+      <div className="mt-4 max-w-2xl">
+        <OfficeUnits building={building} lang={lang} />
+      </div>
+      <Link href="/toimitilat/" className="flex min-h-[44px] w-fit items-center text-base text-white/80 hover:text-white">
+        {lang === 'fi' ? 'Kaikki Lutakon vapaat toimitilat' : 'All vacant offices in Lutakko'}
+      </Link>
+    </section>
   );
 }
 

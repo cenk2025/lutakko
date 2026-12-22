@@ -1668,7 +1668,6 @@ VENUES.push(
       { fi: { label: 'Operaattori', value: 'Kielo Toimitilat' }, en: { label: 'Operator', value: 'Kielo Toimitilat' } },
       { fi: { label: 'Sertifikaatti', value: 'LEED Platinum · 100 % vihreä energia' }, en: { label: 'Certification', value: 'LEED Platinum · 100% green energy' } },
       { fi: { label: 'Kerroksia', value: '6' }, en: { label: 'Floors', value: '6' } },
-      { fi: { label: 'Vapaina nyt', value: '112 m², 163 m², 166 m² yksiköt' }, en: { label: 'Available now', value: '112 m², 163 m², 166 m² units' } },
       { fi: { label: 'Palvelut', value: 'Parkkihalli + EV-lataus, sauna, kokoustilat, aulapalvelu, catering' }, en: { label: 'Amenities', value: 'Parking + EV charging, sauna, meeting rooms, lobby service, catering' } },
     ],
     fi: {
@@ -1678,11 +1677,10 @@ VENUES.push(
         subtitle: 'Lutakonaukio 7 — "Kestävää toimitilaa Lutakon sydämessä", LEED Platinum.',
       },
       about:
-        'Innova 2 on kuusikerroksinen, LEED Platinum -sertifioitu toimistorakennus Jyväsjärven rannassa, Lutakon ytimessä. Joustavat toimitilakoot, sauna, kokoustilat ja kaikki Innova 1:n palvelut kävelymatkan päässä. Vapaina nyt 112 m², 163 m² ja 166 m² yksiköt.',
+        'Innova 2 on kuusikerroksinen, LEED Platinum -sertifioitu toimistorakennus Jyväsjärven rannassa, Lutakon ytimessä. Joustavat toimitilakoot, sauna, kokoustilat ja kaikki Innova 1:n palvelut kävelymatkan päässä.',
       highlights: [
         'Osoite: Lutakonaukio 7, 40100 Jyväskylä',
         '6 kerrosta · LEED Platinum · 100 % vihreä energia',
-        'Vapaana 112 m², 163 m², 166 m²',
         'Parkkihalli + EV-lataus, sauna, kokoustilat, aulapalvelu',
         'Naapurin Innova 1:n ravintola, Paviljonki vieressä',
         'Vuokraus: Minna Hämäläinen +358 40 564 8042',
@@ -1697,11 +1695,10 @@ VENUES.push(
         subtitle: 'Lutakonaukio 7 — "Sustainable office space in Lutakko’s heart", LEED Platinum.',
       },
       about:
-        'Innova 2 is a six-storey, LEED Platinum-certified office building on the shore of Jyväsjärvi, at the heart of Lutakko. Flexible unit sizes, sauna, meeting rooms and all Innova 1 services within walking distance. Available now: 112 m², 163 m², 166 m² units.',
+        'Innova 2 is a six-storey, LEED Platinum-certified office building on the shore of Jyväsjärvi, at the heart of Lutakko. Flexible unit sizes, sauna, meeting rooms and all Innova 1 services within walking distance.',
       highlights: [
         'Address: Lutakonaukio 7, 40100 Jyväskylä',
         '6 floors · LEED Platinum · 100% green energy',
-        'Available: 112 m², 163 m², 166 m²',
         'Parking + EV charging, sauna, meeting rooms, lobby service',
         'Restaurant in adjacent Innova 1; Paviljonki convention centre next door',
         'Leasing: Minna Hämäläinen +358 40 564 8042',
@@ -1854,7 +1851,6 @@ VENUES.push(
     facts: [
       { fi: { label: 'Operaattori', value: 'Kielo Toimitilat' }, en: { label: 'Operator', value: 'Kielo Toimitilat' } },
       { fi: { label: 'Sertifikaatti', value: 'LEED Gold · 100 % vihreä energia' }, en: { label: 'Certification', value: 'LEED Gold · 100% green energy' } },
-      { fi: { label: 'Vapaina nyt', value: '51 m² ja 69 m² toimistot' }, en: { label: 'Available now', value: '51 m² and 69 m² offices' } },
       { fi: { label: 'Palvelut', value: 'Parkkihalli + EV-lataus, sauna (Vasikkasaari-järvinäkymin), kokoustilat, kuntosali (Reserved Gym), ruokakauppa' }, en: { label: 'Amenities', value: 'Parking + EV charging, sauna (Vasikkasaari lake views), meeting rooms, gym (Reserved Gym), grocery store' } },
     ],
     fi: {
@@ -1868,7 +1864,6 @@ VENUES.push(
       highlights: [
         'Osoite: Lutakonaukio 1, 40100 Jyväskylä',
         'LEED Gold · 100 % vihreä energia',
-        'Vapaana 51 m² ja 69 m² toimistot',
         'Talossa: kuntosali (Reserved Gym), ruokakauppa, kokoustilat',
         'Sauna Vasikkasaaren järvinäkymin',
         'Linja-auto- ja juna-asema 750 m päässä',
@@ -1887,7 +1882,6 @@ VENUES.push(
       highlights: [
         'Address: Lutakonaukio 1, 40100 Jyväskylä',
         'LEED Gold · 100% green energy',
-        'Available: 51 m² and 69 m² offices',
         'In-building: gym (Reserved Gym), grocery store, meeting rooms',
         'Sauna with Vasikkasaari lake views',
         'Bus & train stations within 750 m',
