@@ -7,6 +7,7 @@ import Footer from '@/components/Footer';
 import HeroScrolly from '@/components/HeroScrolly';
 import CategorySection from '@/components/CategorySection';
 import CategoryDeck from '@/components/CategoryDeck';
+import PartnerStrip from '@/components/PartnerStrip';
 import HeroBannerAd from '@/components/ads/HeroBannerAd';
 import FaqSection from '@/components/FaqSection';
 import NewsletterNotice from '@/components/NewsletterNotice';
@@ -111,7 +112,10 @@ export default function HomePage() {
       </AnimatePresence>
 
       {/* === HERO: canvas scrollytelling with 96 frames + animated text === */}
-      <HeroScrolly onAllLoaded={() => setHeroLoaded(true)} />
+      <div className="relative">
+        <HeroScrolly onAllLoaded={() => setHeroLoaded(true)} />
+        <PartnerStrip />
+      </div>
 
       {/* Below-the-fold is always in the HTML (crawlers / AI assistants read it
           without JS) but stays invisible until every hero frame is buffered. */}
