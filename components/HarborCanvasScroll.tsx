@@ -130,7 +130,13 @@ export default function HarborCanvasScroll({
 
     resize();
     window.addEventListener('resize', resize);
-    return () => window.removeEventListener('resize', resize);
+    // The stage also changes size when the partner strip appears under it.
+    const observer = new ResizeObserver(resize);
+    observer.observe(canvas);
+    return () => {
+      window.removeEventListener('resize', resize);
+      observer.disconnect();
+    };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
@@ -242,7 +248,7 @@ export default function HarborCanvasScroll({
       className={`relative w-full ${className ?? ''}`}
       style={{ height: `${scrollLengthVh * 100}vh` }}
     >
-      <div className="sticky top-0 h-screen w-full overflow-hidden">
+      <div className="sticky top-0 h-[calc(100vh-var(--partner-h,0px))] w-full overflow-hidden">
         <div
           aria-hidden
           className="absolute inset-0"

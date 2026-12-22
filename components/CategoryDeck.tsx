@@ -23,7 +23,7 @@ export default function CategoryDeck({ activeCategory, onJump }: Props) {
         initial={{ y: 60, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.7, delay: 0.4, ease: [0.22, 1, 0.36, 1] }}
-        className="fixed bottom-6 left-1/2 z-40 hidden -translate-x-1/2 md:block"
+        className="fixed bottom-[calc(1.5rem+var(--deck-lift,0px))] left-1/2 z-40 hidden -translate-x-1/2 transition-[bottom] duration-300 md:block"
         aria-label="Section navigation"
       >
         <div
