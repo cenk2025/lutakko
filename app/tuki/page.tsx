@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import LegalPage, { CompanyDetails } from '@/components/LegalPage';
 
-// App Store Connect "Support URL": must lead to actual contact information.
+// Support URL in App Store Connect and Google Play: must lead to actual contact information.
 export const metadata: Metadata = {
   title: 'Tuki',
   description: 'Lutakko-sovelluksen ja Lutakko.info-sivuston tuki: yhteystiedot ja usein kysytyt kysymykset. Support.',
@@ -20,7 +20,7 @@ export default function SupportPage() {
           <h2>Ota yhteyttä</h2>
           <CompanyDetails idLabel="Y-tunnus" />
           <p>
-            Kerro viestissä puhelimesi malli, iOS-versio ja sovelluksen versio. Sovelluksen versio näkyy Lisää-välilehden
+            Kerro viestissä puhelimesi malli, iOS- tai Android-versio ja sovelluksen versio. Sovelluksen versio näkyy Lisää-välilehden
             alareunassa.
           </p>
 
@@ -51,7 +51,7 @@ export default function SupportPage() {
           <h2>Contact us</h2>
           <CompanyDetails idLabel="Finnish business ID" />
           <p>
-            Please include your phone model, iOS version and app version. You can find the app version at the bottom of the More
+            Please include your phone model, iOS or Android version and app version. You can find the app version at the bottom of the More
             tab.
           </p>
 

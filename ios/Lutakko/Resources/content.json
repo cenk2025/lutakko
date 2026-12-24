@@ -43,36 +43,38 @@
                 "en": "Event · June"
             },
             "subtitle": {
-                "fi": "\"Suomen paras olut-tapahtuma\" Lutakonaukiolla — vuoden 2027 päivämäärät julkaistaan myöhemmin.",
-                "en": "“Finland’s best beer event” on Lutakonaukio square — 2027 dates to be announced."
+                "fi": "\"Suomen paras olut-tapahtuma\" Lutakonaukiolla 17.–19.6.2027.",
+                "en": "“Finland’s best beer event” on Lutakonaukio square, 17–19 June 2027."
             },
             "about": {
-                "fi": "OlutSatama on Jyväskylän kesän odotetuin olut- ja ruokatapahtuma. Yli 200 panimon kattaus kerääntyy Lutakonaukiolle, ja kolme festivaalipäivää sisältävät myös ruokapisteitä sekä lavaohjelmaa. Vuonna 2026 tapahtuma järjestettiin jo kymmenettä kertaa.",
-                "en": "OlutSatama is Jyväskylä’s most anticipated summer beer-and-food festival. Over 200 breweries take over Lutakonaukio, and the three-day programme adds food vendors and live stage acts. The 2026 edition was its tenth."
+                "fi": "OlutSatama on Jyväskylän kesän odotetuin olut- ja ruokatapahtuma. Yli 200 panimon kattaus kerääntyy Lutakonaukiolle, ja kolme festivaalipäivää sisältävät myös ruokapisteitä sekä lavaohjelmaa. Vuonna 2027 tapahtuma järjestetään jo 11. kertaa.",
+                "en": "OlutSatama is Jyväskylä’s most anticipated summer beer-and-food festival. Over 200 breweries take over Lutakonaukio, and the three-day programme adds food vendors and live stage acts. The 2027 edition is its 11th."
             },
             "highlights": {
                 "fi": [
-                    "Vuoden 2027 päivämäärät vahvistuvat myöhemmin — seuraa olutsatama.fi",
+                    "To 17.6. klo 17–23 (vapaa pääsy) · Pe 18.6. klo 15–01 · La 19.6. klo 14–01",
+                    "Ikäraja K-18",
                     "200+ panimoa, ruokapisteet, lavaohjelma",
-                    "49 000+ kävijää vuodesta 2016",
+                    "55 000+ kävijää vuosina 2016–2026",
                     "Yhteistyökumppanit: Aito Elämys, Teerenpeli, Harvestian, Maukka, WorkPower"
                 ],
                 "en": [
-                    "2027 dates to be announced — follow olutsatama.fi",
+                    "Thu 17 Jun 17:00–23:00 (free entry) · Fri 18 Jun 15:00–01:00 · Sat 19 Jun 14:00–01:00",
+                    "Age limit 18+",
                     "200+ breweries, food stalls, on-stage programme",
-                    "49,000+ visitors since 2016",
+                    "55,000+ visitors in 2016–2026",
                     "Partners: Aito Elämys, Teerenpeli, Harvestian, Maukka, WorkPower"
                 ]
             },
-            "image": "/images/featured/festivals-culture/hero.jpg",
+            "image": "/images/featured/festivals-culture/lutakonaukio-ilta.jpg",
             "url": "https://www.olutsatama.fi/",
             "email": null,
             "phone": null,
             "address": "Lutakonaukio, Jyväskylä",
             "latitude": null,
             "longitude": null,
-            "startDate": null,
-            "endDate": null,
+            "startDate": "2027-06-17",
+            "endDate": "2027-06-19",
             "facts": [
                 {
                     "label": {
@@ -80,8 +82,8 @@
                         "en": "Dates"
                     },
                     "value": {
-                        "fi": "Kesäkuu 2027 (päivät vahvistuvat)",
-                        "en": "June 2027 (dates TBA)"
+                        "fi": "17.–19.6.2027",
+                        "en": "17–19 Jun 2027"
                     }
                 },
                 {
@@ -100,8 +102,8 @@
                         "en": "Breweries"
                     },
                     "value": {
-                        "fi": "200+ panimoa, 49 000+ kävijää (2016–2025)",
-                        "en": "200+ breweries, 49,000+ visitors since 2016"
+                        "fi": "200+ panimoa, 55 000+ kävijää (2016–2026)",
+                        "en": "200+ breweries, 55,000+ visitors (2016–2026)"
                     }
                 },
                 {
@@ -498,8 +500,8 @@
                 "en": "A timber pavilion hovering above the lake — sauna is part of dinner."
             },
             "about": {
-                "fi": "Sataman Viilu on Lutakon satamassa toimiva saunaravintola, jonka puinen paviljonki kohoaa veden ylle Alvar Aalto -museon naapurissa. Saunaravintolassa yhdistyvät pohjoismainen makumaailma, 270° järvinäköala ja jatkuvat löylyt.",
-                "en": "Sataman Viilu is the harbour’s sauna restaurant, a wooden pavilion that hovers over the lake right next to the Alvar Aalto Museum. The venue combines Nordic flavours, a 270° lake view and continuous löyly."
+                "fi": "Sataman Viilu on Lutakon satamassa toimiva saunaravintola, jonka puinen paviljonki kohoaa veden ylle Alvar Aallon veneen naapurissa. Saunaravintolassa yhdistyvät pohjoismainen makumaailma, 270° järvinäköala ja jatkuvat löylyt.",
+                "en": "Sataman Viilu is the harbour’s sauna restaurant, a wooden pavilion that hovers over the lake right next to Alvar Aalto’s boat. The venue combines Nordic flavours, a 270° lake view and continuous löyly."
             },
             "highlights": {
                 "fi": [
@@ -539,8 +541,8 @@
                         "en": "Location"
                     },
                     "value": {
-                        "fi": "Lutakon satama, Alvar Aalto -museon naapurissa",
-                        "en": "Lutakon Satama, next to the Alvar Aalto Museum"
+                        "fi": "Lutakon satama, Alvar Aallon veneen naapurissa",
+                        "en": "Lutakon Satama, next to Alvar Aalto’s boat"
                     }
                 },
                 {
@@ -677,7 +679,7 @@
                     "Available for private events and weddings"
                 ]
             },
-            "image": "/images/featured/food-sauna/gallery-2.jpg",
+            "image": "/images/featured/food-sauna/gaia.jpg",
             "url": null,
             "email": null,
             "phone": null,
@@ -1117,7 +1119,7 @@
                     "Location: Lutakonaukio 3, 40100 Jyväskylä · taproom@hiisi.beer · +358 50 339 9416"
                 ]
             },
-            "image": "/images/featured/festivals-culture/tanssisali-lutakko.jpg",
+            "image": "/images/featured/food-sauna/hiisi.jpg",
             "url": "https://hiisi.beer/en/taproom/",
             "email": "taproom@hiisi.beer",
             "phone": "+358 50 339 9416",
@@ -1190,37 +1192,151 @@
             "slug": "finlandia-marathon",
             "group": "events",
             "title": {
-                "fi": "Finlandia Marathon",
-                "en": "Finlandia Marathon"
+                "fi": "Finlandia Marathon 2027",
+                "en": "Finlandia Marathon 2027"
             },
             "eyebrow": {
-                "fi": "Tapahtuma · Liikunta",
-                "en": "Event · Sport"
+                "fi": "Tapahtuma · Syyskuu",
+                "en": "Event · September"
             },
             "subtitle": {
-                "fi": "Jyväskylän maratonklassikko syyskuussa.",
-                "en": "Jyväskylä’s marathon classic in September."
+                "fi": "Jyväskylän maratonklassikko 17.–18.9.2027. Lähtö Lutakonaukiolta.",
+                "en": "Jyväskylä’s marathon classic, 17–18 September 2027. Starts on Lutakonaukio square."
             },
             "about": {
-                "fi": "Finlandia Marathon juostaan Jyväskylässä 17.–18.9.2027. Reitit ja aikataulut löydät tapahtuman omalta sivustolta.",
-                "en": "The Finlandia Marathon takes place in Jyväskylä on 17–18 September 2027. See the event’s own website for routes and schedules."
+                "fi": "Finlandia Marathon on kaksipäiväinen juoksutapahtuma Jyväskylässä. Kaikki matkat lähtevät Lutakonaukiolta, ja reitti kulkee pääosin tasaista Jyväskylän Rantaraittia pitkin. Valittavana on maraton, puolimaraton, kymmenen ja viiden kilometrin juoksut sekä maratonviesti. Tapahtumakeskus on Jyväskylän Paviljongissa.",
+                "en": "The Finlandia Marathon is a two-day running event in Jyväskylä. All distances start on Lutakonaukio square, and the route mostly follows the flat Rantaraitti lakeside trail. You can choose the marathon, half marathon, 10 km, 5 km or the marathon relay. The event centre is at Jyväskylän Paviljonki."
             },
             "highlights": {
-                "fi": [],
-                "en": []
+                "fi": [
+                    "Pe 17.9. klo 17.30 Finlandia Vitonen ja Finlandiaviesti",
+                    "Pe 17.9. klo 20.00 Valon Kymppi",
+                    "La 18.9. klo 12.00 maraton",
+                    "La 18.9. klo 15.15 puolimaraton",
+                    "Ilmoittautuminen: finlandiamarathon.fi"
+                ],
+                "en": [
+                    "Fri 17 Sep 17:30 Finlandia Vitonen (5 km) and marathon relay",
+                    "Fri 17 Sep 20:00 Valon Kymppi (10 km)",
+                    "Sat 18 Sep 12:00 marathon",
+                    "Sat 18 Sep 15:15 half marathon",
+                    "Registration: finlandiamarathon.fi"
+                ]
             },
             "image": "/images/featured/food-sauna/gallery-3.jpg",
             "url": "https://finlandiamarathon.fi/",
-            "email": null,
+            "email": "fm@kesli.fi",
             "phone": null,
-            "address": "Jyväskylä, Finland",
+            "address": "Lutakonaukio, 40100 Jyväskylä",
             "latitude": null,
             "longitude": null,
             "startDate": "2027-09-17",
             "endDate": "2027-09-18",
-            "facts": [],
+            "facts": [
+                {
+                    "label": {
+                        "fi": "Päivämäärät",
+                        "en": "Dates"
+                    },
+                    "value": {
+                        "fi": "17.–18.9.2027",
+                        "en": "17–18 Sep 2027"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Lähtö",
+                        "en": "Start"
+                    },
+                    "value": {
+                        "fi": "Lutakonaukio",
+                        "en": "Lutakonaukio square"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Tapahtumakeskus",
+                        "en": "Event centre"
+                    },
+                    "value": {
+                        "fi": "Jyväskylän Paviljonki",
+                        "en": "Jyväskylän Paviljonki"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Matkat",
+                        "en": "Distances"
+                    },
+                    "value": {
+                        "fi": "Maraton, puolimaraton, 10 km, 5 km, maratonviesti",
+                        "en": "Marathon, half marathon, 10 km, 5 km, marathon relay"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Järjestäjät",
+                        "en": "Organizers"
+                    },
+                    "value": {
+                        "fi": "Keski-Suomen Liikunta ja Jyväskylän Kenttäurheilijat",
+                        "en": "Keski-Suomen Liikunta and Jyväskylän Kenttäurheilijat"
+                    }
+                }
+            ],
             "lineup": [],
-            "faq": [],
+            "faq": [
+                {
+                    "q": {
+                        "fi": "Milloin Finlandia Marathon 2027 juostaan?",
+                        "en": "When is the Finlandia Marathon 2027?"
+                    },
+                    "a": {
+                        "fi": "Finlandia Marathon juostaan Jyväskylässä 17.–18.9.2027. Maraton starttaa lauantaina klo 12.00 ja puolimaraton klo 15.15. Perjantaina ovat Finlandia Vitonen ja Finlandiaviesti klo 17.30 sekä Valon Kymppi klo 20.00. Järjestäjä voi vielä tarkentaa aikataulua.",
+                        "en": "The Finlandia Marathon takes place in Jyväskylä on 17–18 September 2027. The marathon starts on Saturday at 12:00 and the half marathon at 15:15. On Friday the 5 km run and the marathon relay start at 17:30 and the 10 km Valon Kymppi at 20:00. The organiser may still adjust the schedule."
+                    }
+                },
+                {
+                    "q": {
+                        "fi": "Mistä Finlandia Marathon lähtee?",
+                        "en": "Where does the Finlandia Marathon start?"
+                    },
+                    "a": {
+                        "fi": "Kaikkien matkojen lähtö on Lutakonaukiolla. Reitti kulkee pääosin tasaista Jyväskylän Rantaraittia pitkin, ja tapahtumakeskus on Jyväskylän Paviljongissa.",
+                        "en": "All distances start on Lutakonaukio square. The route mostly follows the flat Rantaraitti lakeside trail, and the event centre is at Jyväskylän Paviljonki."
+                    }
+                },
+                {
+                    "q": {
+                        "fi": "Paljonko osallistuminen maksaa?",
+                        "en": "How much does it cost to take part?"
+                    },
+                    "a": {
+                        "fi": "Vuonna 2027 maraton maksaa 59–85 €, puolimaraton 54–80 €, Valon Kymppi 44–55 €, Finlandia Vitonen 27–37 € ja Finlandiaviesti 155–180 € joukkueelta. Hinta on edullisin, kun ilmoittaudut 31.5. mennessä. Ilmoittautuminen: finlandiamarathon.fi.",
+                        "en": "In 2027 the marathon costs €59–85, the half marathon €54–80, the 10 km Valon Kymppi €44–55, the 5 km run €27–37 and the marathon relay €155–180 per team. Prices are lowest if you register by 31 May. Registration: finlandiamarathon.fi."
+                    }
+                },
+                {
+                    "q": {
+                        "fi": "Mistä juoksijanumeron saa?",
+                        "en": "Where do I collect my race number?"
+                    },
+                    "a": {
+                        "fi": "Numerot jaetaan Jyväskylän Paviljongissa perjantaina 17.9. klo 14–20 ja lauantaina 18.9. klo 9–14.15. Sisäänkäynti on Uno Savolankadun puolelta. Myös toinen henkilö voi hakea numeron puolestasi.",
+                        "en": "Numbers are handed out at Jyväskylän Paviljonki on Friday 17 September 14:00–20:00 and Saturday 18 September 9:00–14:15. The entrance is on Uno Savolankatu. Someone else can collect your number for you."
+                    }
+                },
+                {
+                    "q": {
+                        "fi": "Missä maratonin aikana voi pysäköidä?",
+                        "en": "Where can I park during the marathon?"
+                    },
+                    "a": {
+                        "fi": "Lähimmät parkkihallit ovat P-Paviljonki 1 (Satamakatu 3) ja P-Paviljonki 2 (Uno Savolankatu 6). Ne voivat olla täynnä, joten auton voi jättää myös keskustaan ja kävellä Matkakeskuksen ylikulkusillan kautta.",
+                        "en": "The nearest car parks are P-Paviljonki 1 (Satamakatu 3) and P-Paviljonki 2 (Uno Savolankatu 6). They may be full, so you can also park in the city centre and walk over the travel centre footbridge."
+                    }
+                }
+            ],
             "showsStay": false,
             "commerce": {
                 "ticketInfo": null,
@@ -1266,7 +1382,7 @@
                     "eurooppamarkkinat.fi/jyvaskyla"
                 ]
             },
-            "image": "/images/featured/festivals-culture/suurmarkkinat.jpg",
+            "image": "/images/featured/festivals-culture/suurmarkkinat-sveitsi.jpg",
             "url": "https://www.eurooppamarkkinat.fi/jyvaskyla/",
             "email": "tmk@markkina.net",
             "phone": "+358 20 749 8700",
@@ -1334,6 +1450,282 @@
                     "value": {
                         "fi": "TMK Tori- ja markkinakaupan palvelukeskus Oy",
                         "en": "TMK Tori- ja markkinakaupan palvelukeskus Oy"
+                    }
+                }
+            ],
+            "lineup": [],
+            "faq": [],
+            "showsStay": false,
+            "commerce": {
+                "ticketInfo": null,
+                "ticketFaq": []
+            }
+        },
+        {
+            "slug": "little-italy",
+            "group": "events",
+            "title": {
+                "fi": "Little Italy Festival 2027",
+                "en": "Little Italy Festival 2027"
+            },
+            "eyebrow": {
+                "fi": "Tapahtuma · Elokuu",
+                "en": "Event · August"
+            },
+            "subtitle": {
+                "fi": "Italialaista ruokaa ja musiikkia Lutakossa elokuussa. Alustava ajankohta on 12.–14.8.2027.",
+                "en": "Italian food and music in Lutakko in August. Preliminary dates are 12–14 August 2027."
+            },
+            "about": {
+                "fi": "Little Italy Festival kiertää Suomen kaupunkeja italialaisen ruoan, elävän musiikin ja pitkän yhteisen pöydän kanssa. Elokuussa 2026 festivaali järjestettiin Lutakonaukiolla. Vuoden 2027 ajankohta Jyväskylässä on alustavasti 12.–14.8., ja järjestäjä vahvistaa päivät ja paikan myöhemmin.",
+                "en": "Little Italy Festival tours Finnish cities with Italian food, live music and one long shared table. In August 2026 the festival was held on Lutakonaukio square. The 2027 dates in Jyväskylä are preliminarily 12–14 August, and the organiser will confirm the dates and venue later."
+            },
+            "highlights": {
+                "fi": [
+                    "Alustava ajankohta 12.–14.8.2027, järjestäjä vahvistaa myöhemmin",
+                    "Italialaista ruokaa ja elävää musiikkia",
+                    "Maksuton sisäänpääsy",
+                    "Ajantasaiset tiedot: littleitaly.fi"
+                ],
+                "en": [
+                    "Preliminary dates 12–14 August 2027, to be confirmed by the organiser",
+                    "Italian food and live music",
+                    "Free entry",
+                    "Latest information: littleitaly.fi"
+                ]
+            },
+            "image": "/images/featured/festivals-culture/lutakonaukio-3.jpg",
+            "url": "https://www.littleitaly.fi/",
+            "email": null,
+            "phone": null,
+            "address": "Lutakonaukio, 40100 Jyväskylä",
+            "latitude": null,
+            "longitude": null,
+            "startDate": null,
+            "endDate": null,
+            "facts": [
+                {
+                    "label": {
+                        "fi": "Päivämäärät",
+                        "en": "Dates"
+                    },
+                    "value": {
+                        "fi": "12.–14.8.2027 (alustava)",
+                        "en": "12–14 Aug 2027 (preliminary)"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Sijainti",
+                        "en": "Location"
+                    },
+                    "value": {
+                        "fi": "Lutakonaukio (paikka vahvistetaan)",
+                        "en": "Lutakonaukio square (venue to be confirmed)"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Sisäänpääsy",
+                        "en": "Entry"
+                    },
+                    "value": {
+                        "fi": "Maksuton",
+                        "en": "Free"
+                    }
+                }
+            ],
+            "lineup": [],
+            "faq": [],
+            "showsStay": false,
+            "commerce": {
+                "ticketInfo": null,
+                "ticketFaq": []
+            }
+        },
+        {
+            "slug": "vauhti-kiihtyy",
+            "group": "events",
+            "title": {
+                "fi": "Vauhti Kiihtyy! Jyväskylä 2027",
+                "en": "Vauhti Kiihtyy! Jyväskylä 2027"
+            },
+            "eyebrow": {
+                "fi": "Tapahtuma · Elokuu",
+                "en": "Event · August"
+            },
+            "subtitle": {
+                "fi": "Kaksipäiväinen musiikkifestivaali Lutakonaukiolla 27.–28.8.2027.",
+                "en": "A two-day music festival on Lutakonaukio square, 27–28 August 2027."
+            },
+            "about": {
+                "fi": "Vauhti Kiihtyy! on musiikkifestivaali, joka kiertää Suomen kaupunkeja. Jyväskylässä se järjestetään Lutakonaukiolla perjantaista lauantaihin 27.–28.8.2027. Vuoden 2027 esiintyjät julkistetaan myöhemmin.",
+                "en": "Vauhti Kiihtyy! is a music festival that tours Finnish cities. In Jyväskylä it takes place on Lutakonaukio square from Friday to Saturday, 27–28 August 2027. The 2027 line-up will be announced later."
+            },
+            "highlights": {
+                "fi": [
+                    "Pe–la 27.–28.8.2027 Lutakonaukiolla",
+                    "Esiintyjät julkistetaan myöhemmin",
+                    "Ikäraja K-18"
+                ],
+                "en": [
+                    "Fri–Sat 27–28 August 2027 on Lutakonaukio",
+                    "Line-up to be announced",
+                    "Age limit 18+"
+                ]
+            },
+            "image": "/images/featured/festivals-culture/gallery-1.jpg",
+            "url": "https://vauhtikiihtyyfestival.fi/jyvaskyla-2027/",
+            "email": "info@vauhtikiihtyyfestivaali.fi",
+            "phone": null,
+            "address": "Lutakonaukio, 40100 Jyväskylä",
+            "latitude": null,
+            "longitude": null,
+            "startDate": "2027-08-27",
+            "endDate": "2027-08-28",
+            "facts": [
+                {
+                    "label": {
+                        "fi": "Päivämäärät",
+                        "en": "Dates"
+                    },
+                    "value": {
+                        "fi": "27.–28.8.2027",
+                        "en": "27–28 Aug 2027"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Sijainti",
+                        "en": "Location"
+                    },
+                    "value": {
+                        "fi": "Lutakonaukio, Jyväskylä",
+                        "en": "Lutakonaukio square, Jyväskylä"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Ikäraja",
+                        "en": "Age limit"
+                    },
+                    "value": {
+                        "fi": "K-18",
+                        "en": "18+"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Järjestäjä",
+                        "en": "Organizer"
+                    },
+                    "value": {
+                        "fi": "Rauhala Events Oy",
+                        "en": "Rauhala Events Oy"
+                    }
+                }
+            ],
+            "lineup": [],
+            "faq": [],
+            "showsStay": false,
+            "commerce": {
+                "ticketInfo": "vauhtikiihtyyfestival.fi",
+                "ticketFaq": []
+            }
+        },
+        {
+            "slug": "wemmi",
+            "group": "events",
+            "title": {
+                "fi": "Wemmi-markkinat 2027",
+                "en": "Wemmi Harvest Market 2027"
+            },
+            "eyebrow": {
+                "fi": "Tapahtuma · Syyskuu",
+                "en": "Event · September"
+            },
+            "subtitle": {
+                "fi": "Syksyn satoa, kotimaista ruokaa ja käsitöitä Paviljongilla 18.–19.9.2027.",
+                "en": "Autumn harvest, Finnish food and crafts at Paviljonki, 18–19 September 2027."
+            },
+            "about": {
+                "fi": "Wemmi-sadonkorjuumarkkinat kokoavat kotimaisen ruoan ja käsityöt Jyväskylän Paviljongille. Myynnissä on luomu- ja lähiruokaa, syksyn satoa järvistä, pelloilta ja puutarhoista sekä kotimaisia kädentaidon tuotteita. Markkina-alue on katutasossa, joten liikkuminen onnistuu myös lastenvaunuilla ja apuvälineillä.",
+                "en": "The Wemmi harvest market gathers Finnish food and crafts at Jyväskylän Paviljonki. Stalls sell organic and local food, the autumn harvest from lakes, fields and gardens, and Finnish handicrafts. The market is all at street level, so it is easy to get around with a pram or mobility aid."
+            },
+            "highlights": {
+                "fi": [
+                    "La 18.9. klo 10–17 · Su 19.9. klo 10–16",
+                    "Kotimaista luomu- ja lähiruokaa sekä syksyn satoa",
+                    "Kotimaisia käsitöitä, ruoka-annoksia ja kahvilatuotteita",
+                    "Maksuton sisäänpääsy",
+                    "Koirat ovat tervetulleita ulkoalueelle, mutta eivät sisätiloihin"
+                ],
+                "en": [
+                    "Sat 18 Sep 10:00–17:00 · Sun 19 Sep 10:00–16:00",
+                    "Finnish organic and local food and the autumn harvest",
+                    "Finnish crafts, meals and café products",
+                    "Free entry",
+                    "Dogs are welcome outdoors but not inside Paviljonki"
+                ]
+            },
+            "image": "/images/featured/business-majoitus/paviljonki.jpg",
+            "url": "https://www.wemmi.fi/",
+            "email": null,
+            "phone": null,
+            "address": "Lutakonaukio 12, 40100 Jyväskylä",
+            "latitude": null,
+            "longitude": null,
+            "startDate": "2027-09-18",
+            "endDate": "2027-09-19",
+            "facts": [
+                {
+                    "label": {
+                        "fi": "Päivämäärät",
+                        "en": "Dates"
+                    },
+                    "value": {
+                        "fi": "18.–19.9.2027",
+                        "en": "18–19 Sep 2027"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Aukiolot",
+                        "en": "Hours"
+                    },
+                    "value": {
+                        "fi": "La 10–17 · Su 10–16",
+                        "en": "Sat 10:00–17:00 · Sun 10:00–16:00"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Sijainti",
+                        "en": "Location"
+                    },
+                    "value": {
+                        "fi": "Jyväskylän Paviljonki, sisä- ja ulkoalueet",
+                        "en": "Jyväskylän Paviljonki, indoors and outdoors"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Sisäänpääsy",
+                        "en": "Entry"
+                    },
+                    "value": {
+                        "fi": "Maksuton",
+                        "en": "Free"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Järjestäjä",
+                        "en": "Organizer"
+                    },
+                    "value": {
+                        "fi": "ProAgria Tapahtumat Oy",
+                        "en": "ProAgria Tapahtumat Oy"
                     }
                 }
             ],
@@ -1452,6 +1844,699 @@
             }
         },
         {
+            "slug": "lutakko-ravintola",
+            "group": "food-sauna",
+            "title": {
+                "fi": "Lutakko Ravintola",
+                "en": "Lutakko Ravintola"
+            },
+            "eyebrow": {
+                "fi": "Pizzeria · Ravintola",
+                "en": "Pizzeria · Restaurant"
+            },
+            "subtitle": {
+                "fi": "Pizzaa, kebabia ja arkilounasta vanhassa vaneritehtaassa.",
+                "en": "Pizza, kebab and weekday lunch in an old plywood factory."
+            },
+            "about": {
+                "fi": "Lutakko Ravintola toimii entisen Schaumanin vaneritehtaan tiloissa, jotka rakennettiin 1920-luvulla. Listalla on pizzoja, kebabeja, pihvejä, burgereita, pastoja ja salaatteja. Arkisin tarjolla on lounasbuffet, jossa on vaihtuva pääruoka, salaattipöytä, juomat ja pieni jälkiruoka.",
+                "en": "Lutakko Ravintola is housed in the former Schauman plywood factory, built in the 1920s. The menu covers pizzas, kebabs, steaks, burgers, pasta and salads. On weekdays there is a lunch buffet with a changing main course, a salad table, drinks and a small dessert."
+            },
+            "highlights": {
+                "fi": [
+                    "Pizzat, kebabit, pihvit, burgerit, pastat ja salaatit",
+                    "Lounasbuffet arkisin 10:30–14:00, 12,50 €",
+                    "Nouto ja kotiinkuljetus",
+                    "Lyhyt kävelymatka Paviljongista ja satamasta",
+                    "Osoite: Schaumanin puistotie 10, 40100 Jyväskylä"
+                ],
+                "en": [
+                    "Pizzas, kebabs, steaks, burgers, pasta and salads",
+                    "Lunch buffet on weekdays 10:30–14:00, €12.50",
+                    "Takeaway and home delivery",
+                    "A short walk from Paviljonki and the harbour",
+                    "Address: Schaumanin puistotie 10, 40100 Jyväskylä"
+                ]
+            },
+            "image": "/images/featured/festivals-culture/gallery-1.jpg",
+            "url": "https://lutakkoravintola.fi/",
+            "email": null,
+            "phone": "014 610 068",
+            "address": "Schaumanin puistotie 10, 40100 Jyväskylä",
+            "latitude": 62.2416785,
+            "longitude": 25.7614058,
+            "startDate": null,
+            "endDate": null,
+            "facts": [
+                {
+                    "label": {
+                        "fi": "Tyyppi",
+                        "en": "Type"
+                    },
+                    "value": {
+                        "fi": "Pizzeria ja ravintola",
+                        "en": "Pizzeria and restaurant"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Lounas",
+                        "en": "Lunch"
+                    },
+                    "value": {
+                        "fi": "Buffet arkisin 10:30–14:00, 12,50 €",
+                        "en": "Buffet on weekdays 10:30–14:00, €12.50"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Palvelut",
+                        "en": "Services"
+                    },
+                    "value": {
+                        "fi": "Ravintola, nouto ja kotiinkuljetus",
+                        "en": "Dine-in, takeaway and home delivery"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Sijainti",
+                        "en": "Location"
+                    },
+                    "value": {
+                        "fi": "Entinen Schaumanin vaneritehdas",
+                        "en": "Former Schauman plywood factory"
+                    }
+                }
+            ],
+            "lineup": [],
+            "faq": [],
+            "showsStay": false,
+            "commerce": {
+                "ticketInfo": null,
+                "ticketFaq": []
+            }
+        },
+        {
+            "slug": "fiilu",
+            "group": "food-sauna",
+            "title": {
+                "fi": "Fiilu",
+                "en": "Fiilu"
+            },
+            "eyebrow": {
+                "fi": "Lounasravintola",
+                "en": "Lunch restaurant"
+            },
+            "subtitle": {
+                "fi": "Arkilounasta Innova 1:ssä, myös vegaanisena.",
+                "en": "Weekday lunch in Innova 1, with vegan options."
+            },
+            "about": {
+                "fi": "Fiilu on Compass Groupin lounasravintola Innova 1 -talossa Piippukadulla. Lounaalla on tarjolla useita vaihtoehtoja, myös kasvis- tai vegaaniruokaa, ja lista vaihtuu päivittäin. Päivän ruokalista on ravintolan omilla sivuilla.",
+                "en": "Fiilu is a Compass Group lunch restaurant in the Innova 1 building on Piippukatu. Lunch comes with several options, including vegetarian or vegan food, and the menu changes daily. The menu of the day is on the restaurant’s own website."
+            },
+            "highlights": {
+                "fi": [
+                    "Lounas arkisin 10:45–13:00, 13,00 €",
+                    "Opiskelijalounas alkaen 3,10 €",
+                    "Kasvis- tai vegaanivaihtoehto",
+                    "Päivittäin vaihtuva lista",
+                    "Osoite: Piippukatu 11, 40100 Jyväskylä"
+                ],
+                "en": [
+                    "Lunch on weekdays 10:45–13:00, €13.00",
+                    "Student lunch from €3.10",
+                    "Vegetarian or vegan option",
+                    "Menu changes daily",
+                    "Address: Piippukatu 11, 40100 Jyväskylä"
+                ]
+            },
+            "image": "/images/featured/business-majoitus/innova-1.jpg",
+            "url": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/jyvaskyla/fiilu/",
+            "email": "fiilu@compass-group.fi",
+            "phone": null,
+            "address": "Piippukatu 11, 40100 Jyväskylä",
+            "latitude": 62.2408683,
+            "longitude": 25.7577592,
+            "startDate": null,
+            "endDate": null,
+            "facts": [
+                {
+                    "label": {
+                        "fi": "Tyyppi",
+                        "en": "Type"
+                    },
+                    "value": {
+                        "fi": "Lounasravintola Innova 1:ssä",
+                        "en": "Lunch restaurant in Innova 1"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Lounas",
+                        "en": "Lunch"
+                    },
+                    "value": {
+                        "fi": "Arkisin 10:45–13:00, 13,00 €",
+                        "en": "Weekdays 10:45–13:00, €13.00"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Opiskelijat",
+                        "en": "Students"
+                    },
+                    "value": {
+                        "fi": "Opiskelijalounas alkaen 3,10 €",
+                        "en": "Student lunch from €3.10"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Joulutauko",
+                        "en": "Christmas break"
+                    },
+                    "value": {
+                        "fi": "Suljettu 21.–27.12.2026, normaalit ajat 11.1.2027 alkaen",
+                        "en": "Closed 21–27 December 2026, normal hours from 11 January 2027"
+                    }
+                }
+            ],
+            "lineup": [],
+            "faq": [],
+            "showsStay": false,
+            "commerce": {
+                "ticketInfo": null,
+                "ticketFaq": []
+            }
+        },
+        {
+            "slug": "ravintola-cube",
+            "group": "food-sauna",
+            "title": {
+                "fi": "Ravintola Cube",
+                "en": "Ravintola Cube"
+            },
+            "eyebrow": {
+                "fi": "Lounasravintola · Kahvila",
+                "en": "Lunch restaurant · Café"
+            },
+            "subtitle": {
+                "fi": "Lounasta ja kahvia Jamkin Lutakon kampuksella, kaikille avoinna.",
+                "en": "Lunch and coffee on Jamk’s Lutakko campus, open to everyone."
+            },
+            "about": {
+                "fi": "Ravintola Cube on Juveneksen lounasravintola ja kahvila Jyväskylän ammattikorkeakoulun Lutakon kampuksella, Matkakeskuksen vieressä. Se palvelee opiskelijoiden lisäksi kaikkia lounas- ja kahvila-asiakkaita. Vegaaninen lounas on tarjolla joka päivä.",
+                "en": "Ravintola Cube is a Juvenes lunch restaurant and café on the Lutakko campus of Jamk University of Applied Sciences, next to the Travel Centre. It serves all lunch and café customers, not only students. A vegan lunch is available every day."
+            },
+            "highlights": {
+                "fi": [
+                    "Aamiainen arkisin 7:45–10:00",
+                    "Lounas ma–to 10:30–17:00, pe 10:30–16:00",
+                    "Vegaaninen lounasvaihtoehto joka päivä",
+                    "Opiskelijalounas 3,10 €",
+                    "Osoite: Piippukatu 2, 40100 Jyväskylä"
+                ],
+                "en": [
+                    "Breakfast on weekdays 7:45–10:00",
+                    "Lunch Mon–Thu 10:30–17:00, Fri 10:30–16:00",
+                    "Vegan lunch option every day",
+                    "Student lunch €3.10",
+                    "Address: Piippukatu 2, 40100 Jyväskylä"
+                ]
+            },
+            "image": "/images/featured/festivals-culture/hero.jpg",
+            "url": "https://juvenes.fi/en/restaurant-cube/",
+            "email": "cube@juvenes.fi",
+            "phone": "0207 600 160",
+            "address": "Piippukatu 2, 40100 Jyväskylä",
+            "latitude": 62.2415535,
+            "longitude": 25.7592533,
+            "startDate": null,
+            "endDate": null,
+            "facts": [
+                {
+                    "label": {
+                        "fi": "Tyyppi",
+                        "en": "Type"
+                    },
+                    "value": {
+                        "fi": "Lounasravintola ja kahvila Jamkin Lutakon kampuksella",
+                        "en": "Lunch restaurant and café on Jamk’s Lutakko campus"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Lounas",
+                        "en": "Lunch"
+                    },
+                    "value": {
+                        "fi": "Ma–to 10:30–17:00, pe 10:30–16:00",
+                        "en": "Mon–Thu 10:30–17:00, Fri 10:30–16:00"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Aukiolot",
+                        "en": "Hours"
+                    },
+                    "value": {
+                        "fi": "Ma–to 7:45–17:00, pe 7:45–16:00",
+                        "en": "Mon–Thu 7:45–17:00, Fri 7:45–16:00"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Joulutauko",
+                        "en": "Christmas break"
+                    },
+                    "value": {
+                        "fi": "Suljettu 21.12.2026–3.1.2027, poikkeusajat 4.–8.1.2027",
+                        "en": "Closed 21 December 2026 – 3 January 2027, special hours 4–8 January 2027"
+                    }
+                }
+            ],
+            "lineup": [],
+            "faq": [],
+            "showsStay": false,
+            "commerce": {
+                "ticketInfo": null,
+                "ticketFaq": []
+            }
+        },
+        {
+            "slug": "lutakon-teeleidi",
+            "group": "food-sauna",
+            "title": {
+                "fi": "Lutakon Teeleidi",
+                "en": "Lutakon Teeleidi"
+            },
+            "eyebrow": {
+                "fi": "Teekahvila",
+                "en": "Tea room"
+            },
+            "subtitle": {
+                "fi": "Teetä ja oman keittiön herkkuja yli satavuotiaassa talossa.",
+                "en": "Tea and homemade treats in a house over a century old."
+            },
+            "about": {
+                "fi": "Lutakon Teeleidi on teekahvila ja teekauppa talossa, joka oli aikanaan Schaumanin tehtaanjohtajan asunto. Rakennuksen on suunnitellut Yrjö Blomstedt. Tarjolla on laaja teevalikoima ja oman keittiön herkkuja, ja yläkerrassa on juhlatila ryhmille.",
+                "en": "Lutakon Teeleidi is a tea room and tea shop in a house that was once the home of the Schauman factory manager, designed by Yrjö Blomstedt. It offers a wide range of teas and treats from its own kitchen, and there is a function room upstairs for groups."
+            },
+            "highlights": {
+                "fi": [
+                    "Laaja teevalikoima ja teekauppa",
+                    "Oman keittiön herkut",
+                    "Juhlatila noin 35 hengelle ja pienempiä kabinetteja",
+                    "Saunatilat enintään 20 hengen ryhmille",
+                    "Osoite: Schaumanin puistotie 2, 40100 Jyväskylä"
+                ],
+                "en": [
+                    "Wide range of teas and a tea shop",
+                    "Treats from its own kitchen",
+                    "Function room for about 35 guests and smaller private rooms",
+                    "Sauna facilities for groups of up to 20",
+                    "Address: Schaumanin puistotie 2, 40100 Jyväskylä"
+                ]
+            },
+            "image": "/images/featured/marina-recreation/gallery-3.jpg",
+            "url": "https://teeleidi.fi/lutakon-teeleidi",
+            "email": "info@teeleidi.fi",
+            "phone": "010 336 0670",
+            "address": "Schaumanin puistotie 2, 40100 Jyväskylä",
+            "latitude": 62.2429596,
+            "longitude": 25.760433,
+            "startDate": null,
+            "endDate": null,
+            "facts": [
+                {
+                    "label": {
+                        "fi": "Tyyppi",
+                        "en": "Type"
+                    },
+                    "value": {
+                        "fi": "Teekahvila ja teekauppa",
+                        "en": "Tea room and tea shop"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Aukiolot",
+                        "en": "Hours"
+                    },
+                    "value": {
+                        "fi": "Ti–pe 11–19, la 12–17",
+                        "en": "Tue–Fri 11–19, Sat 12–17"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Rakennus",
+                        "en": "Building"
+                    },
+                    "value": {
+                        "fi": "Schaumanin tehtaanjohtajan yli satavuotias asunto",
+                        "en": "Over 100-year-old home of the Schauman factory manager"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Juhlatila",
+                        "en": "Private events"
+                    },
+                    "value": {
+                        "fi": "Flyygeli-Sali noin 35 hengelle",
+                        "en": "Flyygeli-Sali hall for about 35 guests"
+                    }
+                }
+            ],
+            "lineup": [],
+            "faq": [],
+            "showsStay": false,
+            "commerce": {
+                "ticketInfo": null,
+                "ticketFaq": []
+            }
+        },
+        {
+            "slug": "kavaljeeri",
+            "group": "food-sauna",
+            "title": {
+                "fi": "Ravintolalaiva Kavaljeeri II",
+                "en": "Restaurant ship Kavaljeeri II"
+            },
+            "eyebrow": {
+                "fi": "Ravintolalaiva",
+                "en": "Restaurant ship"
+            },
+            "subtitle": {
+                "fi": "Ruokaa, juomia ja aurinkoterassi sataman laiturissa 3.",
+                "en": "Food, drinks and a sun terrace at pier 3 in the harbour."
+            },
+            "about": {
+                "fi": "Ravintolalaiva Kavaljeeri II on Lutakon satamassa laiturissa 3. Laivalla on aurinkoterassi ja uudistetut sisätilat, joten syömään pääsee myös sateella. Ajankohtaiset aukioloajat ja ohjelma löytyvät laivan omilta sivuilta ja somesta.",
+                "en": "The restaurant ship Kavaljeeri II is moored at pier 3 in Lutakko harbour. It has a sun terrace and renovated indoor seating, so you can eat on board in the rain too. Current opening hours and events are on the ship’s own website and social media."
+            },
+            "highlights": {
+                "fi": [
+                    "Aurinkoterassi satamassa",
+                    "Ruokaa ja juomia, sisätilat myös sadepäiville",
+                    "Yksityistilaisuudet ryhmille",
+                    "Sijainti: Satamakatu 8, laituri 3"
+                ],
+                "en": [
+                    "Sun terrace in the harbour",
+                    "Food and drinks, with indoor seating for rainy days",
+                    "Private events for groups",
+                    "Location: Satamakatu 8, pier 3"
+                ]
+            },
+            "image": "/images/featured/marina-recreation/satama-jarvelta.jpg",
+            "url": "https://kavaljeeri.fi/",
+            "email": "info.kavaljeeri@gmail.com",
+            "phone": "044 746 3712",
+            "address": "Satamakatu 8, 40100 Jyväskylä",
+            "latitude": 62.2368837,
+            "longitude": 25.7544541,
+            "startDate": null,
+            "endDate": null,
+            "facts": [
+                {
+                    "label": {
+                        "fi": "Tyyppi",
+                        "en": "Type"
+                    },
+                    "value": {
+                        "fi": "Ravintolalaiva ja aurinkoterassi",
+                        "en": "Restaurant ship and sun terrace"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Sijainti",
+                        "en": "Location"
+                    },
+                    "value": {
+                        "fi": "Lutakon satama, laituri 3",
+                        "en": "Lutakko harbour, pier 3"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Kausi",
+                        "en": "Season"
+                    },
+                    "value": {
+                        "fi": "Kesäkausi, aukiolot sään mukaan",
+                        "en": "Summer season, hours depend on the weather"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Ryhmät",
+                        "en": "Groups"
+                    },
+                    "value": {
+                        "fi": "Yksityistilaisuudet, 040 353 2100",
+                        "en": "Private events, 040 353 2100"
+                    }
+                }
+            ],
+            "lineup": [],
+            "faq": [],
+            "showsStay": false,
+            "commerce": {
+                "ticketInfo": null,
+                "ticketFaq": []
+            }
+        },
+        {
+            "slug": "alvar-aalto-vene",
+            "group": "culture-sports",
+            "title": {
+                "fi": "Alvar Aallon vene",
+                "en": "Alvar Aalto’s boat"
+            },
+            "eyebrow": {
+                "fi": "Näyttely · Arkkitehtuuri",
+                "en": "Exhibition · Architecture"
+            },
+            "subtitle": {
+                "fi": "Nemo propheta in patria omassa lasipaviljongissaan sataman kärjessä.",
+                "en": "Nemo propheta in patria in its own glass shelter at the tip of the harbour."
+            },
+            "about": {
+                "fi": "Alvar Aalto suunnitteli veneen matkoihin, joita hän teki vaimonsa Elissa Aallon kanssa kesäpaikkaansa Muuratsalon koetalolle. Puuveneen rakensivat Säynätsalossa vuosina 1954–1955 veneenveistäjä Lauri Kosola ja kirvesmies Väinö Jokinen. Nyt kunnostettu vene on pysyvästi esillä sille rakennetussa suojassa, ja sen yhteydessä on Alvar Aalto -museon pienoisnäyttely. Aalto (1898–1976) on yksi maailman tunnetuimmista suomalaisista arkkitehdeista. Hän kasvoi Jyväskylässä ja perusti tänne ensimmäisen toimistonsa vuonna 1923.",
+                "en": "Alvar Aalto designed the boat for trips with his wife Elissa Aalto to their summer home, Muuratsalo Experimental House. Boatwright Lauri Kosola and woodworker Väinö Jokinen built it in Säynätsalo in 1954–1955. Now restored, the wooden boat is on permanent display in a shelter made for it, together with a miniature exhibition by the Alvar Aalto Museum. Aalto (1898–1976) is one of the world’s best-known Finnish architects. He grew up in Jyväskylä and founded his first office here in 1923."
+            },
+            "highlights": {
+                "fi": [
+                    "Mustaksi maalatut kyljet, mahonkiset kannet ja messinkihelat",
+                    "Veneellä tehtiin myös ostosmatkoja ja kestittiin vieraita",
+                    "Alvar Aalto -museon pienoisnäyttely veneen yhteydessä",
+                    "Venesuojan pääsuunnittelija on arkkitehti Tapani Tommila, Sweco"
+                ],
+                "en": [
+                    "Black-painted sides, mahogany covers and brass fittings",
+                    "Also used for shopping trips and for hosting guests",
+                    "Miniature exhibition by the Alvar Aalto Museum",
+                    "Boat shelter by Sweco, main designer architect Tapani Tommila"
+                ]
+            },
+            "image": "/images/featured/marina-recreation/aalto-vene.jpg",
+            "url": "https://visitjyvaskyla.fi/kohteet/alvaraalto-aallon-vene/",
+            "email": null,
+            "phone": null,
+            "address": "Satamankärki, Lutakon satama, 40100 Jyväskylä",
+            "latitude": 62.2355632,
+            "longitude": 25.7589716,
+            "startDate": null,
+            "endDate": null,
+            "facts": [
+                {
+                    "label": {
+                        "fi": "Vene",
+                        "en": "Boat"
+                    },
+                    "value": {
+                        "fi": "Nemo propheta in patria, 1954–1955",
+                        "en": "Nemo propheta in patria, 1954–1955"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Suunnittelija",
+                        "en": "Designer"
+                    },
+                    "value": {
+                        "fi": "Alvar Aalto",
+                        "en": "Alvar Aalto"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Mitat",
+                        "en": "Size"
+                    },
+                    "value": {
+                        "fi": "Pituus 10 m, leveys 2,5 m",
+                        "en": "10 m long, 2.5 m wide"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Sijainti",
+                        "en": "Location"
+                    },
+                    "value": {
+                        "fi": "Saunaravintola Sataman Viilun vieressä",
+                        "en": "Next to Sauna restaurant Sataman Viilu"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Esteettömyys",
+                        "en": "Accessibility"
+                    },
+                    "value": {
+                        "fi": "Pääsy pyörätuolilla",
+                        "en": "Wheelchair accessible"
+                    }
+                }
+            ],
+            "lineup": [],
+            "faq": [
+                {
+                    "q": {
+                        "fi": "Kuka oli Alvar Aalto?",
+                        "en": "Who was Alvar Aalto?"
+                    },
+                    "a": {
+                        "fi": "Alvar Aalto (1898–1976) on yksi kansainvälisesti tunnetuimmista suomalaisista arkkitehdeista ja muotoilijoista. Hän syntyi Kuortaneella, muutti viisivuotiaana Jyväskylään, kävi täällä koulunsa ja perusti kaupunkiin ensimmäisen arkkitehtitoimistonsa vuonna 1923. Hän suunnitteli rakennuksiinsa usein myös huonekalut ja valaisimet.",
+                        "en": "Alvar Aalto (1898–1976) is one of the internationally best-known Finnish architects and designers. Born in Kuortane, he moved to Jyväskylä at the age of five, went to school here and founded his first architecture office in the city in 1923. He often designed the furniture and lighting for his buildings too."
+                    }
+                },
+                {
+                    "q": {
+                        "fi": "Mitä veneen nimi tarkoittaa?",
+                        "en": "What does the boat’s name mean?"
+                    },
+                    "a": {
+                        "fi": "Nemo propheta in patria on latinaa ja tarkoittaa, ettei kukaan ole profeetta omalla maallaan.",
+                        "en": "Nemo propheta in patria is Latin for “nobody is a prophet in their own land”."
+                    }
+                },
+                {
+                    "q": {
+                        "fi": "Mitä muita Aallon kohteita Jyväskylässä on?",
+                        "en": "What other Aalto sites are there in Jyväskylä?"
+                    },
+                    "a": {
+                        "fi": "Säynätsalon kunnantalo, Muuratsalon koetalo ja Jyväskylän yliopiston Aalto-kampus kuuluvat Aallon arkkitehtuurin 13 kohteeseen, jotka hyväksyttiin Unescon maailmanperintöluetteloon heinäkuussa 2026. Kaupungissa on myös Alvar Aalto -museo.",
+                        "en": "Säynätsalo Town Hall, Muuratsalo Experimental House and the University of Jyväskylä’s Aalto Campus are among the 13 Aalto sites inscribed on the UNESCO World Heritage List in July 2026. The city also has the Alvar Aalto Museum."
+                    }
+                }
+            ],
+            "showsStay": false,
+            "commerce": {
+                "ticketInfo": null,
+                "ticketFaq": []
+            }
+        },
+        {
+            "slug": "k-supermarket-lutakko",
+            "group": "food-sauna",
+            "title": {
+                "fi": "K-Supermarket Lutakko",
+                "en": "K-Supermarket Lutakko"
+            },
+            "eyebrow": {
+                "fi": "Ruokakauppa",
+                "en": "Grocery store"
+            },
+            "subtitle": {
+                "fi": "Ruokakauppa Lutakonaukion laidalla, avoinna joka päivä.",
+                "en": "A grocery store on the edge of Lutakonaukio, open every day."
+            },
+            "about": {
+                "fi": "K-Supermarket Lutakko on ruokakauppa Innova 4 -talon katutasossa, lyhyen kävelymatkan päässä satamasta ja Paviljongista. Täältä saa eväät rantaan, veneelle tai hotellihuoneeseen. Juhlapyhien poikkeusajat kannattaa tarkistaa kaupasta.",
+                "en": "K-Supermarket Lutakko is a grocery store on the ground floor of the Innova 4 building, a short walk from the harbour and Paviljonki. Pick up food for the shore, the boat or your hotel room. Check with the store for public holiday hours."
+            },
+            "highlights": {
+                "fi": [
+                    "Avoinna ma–pe 7–22, la 8–22, su 11–22",
+                    "Postin pakettiautomaatti ja Matkahuolto",
+                    "Salaattibaari, sushia ja take away -kahvia",
+                    "Osoite: Lutakonaukio 1, 40100 Jyväskylä"
+                ],
+                "en": [
+                    "Open Mon–Fri 7–22, Sat 8–22, Sun 11–22",
+                    "Posti parcel locker and Matkahuolto",
+                    "Salad bar, sushi and takeaway coffee",
+                    "Address: Lutakonaukio 1, 40100 Jyväskylä"
+                ]
+            },
+            "image": "/images/featured/food-sauna/k-supermarket.jpg",
+            "url": "https://www.k-ruoka.fi/kauppa/k-supermarket-lutakko",
+            "email": null,
+            "phone": "044 775 0754",
+            "address": "Lutakonaukio 1, 40100 Jyväskylä",
+            "latitude": 62.2389962,
+            "longitude": 25.753591,
+            "startDate": null,
+            "endDate": null,
+            "facts": [
+                {
+                    "label": {
+                        "fi": "Tyyppi",
+                        "en": "Type"
+                    },
+                    "value": {
+                        "fi": "Ruokakauppa",
+                        "en": "Grocery store"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Aukiolot",
+                        "en": "Hours"
+                    },
+                    "value": {
+                        "fi": "Ma–pe 7–22, la 8–22, su 11–22",
+                        "en": "Mon–Fri 7–22, Sat 8–22, Sun 11–22"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Palvelut",
+                        "en": "Services"
+                    },
+                    "value": {
+                        "fi": "Postin ja Matkahuollon paketit, Veikkaus, salaattibaari, parkkihalli",
+                        "en": "Posti and Matkahuolto parcels, Veikkaus, salad bar, parking garage"
+                    }
+                },
+                {
+                    "label": {
+                        "fi": "Sijainti",
+                        "en": "Location"
+                    },
+                    "value": {
+                        "fi": "Innova 4, Lutakonaukion laidalla",
+                        "en": "Innova 4, on the edge of Lutakonaukio"
+                    }
+                }
+            ],
+            "lineup": [],
+            "faq": [],
+            "showsStay": false,
+            "commerce": {
+                "ticketInfo": null,
+                "ticketFaq": []
+            }
+        },
+        {
             "slug": "reserved-gym",
             "group": "culture-sports",
             "title": {
@@ -1486,7 +2571,7 @@
                     "Contact: info@reservedgym.fi · +358 50 581 5372"
                 ]
             },
-            "image": "/images/featured/business-majoitus/innova-1.jpg",
+            "image": "/images/featured/business-majoitus/innova-4.jpg",
             "url": "https://www.reservedgym.fi/",
             "email": "info@reservedgym.fi",
             "phone": "+358 50 581 5372",
@@ -1657,14 +2742,13 @@
                 "en": "Lutakonaukio 7 — \"Sustainable office space in Lutakko’s heart\", LEED Platinum."
             },
             "about": {
-                "fi": "Innova 2 on kuusikerroksinen, LEED Platinum -sertifioitu toimistorakennus Jyväsjärven rannassa, Lutakon ytimessä. Joustavat toimitilakoot, sauna, kokoustilat ja kaikki Innova 1:n palvelut kävelymatkan päässä. Vapaina nyt 112 m², 163 m² ja 166 m² yksiköt.",
-                "en": "Innova 2 is a six-storey, LEED Platinum-certified office building on the shore of Jyväsjärvi, at the heart of Lutakko. Flexible unit sizes, sauna, meeting rooms and all Innova 1 services within walking distance. Available now: 112 m², 163 m², 166 m² units."
+                "fi": "Innova 2 on kuusikerroksinen, LEED Platinum -sertifioitu toimistorakennus Jyväsjärven rannassa, Lutakon ytimessä. Joustavat toimitilakoot, sauna, kokoustilat ja kaikki Innova 1:n palvelut kävelymatkan päässä.",
+                "en": "Innova 2 is a six-storey, LEED Platinum-certified office building on the shore of Jyväsjärvi, at the heart of Lutakko. Flexible unit sizes, sauna, meeting rooms and all Innova 1 services within walking distance."
             },
             "highlights": {
                 "fi": [
                     "Osoite: Lutakonaukio 7, 40100 Jyväskylä",
                     "6 kerrosta · LEED Platinum · 100 % vihreä energia",
-                    "Vapaana 112 m², 163 m², 166 m²",
                     "Parkkihalli + EV-lataus, sauna, kokoustilat, aulapalvelu",
                     "Naapurin Innova 1:n ravintola, Paviljonki vieressä",
                     "Vuokraus: Minna Hämäläinen +358 40 564 8042"
@@ -1672,7 +2756,6 @@
                 "en": [
                     "Address: Lutakonaukio 7, 40100 Jyväskylä",
                     "6 floors · LEED Platinum · 100% green energy",
-                    "Available: 112 m², 163 m², 166 m²",
                     "Parking + EV charging, sauna, meeting rooms, lobby service",
                     "Restaurant in adjacent Innova 1; Paviljonki convention centre next door",
                     "Leasing: Minna Hämäläinen +358 40 564 8042"
@@ -1716,16 +2799,6 @@
                     "value": {
                         "fi": "6",
                         "en": "6"
-                    }
-                },
-                {
-                    "label": {
-                        "fi": "Vapaina nyt",
-                        "en": "Available now"
-                    },
-                    "value": {
-                        "fi": "112 m², 163 m², 166 m² yksiköt",
-                        "en": "112 m², 163 m², 166 m² units"
                     }
                 },
                 {
@@ -2026,7 +3099,6 @@
                 "fi": [
                     "Osoite: Lutakonaukio 1, 40100 Jyväskylä",
                     "LEED Gold · 100 % vihreä energia",
-                    "Vapaana 51 m² ja 69 m² toimistot",
                     "Talossa: kuntosali (Reserved Gym), ruokakauppa, kokoustilat",
                     "Sauna Vasikkasaaren järvinäkymin",
                     "Linja-auto- ja juna-asema 750 m päässä"
@@ -2034,13 +3106,12 @@
                 "en": [
                     "Address: Lutakonaukio 1, 40100 Jyväskylä",
                     "LEED Gold · 100% green energy",
-                    "Available: 51 m² and 69 m² offices",
                     "In-building: gym (Reserved Gym), grocery store, meeting rooms",
                     "Sauna with Vasikkasaari lake views",
                     "Bus & train stations within 750 m"
                 ]
             },
-            "image": "/images/featured/business-majoitus/innova-1.jpg",
+            "image": "/images/featured/business-majoitus/innova-4.jpg",
             "url": "https://www.kielotoimitilat.fi/property/lutakonaukio-1/",
             "email": "minna.hamalainen@kielotoimitilat.fi",
             "phone": "+358 40 564 8042",
@@ -2068,16 +3139,6 @@
                     "value": {
                         "fi": "LEED Gold · 100 % vihreä energia",
                         "en": "LEED Gold · 100% green energy"
-                    }
-                },
-                {
-                    "label": {
-                        "fi": "Vapaina nyt",
-                        "en": "Available now"
-                    },
-                    "value": {
-                        "fi": "51 m² ja 69 m² toimistot",
-                        "en": "51 m² and 69 m² offices"
                     }
                 },
                 {
@@ -2245,8 +3306,8 @@
                 "en": "What events are held in Lutakko in 2027?"
             },
             "a": {
-                "fi": "Vuoden 2027 suuret tapahtumat ovat OlutSatama (kesäkuu, päivät vahvistuvat), SuomiPop 15.–17.7., Secto Rally Finland 29.7.–1.8. huoltoalueena Paviljonki sekä Finlandia Marathon 17.–18.9.",
-                "en": "The major 2027 events are OlutSatama (June, dates to be announced), SuomiPop on 15–17 July, Secto Rally Finland on 29 July – 1 August with its service park at Paviljonki, and the Finlandia Marathon on 17–18 September."
+                "fi": "Vuoden 2027 suuret tapahtumat ovat Kansainväliset Suurmarkkinat 10.–13.6., OlutSatama 17.–19.6., SuomiPop 15.–17.7., Secto Rally Finland 29.7.–1.8. huoltoalueena Paviljonki, Vauhti Kiihtyy! 27.–28.8., Finlandia Marathon 17.–18.9. sekä Wemmi-sadonkorjuumarkkinat 18.–19.9. Little Italy Festival on alustavasti 12.–14.8.",
+                "en": "The major 2027 events are the International Grand Markets on 10–13 June, OlutSatama on 17–19 June, SuomiPop on 15–17 July, Secto Rally Finland on 29 July – 1 August with its service park at Paviljonki, Vauhti Kiihtyy! on 27–28 August, the Finlandia Marathon on 17–18 September and the Wemmi harvest market on 18–19 September. Little Italy Festival is preliminarily on 12–14 August."
             }
         },
         {
@@ -2255,8 +3316,8 @@
                 "en": "Where can I eat in Lutakko?"
             },
             "a": {
-                "fi": "Lutakossa ovat muun muassa Saunaravintola Sataman Viilu, ravintolalaiva M/S Musta Magia, Konttiravintola Morton, Ravintolalaiva Gaia, Jyväskylän Sataman Kahvila vuoden 1919 puurakennuksessa sekä HIISI-panimon taproom.",
-                "en": "Lutakko has Saunaravintola Sataman Viilu, the restaurant ship M/S Musta Magia, Konttiravintola Morton, Ravintolalaiva Gaia, Jyväskylän Sataman Kahvila in a 1919 timber building, and the HIISI brewery taproom, among others."
+                "fi": "Lutakossa ovat muun muassa Saunaravintola Sataman Viilu, ravintolalaiva M/S Musta Magia, Konttiravintola Morton, Ravintolalaiva Gaia, Jyväskylän Sataman Kahvila vuoden 1919 puurakennuksessa sekä HIISI-panimon taproom. Arkilounasta saa Lutakko Ravintolasta, Fiilusta ja Ravintola Cubesta.",
+                "en": "Lutakko has Saunaravintola Sataman Viilu, the restaurant ship M/S Musta Magia, Konttiravintola Morton, Ravintolalaiva Gaia, Jyväskylän Sataman Kahvila in a 1919 timber building, and the HIISI brewery taproom, among others. Lutakko Ravintola, Fiilu and Ravintola Cube serve lunch on weekdays."
             }
         },
         {

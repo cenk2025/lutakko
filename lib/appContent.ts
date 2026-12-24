@@ -1,5 +1,5 @@
 /**
- * Content feed for the iOS app, served as /app-content.json.
+ * Content feed for the iPhone and Android apps, served as /app-content.json.
  *
  * Same source as the website, so a change in data/*.ts reaches the app on the
  * next deploy without an App Store release. The app also bundles a copy for
