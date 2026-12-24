@@ -1,0 +1,8 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+# Upload key: never in this public repo
+*.jks
+*.keystore
+keystore.properties

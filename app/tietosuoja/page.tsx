@@ -2,9 +2,9 @@ import type { Metadata } from 'next';
 import LegalPage, { CompanyDetails } from '@/components/LegalPage';
 import { COMPANY } from '@/lib/company';
 
-// App Store Connect "Privacy Policy URL", also linked from the app (More tab).
+// Privacy policy URL in App Store Connect and Google Play, also linked from the app (More tab).
 // Keep it in step with what the code stores, and update UPDATED when it changes.
-const UPDATED = { fi: '19.12.2026', en: '19 December 2026' };
+const UPDATED = { fi: '24.12.2026', en: '24 December 2026' };
 
 export const metadata: Metadata = {
   title: 'Tietosuojaseloste',
@@ -21,7 +21,7 @@ export default function PrivacyPage() {
       fi={
         <>
           <p>
-            Seloste koskee Lutakko-sovellusta (iPhone) ja Lutakko.info-verkkosivustoa. Päivitetty {UPDATED.fi}.
+            Seloste koskee Lutakko-sovellusta (iPhone ja Android) ja Lutakko.info-verkkosivustoa. Päivitetty {UPDATED.fi}.
           </p>
 
           <h2>1. Rekisterinpitäjä</h2>
@@ -35,9 +35,10 @@ export default function PrivacyPage() {
           <ul>
             <li>Tallentamasi paikat ja tapahtumat sekä kielivalinta pysyvät vain laitteellasi. Ne poistuvat, kun poistat sovelluksen.</li>
             <li>Sovellus ei pyydä sijaintiasi, yhteystietojasi, kuviasi eikä kameraa.</li>
-            <li>Kun lisäät tapahtuman kalenteriin, avautuu iPhonen oma kalenterinäkymä. Sovellus ei näe kalenteriasi.</li>
+            <li>Kun lisäät tapahtuman kalenteriin, avautuu puhelimen oma kalenterinäkymä. Sovellus ei näe kalenteriasi.</li>
             <li>Sovellus hakee uusimmat sisällöt ja kuvat Lutakko.info-palvelimelta. Palvelin näkee silloin IP-osoitteesi ja tavanomaiset lokitiedot, kuten missä tahansa verkkohaussa.</li>
-            <li>Kartan näyttää Apple Kartat. Apple käsittelee karttahakujen tietoja omien ehtojensa mukaan, samoin App Storen lataustietoja.</li>
+            <li>iPhonessa kartan näyttää Apple Kartat. Androidissa karttakuvan toimittaa OpenFreeMap, joka näkee karttaa ladattaessa IP-osoitteesi ja katsomasi kartta-alueen. Kumpikin käsittelee tietoja omien ehtojensa mukaan.</li>
+            <li>Apple ja Google käsittelevät sovelluskauppojensa lataustietoja omien ehtojensa mukaan.</li>
           </ul>
 
           <h2>3. Lutakko.info-sivusto</h2>
@@ -101,7 +102,7 @@ export default function PrivacyPage() {
       en={
         <>
           <h2>Privacy policy in English</h2>
-          <p>This policy covers the Lutakko app (iPhone) and the Lutakko.info website. Updated {UPDATED.en}.</p>
+          <p>This policy covers the Lutakko app (iPhone and Android) and the Lutakko.info website. Updated {UPDATED.en}.</p>
 
           <h2>1. Controller</h2>
           <CompanyDetails idLabel="Finnish business ID" />
@@ -113,9 +114,10 @@ export default function PrivacyPage() {
           <ul>
             <li>Saved places and events and your language choice stay on your device. They are removed when you delete the app.</li>
             <li>The app does not ask for your location, contacts, photos or camera.</li>
-            <li>When you add an event to your calendar, the iPhone’s own calendar sheet opens. The app cannot see your calendar.</li>
+            <li>When you add an event to your calendar, the phone’s own calendar screen opens. The app cannot see your calendar.</li>
             <li>The app downloads the latest content and photos from the Lutakko.info server. The server then sees your IP address and ordinary log data, as with any web request.</li>
-            <li>The map is provided by Apple Maps. Apple handles map requests and App Store downloads under its own terms.</li>
+            <li>On iPhone the map is provided by Apple Maps. On Android the map comes from OpenFreeMap, which sees your IP address and the area you view when the map loads. Each handles this data under its own terms.</li>
+            <li>Apple and Google handle downloads from their app stores under their own terms.</li>
           </ul>
 
           <h2>3. The Lutakko.info website</h2>

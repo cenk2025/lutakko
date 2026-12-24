@@ -11,7 +11,7 @@ struct ContentTests {
     let store = ContentStore(cacheDirectory: .temporaryDirectory.appending(path: UUID().uuidString))
 
     @Test func bundledContentIsComplete() {
-        #expect(store.content.venues.count == 20)
+        #expect(store.content.venues.count == 30)
         #expect(store.content.stay.hotels.count == 8)
         for venue in store.content.venues {
             let photo = venue.image.split(separator: "/").suffix(2).joined(separator: "__")
@@ -22,7 +22,8 @@ struct ContentTests {
 
     @Test func eventsAreSortedAndPastOnesDropped() {
         #expect(store.events(at: day("2026-12-19")).map(\.slug)
-            == ["kansainvaliset-suurmarkkinat", "suomipop", "secto-rally", "finlandia-marathon", "olutsatama"])
+            == ["kansainvaliset-suurmarkkinat", "olutsatama", "suomipop", "secto-rally",
+                "vauhti-kiihtyy", "finlandia-marathon", "wemmi", "little-italy"])
         #expect(store.events(at: day("2027-07-17")).first?.slug == "suomipop")
         #expect(store.events(at: day("2027-07-18")).first?.slug == "secto-rally")
     }
